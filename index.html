@@ -152,7 +152,8 @@ label.l{display:block;font-size:13px;font-weight:600;color:var(--tx2);margin:12p
 .step .ans{font-family:var(--fm);font-size:12px;color:#86EFAC;flex:none}
 .tools{display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--bg2)}
 .tools .btn.on{border-color:var(--cy);color:#F8D9BC;background:rgba(233,164,107,.12)}
-.result{display:flex;align-items:center;gap:14px;padding:14px 16px;border-top:1px solid var(--line);background:var(--bg2)}
+.result{display:flex;align-items:center;gap:14px;padding:14px 16px;border-top:1px solid var(--line);background:var(--bg2);flex-wrap:wrap}
+.result .rbtn{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .result .sc{font-family:var(--fm);font-size:28px;font-weight:700}
 .result.full .sc{color:#86EFAC} .result.half .sc{color:#FCD34D} .result.zero .sc{color:#FDA4AF}
 .skema{margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid var(--line2);background:#fff;line-height:0}
@@ -173,7 +174,7 @@ label.l{display:block;font-size:13px;font-weight:600;color:var(--tx2);margin:12p
 .pod .pt{font-family:var(--fm);font-weight:700;color:#FCD34D;margin-top:4px}
 .pod .md{position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-size:22px}
 .rk{display:flex;flex-direction:column;gap:6px}
-.rrow{display:grid;grid-template-columns:42px 1fr auto auto;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.rrow{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
 .rrow.me{border-color:var(--cy);background:linear-gradient(90deg,rgba(233,164,107,.14),var(--card))}
 .rrow .n{font-family:var(--fm);font-weight:700;color:var(--tx2);text-align:center}
 .rrow .who b{display:block;font-size:14px;line-height:1.25}
@@ -228,7 +229,7 @@ table.t th{color:var(--tx3);font-weight:600;font-size:12px;text-transform:upperc
 .qb .hd .x{margin-left:auto}
 .thumb{max-width:100%;max-height:180px;border-radius:10px;background:#fff;display:block;margin-top:8px}
 .f.up{text-transform:uppercase}
-.prz{flex:none;font-size:12px;font-weight:700;color:#1E120C;background:linear-gradient(135deg,#FCD34D,#F59E0B);border-radius:999px;padding:3px 9px;margin-right:4px;white-space:nowrap}
+.prz{display:inline-block;font-style:normal;font-size:11px;font-weight:700;line-height:1.5;color:#1E120C;background:linear-gradient(135deg,#FCD34D,#F59E0B);border-radius:999px;padding:0 7px;margin-right:6px;white-space:nowrap;vertical-align:1px}
 .prizes{background:linear-gradient(135deg,rgba(245,158,11,.14),rgba(201,123,69,.08));border-color:rgba(245,158,11,.35)}
 .pzrow{display:flex;gap:8px;flex-wrap:wrap}
 .pz{flex:1 0 64px;text-align:center;padding:8px 6px;border-radius:12px;background:rgba(30,18,12,.55);border:1px solid var(--line)}
@@ -276,7 +277,7 @@ table.t th{color:var(--tx3);font-weight:600;font-size:12px;text-transform:upperc
 <script>
 /* ===================== KONFIGURASI ===================== */
 /* ✏️ TUKAR: tampal URL Web App Google Apps Script (berakhir /exec). Biarkan kosong untuk MOD DEMO. */
-const API_URL = 'https://script.google.com/macros/s/AKfycbwIW3cwg1su0vQ0U2YbXe0UHMWqWfsvUdqd3drbEMqnOoFI_Dxh20Lix9mRx9r6VSUrNg/exec';
+const API_URL = '';
 const NAMA_APP = 'ARENA GKT';
 /* ✏️ Teks kaki halaman (boleh juga ditukar dalam Mod Pentadbir → Tetapan) */
 const KREDIT = 'Dibangunkan oleh Cikgu Muhammad Hazziq bin Yahaya\nGuru Grafik Komunikasi Teknikal, SMK Seri Pagi, Seremban, Negeri Sembilan';
@@ -528,6 +529,7 @@ const Demo = {
   }
 };
 
+function skey(s) { return String(s || '').toUpperCase().replace(/[^A-Z0-9]+/g, ''); }
 function rankList(list) {
   return list.filter(p => p.dijawab > 0).sort((a, b) => b.mata - a.mata || pct(b.mata, b.maks) - pct(a.mata, a.maks) || b.dijawab - a.dijawab || a.nama.localeCompare(b.nama));
 }
@@ -536,7 +538,13 @@ async function getBoard(force) {
   const r = await API.call({a: 'ranking'});
   SETTINGS = Object.assign(SETTINGS, r.tetapan || {}); renderCredit();
   if (syncSeason(SETTINGS.musimId)) toast('🎉 Musim baharu bermula! Mata anda bermula semula dari 0.', 4000);
-  BOARD = rankList(r.pelajar || []); BOARD_AT = Date.now();
+  const list = r.pelajar || [];
+  // ranking pelayan disegarkan setiap ~45s; mata sendiri dikemas kini serta-merta dari rekod telefon
+  if (USER && !SETTINGS.wrapped) {
+    const st = myStats(); let me = list.find(p => p.id === USER.id);
+    if (st.mata > ((me && me.mata) || 0)) { if (!me) { me = {id: USER.id, nama: USER.nama, sekolah: USER.sekolah, kelas: USER.kelas || ''}; list.push(me); } Object.assign(me, {mata: st.mata, dijawab: st.n, maks: st.maks}); }
+  }
+  BOARD = rankList(list); BOARD_AT = Date.now();
   return BOARD;
 }
 function myRank() { if (!BOARD || !USER) return 0; return BOARD.findIndex(p => p.id === USER.id) + 1; }
@@ -556,10 +564,12 @@ function record(qid, score) {
   const q = QBY[qid]; if (!q || REKOD[qid]) return false;
   const t = today() + 'T' + new Date().toTimeString().slice(0, 8);
   REKOD[qid] = [score, q.marks, t]; saveRekod();
-  const qq = queue(); const it = {q: qid, s: score, m: q.marks, t}; if (SETTINGS.musimId) it.mu = SETTINGS.musimId; qq.push(it); setQueue(qq); flush();
+  const qq = queue(); const it = {q: qid, s: score, m: q.marks, t}; if (SETTINGS.musimId) it.mu = SETTINGS.musimId; qq.push(it); setQueue(qq); clearTimeout(FLUSH_T); FLUSH_T = setTimeout(flush, qq.length >= 10 ? 0 : 8000);
   updateTopPts(); return true;
 }
+let FLUSH_T = 0;
 window.addEventListener('online', flush);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
 setInterval(flush, 20000);
 
 /* ---------- lencana ---------- */
@@ -792,7 +802,7 @@ function stopTimer() { clearInterval(TIMER); TIMER = null; }
 function startSession(title, ids, opt) {
   if (!ids.length) return toast('Tiada soalan dalam pilihan ini.');
   SESSION = {title, ids, i: 0, opt, got: 0, max: 0, done: 0, start: Date.now(), results: [], deadline: opt.timer ? Date.now() + opt.timer * 1000 : 0};
-  location.hash = '#/main'; route();
+  if (location.hash === '#/main') route(); else location.hash = '#/main';
 }
 function renderQ() {
   const S = SESSION; const q = QBY[S.ids[S.i]];
@@ -872,37 +882,49 @@ function check(q, review) {
   if (dup && !S.confirmDup) { S.confirmDup = true; return toast('Ada nombor turutan berulang. Tekan Semak sekali lagi untuk teruskan.', 3000); }
   S.confirmDup = false;
   let total = 0;
-  q.parts.forEach((p, i) => {
+  q.parts.forEach((p, i) => { try {
     const r = gradePart(p, i); total += r.sc; const box = $('#p' + i); const fb = $('.fb', box);
     $$('input,select', box).forEach(e => e.disabled = true);
     if (p.k === 's') { box.classList.add(r.ok ? 'ok' : 'bad'); fb.innerHTML = r.ok ? `✅ Betul! <span class="dim">Skema: ${esc(p.d)}</span>` : `❌ Jawapan skema: <b>${esc(p.d)}</b>`; }
     if (p.k === 'c') { box.classList.add(r.ok ? 'ok' : 'bad'); $$(`[data-c="${i}"]`, box).forEach(b => { if (b.dataset.v === p.d) b.classList.add('right'); else if (b.classList.contains('on')) b.classList.add('wrong'); }); fb.innerHTML = r.ok ? '✅ Betul!' : `❌ Jawapan: <b>${esc(p.d)}</b>`; }
     if (p.k === 'g') { box.classList.add(r.ok ? 'ok' : r.sc ? '' : 'bad'); $$(`[data-g="${i}"]`, box).forEach((e, j) => e.style.borderColor = r.per[j] ? 'var(--gr)' : 'var(--rd)'); fb.innerHTML = `${r.sc}/${p.ls.length} betul. Jawapan yang diterima: <b>${p.pool.map(x => esc(x.d)).join(' · ')}</b>`; }
     if (p.k === 'o') { r.per.forEach(([j, ok]) => { const st = $(`#st${i}_${j}`); st.classList.add(ok ? 'ok' : 'bad'); if (!ok) st.insertAdjacentHTML('beforeend', `<span class="ans">→ ${p.steps[j].n}</span>`); }); box.classList.add(r.ok ? 'ok' : 'bad'); fb.innerHTML = r.ok ? '✅ Turutan tepat!' : `${r.sc}/${p.m} petak betul. Turutan betul ditunjukkan di sebelah kanan.`; }
-  });
+  } catch (err) { console.error('semak', q.id, i, err); } });
   finishQ(q, total, review);
 }
 function finishQ(q, total, review) {
   const S = SESSION; S.checked = true;
+  try { finishQ_(q, total, review); } catch (err) { console.error('finishQ', err); const c = $('#chk'); if (c) c.textContent = 'Soalan Seterusnya →'; }
+}
+function finishQ_(q, total, review) {
+  const S = SESSION;
   total = Math.round(total * 10) / 10;
   const counted = !review && record(q.id, total);
   if (counted) { S.got += total; S.max += q.marks; }
   S.done++; S.results.push({id: q.id, sc: total, m: q.marks, counted});
   const cls = total >= q.marks ? 'full' : total > 0 ? 'half' : 'zero';
   const msg = total >= q.marks ? ['Hebat!', 'Mantap!', 'Tepat sekali!', 'Power!'][Math.floor(Math.random() * 4)] : total > 0 ? 'Hampir! Semak skema.' : 'Tak apa, belajar dari skema.';
-  $('#res').innerHTML = `<div class="result ${cls}"><div class="sc pop">${fmt(total)}<span class="dim" style="font-size:16px">/${fmt(q.marks)}</span></div><div><b>${msg}</b><div class="dim" style="font-size:12px">${counted ? '+' + fmt(total) + ' mata ranking' : 'Ulang kaji — tiada mata ranking'}</div></div>${q.skema ? `<button class="btn sm" id="sk" style="margin-left:auto">📄 Skema asal</button>` : ''}</div>${q.note ? `<div class="banner cy" style="margin:0 16px 12px">💡 <div>${esc(q.note)}</div></div>` : ''}<div id="skbox" style="padding:0 16px"></div>`;
+  $('#res').innerHTML = `<div class="result ${cls}"><div class="sc pop">${fmt(total)}<span class="dim" style="font-size:16px">/${fmt(q.marks)}</span></div><div><b>${msg}</b><div class="dim" style="font-size:12px">${counted ? '+' + fmt(total) + ' mata ranking' : 'Ulang kaji — tiada mata ranking'}</div></div><div class="rbtn">${q.skema ? `<button class="btn sm" id="sk">📄 Skema asal</button>` : ''}<button class="btn sm pri" id="nx2">${S.i + 1 < S.ids.length ? 'Seterusnya →' : 'Keputusan →'}</button></div></div>${q.note ? `<div class="banner cy" style="margin:0 16px 12px">💡 <div>${esc(q.note)}</div></div>` : ''}<div id="skbox" style="padding:0 16px"></div>`;
   if (q.skema) $('#sk').onclick = () => { const b = $('#skbox'); b.innerHTML = b.innerHTML ? '' : `<div class="skema"><img src="${q.skema}" alt="Skema jawapan asal"></div><p class="dim" style="font-size:12px">Skema jawapan asal (tulisan berwarna). Ketik gambar untuk besarkan.</p>`; const im = $('img', b); if (im) im.onclick = () => zoomImg(q.skema); };
+  $('#nx2').onclick = () => nextQ();
   $('#chk').textContent = S.i + 1 < S.ids.length ? 'Soalan Seterusnya →' : 'Lihat Keputusan →';
   $('#skip').classList.add('hide');
   if (counted && total > 0) floatPts('+' + fmt(total));
   if (total >= q.marks) confetti(total >= 3 ? 120 : 60);
   $('#res').scrollIntoView({behavior: 'smooth', block: 'nearest'});
 }
-function nextQ() { const S = SESSION; S.i++; if (S.i >= S.ids.length) return renderSummary(); renderQ(); window.scrollTo({top: 0, behavior: 'smooth'}); }
+function nextQ() {
+  const S = SESSION; if (!S) return;
+  for (;;) {
+    S.i++; if (S.i >= S.ids.length) return renderSummary();
+    try { renderQ(); break; } catch (err) { console.error('renderQ', S.ids[S.i], err); }
+  }
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
 
 /* lukisan */
 function setupCanvas() {
-  const S = SESSION; const cv = $('#cv'), img = $('#qpic'), box = $('#qimg'); if (!cv) return;
+  const S = SESSION; const cv = $('#cv'), img = $('#qpic'), box = $('#qimg'); if (!cv || !box) return;
   let color = '#1D4ED8', cur = null;
   const fit = () => { const r = box.getBoundingClientRect(); const dpr = window.devicePixelRatio || 1; cv.width = r.width * dpr; cv.height = r.height * dpr; redraw(); };
   const ctx = cv.getContext('2d');
@@ -911,7 +933,7 @@ function setupCanvas() {
   cv.addEventListener('pointerdown', e => { if (S.checked) return; cv.setPointerCapture(e.pointerId); cur = {c: color, p: [pos(e)]}; S.strokes.push(cur); redraw(); });
   cv.addEventListener('pointermove', e => { if (!cur) return; cur.p.push(pos(e)); redraw(); });
   const end = () => cur = null; cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
-  if (img.complete) fit(); else img.onload = fit;
+  if (!img || img.complete) fit(); else { img.onload = fit; img.onerror = fit; }
   window.addEventListener('resize', fit, {once: true});
   $('#tools').onclick = e => {
     const t = e.target.closest('[data-tool]'); if (!t) return; const k = t.dataset.tool;
@@ -973,7 +995,7 @@ function renderSummary() {
 function rrow(p, n) {
   const me = USER && p.id === USER.id;
   const g = BOARD ? BOARD.indexOf(p) + 1 : 0; const pz = p.rm != null ? +p.rm : prizeOf(g);
-  return `<div class="rrow ${me ? 'me' : ''}"><div class="n">${n <= 3 ? ['🥇', '🥈', '🥉'][n - 1] : n}</div><div class="who"><b>${esc(p.nama)}${me ? ' <span class="chip cy">Anda</span>' : ''}</b><span>${esc(p.sekolah)}${p.kelas ? ' · ' + esc(p.kelas) : ''}</span></div>${pz > 0 ? `<span class="prz" title="Hadiah kedudukan #${g}">🎁 ${rm(pz)}</span>` : '<span></span>'}<div class="v"><b>${fmt(p.mata)}</b><span>${p.dijawab} soalan · ${pct(p.mata, p.maks)}%</span></div></div>`;
+  return `<div class="rrow ${me ? 'me' : ''}"><div class="n">${n <= 3 ? ['🥇', '🥈', '🥉'][n - 1] : n}</div><div class="who"><b>${esc(p.nama)}${me ? ' <span class="chip cy">Anda</span>' : ''}</b><span>${pz > 0 ? `<i class="prz" title="Hadiah kedudukan #${g}">🎁 ${rm(pz)}</i>` : ''}${esc(p.sekolah)}${p.kelas ? ' · ' + esc(p.kelas) : ''}</span></div><div class="v"><b>${fmt(p.mata)}</b><span>${p.dijawab} soalan · ${pct(p.mata, p.maks)}%</span></div></div>`;
 }
 function prizeStrip() {
   const hz = (SETTINGS.hadiah || []).slice(0, SETTINGS.topN || 10); const tot = hz.reduce((a, v) => a + (+v || 0), 0);
@@ -1133,7 +1155,15 @@ async function adminLoad() {
   const r = await adm('masuk'); ADM = r; await loadExtra(true);
   const T = r.tetapan; Object.assign(SETTINGS, T); renderCredit();
   const P = rankList(r.pelajar).concat(r.pelajar.filter(p => !p.dijawab));
-  const sch = new Set(r.pelajar.map(p => p.sekolah));
+  const sch = new Set(r.pelajar.map(p => skey(p.sekolah)));
+  /* kumpulan ikut sekolah (nama ditulis berbeza sedikit tetap dikira sama) */
+  const SCH = {};
+  P.forEach((p, i) => {
+    const k = skey(p.sekolah); const s = SCH[k] || (SCH[k] = {k, names: {}, list: [], aktif: 0, mata: 0, maks: 0, dijawab: 0});
+    s.names[p.sekolah] = (s.names[p.sekolah] || 0) + 1; p.rank = p.dijawab ? i + 1 : 0; s.list.push(p);
+    if (p.dijawab) s.aktif++; s.mata += p.mata; s.maks += p.maks; s.dijawab += p.dijawab;
+  });
+  const SL = Object.values(SCH).map(s => Object.assign(s, {nama: Object.entries(s.names).sort((a, b) => b[1] - a[1])[0][0], mata: Math.round(s.mata * 10) / 10, avg: s.aktif ? Math.round(s.mata / s.aktif * 10) / 10 : 0}));
   const hz = T.hadiah && T.hadiah.length ? T.hadiah : [];
   const dt = d => d ? esc(String(d).slice(0, 16).replace('T', ' ')) : '';
   const st = {'BELUM TUNTUT': '<span class="chip">Belum tuntut</span>', 'DITUNTUT': '<span class="chip am">QR diterima</span>', 'DIBAYAR': '<span class="chip gr">✓ Dibayar</span>'};
@@ -1142,7 +1172,7 @@ async function adminLoad() {
   $('#app').innerHTML = `
   <div class="sec" style="margin-top:6px"><h2>🛠 Panel Pentadbir</h2><button class="btn sm sp" id="aout">Keluar</button></div>
   <div class="grid g4"><div class="card stat"><b>${r.pelajar.length}</b><span>Pelajar</span></div><div class="card stat"><b>${sch.size}</b><span>Sekolah</span></div><div class="card stat"><b>${r.pelajar.reduce((a, p) => a + p.dijawab, 0)}</b><span>Jawapan</span></div><div class="card stat"><b>${TOTAL_Q}</b><span>Soalan aktif</span></div></div>
-  <div class="tabs" id="atabs" style="margin-top:16px"><button data-t="musim">🏁 Musim & Hadiah</button><button data-t="soalan">📚 Urus Soalan</button><button data-t="pelajar">👥 Pelajar</button><button data-t="tetapan">⚙️ Tetapan</button></div>
+  <div class="tabs" id="atabs" style="margin-top:16px"><button data-t="musim">🏁 Musim & Hadiah</button><button data-t="soalan">📚 Urus Soalan</button><button data-t="pelajar">👥 Pelajar</button><button data-t="sekolah">🏫 Sekolah</button><button data-t="tetapan">⚙️ Tetapan</button></div>
 
   <div data-p="musim">
     <div class="card" style="margin-top:14px">
@@ -1170,8 +1200,15 @@ async function adminLoad() {
   </div>
 
   <div data-p="pelajar">
-    <div class="row" style="margin:14px 0 10px"><input class="f" id="q" placeholder="Cari nama / sekolah…" style="flex:1"><button class="btn sm" id="csv">⬇ CSV</button></div>
-    <div class="card" style="overflow:auto"><table class="t" id="tbl"><tr><th>#</th><th>Nama</th><th>Sekolah</th><th>Kelas</th><th>Mata</th><th>Dijawab</th><th>%</th><th></th></tr>${P.map((p, i) => `<tr data-k="${esc((p.nama + ' ' + p.sekolah).toLowerCase())}"><td class="mono">${p.dijawab ? i + 1 : '–'}</td><td>${esc(p.nama)}</td><td>${esc(p.sekolah)}</td><td>${esc(p.kelas || '')}</td><td class="mono">${fmt(p.mata)}</td><td class="mono">${p.dijawab}</td><td class="mono">${pct(p.mata, p.maks)}</td><td style="white-space:nowrap"><button class="btn sm" data-pin="${esc(p.id)}">PIN</button> <button class="btn sm" data-del="${esc(p.id)}" style="color:#FDA4AF">Padam</button></td></tr>`).join('')}</table></div>
+    <div class="row" style="margin:14px 0 10px"><input class="f" id="q" placeholder="Cari nama / sekolah…" style="flex:1;min-width:160px"><select class="f" id="psch" style="width:auto;max-width:100%"><option value="">Semua sekolah (${SL.length})</option>${SL.slice().sort((a, b) => a.nama.localeCompare(b.nama)).map(s => `<option value="${esc(s.k)}">${esc(s.nama)} (${s.list.length})</option>`).join('')}</select><button class="btn sm" id="csv">⬇ CSV</button></div>
+    <div class="card" style="overflow:auto"><table class="t" id="tbl"><tr><th>#</th><th>Nama</th><th>Sekolah</th><th>Kelas</th><th>Mata</th><th>Dijawab</th><th>%</th><th></th></tr>${P.map((p, i) => `<tr data-k="${esc((p.nama + ' ' + p.sekolah).toLowerCase())}" data-s="${esc(skey(p.sekolah))}"><td class="mono">${p.dijawab ? i + 1 : '–'}</td><td>${esc(p.nama)}</td><td>${esc(p.sekolah)}</td><td>${esc(p.kelas || '')}</td><td class="mono">${fmt(p.mata)}</td><td class="mono">${p.dijawab}</td><td class="mono">${pct(p.mata, p.maks)}</td><td style="white-space:nowrap"><button class="btn sm" data-pin="${esc(p.id)}">PIN</button> <button class="btn sm" data-del="${esc(p.id)}" style="color:#FDA4AF">Padam</button></td></tr>`).join('')}</table></div>
+  </div>
+
+  <div data-p="sekolah">
+    <div class="row" style="margin:14px 0 10px"><input class="f" id="sq" placeholder="Cari sekolah…" style="flex:1;min-width:160px"><select class="f" id="ssort" style="width:auto"><option value="mata">Susun: Jumlah mata</option><option value="avg">Susun: Purata mata</option><option value="pel">Susun: Bilangan pelajar</option><option value="nama">Susun: Nama A–Z</option></select><button class="btn sm" id="scsv">⬇ CSV</button></div>
+    <p class="dim" style="font-size:12px;margin:0 0 8px">Ketik nama sekolah untuk melihat semua pelajarnya, pecahan ikut kelas dan muat turun CSV sekolah itu.</p>
+    <div class="card" style="overflow:auto"><table class="t" id="stbl"></table></div>
+    <div id="sdet"></div>
   </div>
 
   <div data-p="tetapan">
@@ -1201,7 +1238,36 @@ async function adminLoad() {
   ['#qs', '#qset', '#qst'].forEach(s => $(s).oninput = () => drawQList());
   drawQList();
   // pelajar
-  $('#q').oninput = e => { const v = e.target.value.toLowerCase(); $$('#tbl tr[data-k]').forEach(tr => tr.style.display = tr.dataset.k.includes(v) ? '' : 'none'); };
+  const filtP = () => { const v = $('#q').value.toLowerCase(), k = $('#psch').value; $$('#tbl tr[data-k]').forEach(tr => tr.style.display = tr.dataset.k.includes(v) && (!k || tr.dataset.s === k) ? '' : 'none'); };
+  $('#q').oninput = filtP; $('#psch').onchange = filtP;
+  // sekolah
+  const csvDl = (rows, name) => { const csv = '\ufeff' + rows.map(r => r.map(v => '"' + String(v ?? '').replace(/"/g, '""') + '"').join(',')).join('\n'); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv'})); a.download = name; a.click(); };
+  const drawS = () => {
+    const v = skey($('#sq').value), o = $('#ssort').value;
+    const L = SL.filter(s => !v || s.k.includes(v)).sort((a, b) => o === 'nama' ? a.nama.localeCompare(b.nama) : o === 'pel' ? b.list.length - a.list.length || b.mata - a.mata : o === 'avg' ? b.avg - a.avg || b.mata - a.mata : b.mata - a.mata || b.list.length - a.list.length);
+    $('#stbl').innerHTML = `<tr><th>#</th><th>Sekolah</th><th>Pelajar</th><th>Aktif</th><th>Jumlah mata</th><th>Purata</th><th>%</th><th>Pelajar terbaik</th></tr>` + (L.length ? L.map((s, i) => { const top = s.list.find(p => p.dijawab); return `<tr data-sk="${esc(s.k)}" style="cursor:pointer"><td class="mono">${i + 1}</td><td style="min-width:170px"><b style="color:var(--cy)">${esc(s.nama)}</b></td><td class="mono">${s.list.length}</td><td class="mono">${s.aktif}</td><td class="mono" style="color:#FCD34D">${fmt(s.mata)}</td><td class="mono">${fmt(s.avg)}</td><td class="mono">${pct(s.mata, s.maks)}</td><td style="font-size:13px">${top ? esc(top.nama) + ` <span class="dim">#${top.rank}</span>` : '<span class="dim">–</span>'}</td></tr>`; }).join('') : '<tr><td colspan="8" class="dim">Tiada sekolah dijumpai.</td></tr>');
+  };
+  const showS = k => {
+    const s = SCH[k]; if (!s) return;
+    $$('#stbl tr[data-sk]').forEach(tr => tr.style.background = tr.dataset.sk === k ? 'rgba(233,164,107,.12)' : '');
+    const kel = {}; s.list.forEach(p => { const c = p.kelas || '(tiada kelas)'; const x = kel[c] || (kel[c] = {n: 0, aktif: 0, mata: 0}); x.n++; if (p.dijawab) x.aktif++; x.mata += p.mata; });
+    const kl = Object.entries(kel).sort((a, b) => b[1].mata - a[1].mata);
+    let sr = 0;
+    $('#sdet').innerHTML = `<div class="card" style="margin-top:14px">
+      <div class="row"><div style="flex:1;min-width:200px"><h3 style="margin:0;font-size:18px">🏫 ${esc(s.nama)}</h3>${Object.keys(s.names).length > 1 ? `<div class="dim" style="font-size:12px">Juga ditulis sebagai: ${Object.keys(s.names).filter(n => n !== s.nama).map(esc).join(' · ')}</div>` : ''}</div>
+      <button class="btn sm" id="sfil">👥 Buka di tab Pelajar</button><button class="btn sm" id="sdl">⬇ CSV sekolah ini</button><button class="btn sm ghost" id="sx">✕</button></div>
+      <div class="grid g4" style="margin-top:12px"><div class="card stat"><b>${s.list.length}</b><span>Pelajar</span></div><div class="card stat"><b>${s.aktif}</b><span>Aktif menjawab</span></div><div class="card stat"><b>${fmt(s.mata)}</b><span>Jumlah mata</span></div><div class="card stat"><b>${pct(s.mata, s.maks)}%</b><span>Ketepatan</span></div></div>
+      ${kl.length > 1 ? `<h4 style="margin:16px 0 6px;font-size:14px">Ikut kelas</h4><div style="overflow:auto"><table class="t"><tr><th>Kelas</th><th>Pelajar</th><th>Aktif</th><th>Jumlah mata</th><th>Purata</th></tr>${kl.map(([c, x]) => `<tr><td><b>${esc(c)}</b></td><td class="mono">${x.n}</td><td class="mono">${x.aktif}</td><td class="mono">${fmt(Math.round(x.mata * 10) / 10)}</td><td class="mono">${x.aktif ? fmt(Math.round(x.mata / x.aktif * 10) / 10) : 0}</td></tr>`).join('')}</table></div>` : ''}
+      <h4 style="margin:16px 0 6px;font-size:14px">Pelajar (${s.list.length})</h4>
+      <div style="overflow:auto"><table class="t"><tr><th>Sek.</th><th>Keseluruhan</th><th>Nama</th><th>Kelas</th><th>Mata</th><th>Dijawab</th><th>%</th><th>Hari aktif</th></tr>${s.list.map(p => `<tr><td class="mono">${p.dijawab ? ++sr : '–'}</td><td class="mono">${p.rank ? '#' + p.rank : '–'}</td><td style="min-width:180px">${esc(p.nama)}${p.rank && prizeOf(p.rank) ? ` <span class="chip am">🎁 ${rm(prizeOf(p.rank))}</span>` : ''}</td><td>${esc(p.kelas || '')}</td><td class="mono">${fmt(p.mata)}</td><td class="mono">${p.dijawab}</td><td class="mono">${pct(p.mata, p.maks)}</td><td class="mono">${p.hari || 0}</td></tr>`).join('')}</table></div></div>`;
+    $('#sx').onclick = () => { $('#sdet').innerHTML = ''; $$('#stbl tr[data-sk]').forEach(tr => tr.style.background = ''); };
+    $('#sfil').onclick = () => { $('#psch').value = k; $('#q').value = ''; filtP(); tab('pelajar'); window.scrollTo({top: 0, behavior: 'smooth'}); };
+    let n = 0; $('#sdl').onclick = () => csvDl([['Kedudukan Sekolah', 'Kedudukan Keseluruhan', 'Nama', 'Sekolah', 'Kelas', 'Mata', 'Dijawab', 'Markah Maks', 'Ketepatan %', 'Hari Aktif']].concat(s.list.map(p => [p.dijawab ? ++n : '', p.rank || '', p.nama, p.sekolah, p.kelas, p.mata, p.dijawab, p.maks, pct(p.mata, p.maks), p.hari || 0])), 'sekolah-' + s.nama.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.csv');
+    $('#sdet').scrollIntoView({behavior: 'smooth', block: 'start'});
+  };
+  drawS(); $('#sq').oninput = drawS; $('#ssort').onchange = drawS;
+  $('#stbl').onclick = e => { const tr = e.target.closest('tr[data-sk]'); if (tr) showS(tr.dataset.sk); };
+  $('#scsv').onclick = () => csvDl([['Sekolah', 'Pelajar', 'Aktif', 'Jumlah Mata', 'Purata Mata (pelajar aktif)', 'Ketepatan %', 'Soalan Dijawab', 'Pelajar Terbaik', 'Kedudukan Pelajar Terbaik']].concat(SL.slice().sort((a, b) => b.mata - a.mata).map(s => { const t = s.list.find(p => p.dijawab); return [s.nama, s.list.length, s.aktif, s.mata, s.avg, pct(s.mata, s.maks), s.dijawab, t ? t.nama : '', t ? t.rank : '']; })), 'sekolah-arena-gkt.csv');
   $('#tbl').onclick = async e => {
     const pinId = e.target.dataset.pin, delId = e.target.dataset.del;
     if (pinId) { const np = await ask('PIN baharu (4 digit) untuk pelajar ini:', {input: true, numeric: true, ph: '••••', yes: 'Tukar PIN'}); if (!np) return; if (!/^\d{4}$/.test(np)) return toast('PIN mesti 4 digit'); try { await adm('resetpin', {target: pinId, pinBaru: np}); toast('PIN ditukar. Beritahu pelajar PIN baharu.'); } catch (err) { toast(err.message); } }
