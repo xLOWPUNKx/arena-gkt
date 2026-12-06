@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ARENA GKT · Bank Soalan Bahagian A</title>
+<meta name="description" content="Bank soalan Grafik Komunikasi Teknikal (3771/1) Bahagian A. Jawab, kumpul mata dan naik ranking!">
+<meta name="theme-color" content="#1E120C">
+<!-- ✏️ TUKAR: alamat domain anda untuk gambar pratonton WhatsApp -->
+<meta property="og:title" content="ARENA GKT · Bank Soalan Bahagian A">
+<meta property="og:description" content="389 soalan sebenar percubaan SPM 2022–2026. Jawab, kumpul mata, naik ranking &amp; menangi hadiah!">
+<meta property="og:image" content="https://gkt.domainanda.com/preview.png">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="x-old-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E120C'/%3E%3Cpath d='M32 10 52 21v22L32 54 12 43V21z' fill='none' stroke='%23E9A46B' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M12 21l20 11 20-11M32 32v22' fill='none' stroke='%23E9A46B' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23F59E0B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1E120C; --bg2:#24160F; --card:#2C1B13; --card2:#3A2419; --line:rgba(240,215,190,.14); --line2:rgba(240,215,190,.26);
+  --tx:#F7EDE3; --tx2:#D2BBA8; --tx3:#A08672;
+  --cy:#E9A46B; --cy2:#C97B45; --am:#F59E0B; --gr:#22C55E; --rd:#F43F5E; --vi:#E07A5F;
+  --r:16px; --sh:0 10px 30px rgba(0,0,0,.35);
+  --fh:'Space Grotesk',system-ui,sans-serif; --fb:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; --fm:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:var(--fb);font-size:15px;line-height:1.5;-webkit-tap-highlight-color:transparent}
+body{min-height:100vh;background:
+  radial-gradient(1200px 600px at 85% -10%,rgba(233,164,107,.14),transparent 60%),
+  radial-gradient(900px 500px at -10% 110%,rgba(224,122,95,.08),transparent 60%),
+  linear-gradient(rgba(240,200,160,.045) 1px,transparent 1px) 0 0/28px 28px,
+  linear-gradient(90deg,rgba(240,200,160,.045) 1px,transparent 1px) 0 0/28px 28px,var(--bg);background-attachment:fixed}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--cy)}
+.wrap{max-width:1060px;margin:0 auto;padding:16px 16px 110px}
+.hide{display:none!important}
+h1,h2,h3{font-family:var(--fh);letter-spacing:-.01em;margin:0}
+.mono{font-family:var(--fm)}
+.muted{color:var(--tx2)} .dim{color:var(--tx3)}
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:rgba(30,18,12,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx)}
+.brand b{font-family:var(--fh);font-size:19px;letter-spacing:.04em}
+.brand b span{color:var(--cy)}
+.brand small{display:block;font-size:11px;color:var(--tx3);letter-spacing:.06em;text-transform:uppercase;margin-top:-3px}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{padding:8px 12px;border-radius:10px;color:var(--tx2);text-decoration:none;font-weight:600;font-size:14px}
+.nav a.on{color:var(--tx);background:var(--card2)}
+.pts{display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.35);color:#FCD34D;font-family:var(--fm);font-weight:700;font-size:14px}
+.botnav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:none;background:rgba(30,18,12,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.botnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--tx3);text-decoration:none;font-size:11px;font-weight:600;padding:6px 0;border-radius:12px}
+.botnav a svg{width:22px;height:22px}
+.botnav a.on{color:var(--cy)}
+@media(max-width:760px){.nav{display:none}.botnav{display:flex}.top .pts{margin-left:auto}}
+/* cards */
+.card{background:linear-gradient(180deg,rgba(58,36,25,.94),rgba(44,27,19,.94));border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--sh)}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))} .g3{grid-template-columns:repeat(3,minmax(0,1fr))} .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:760px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.g2.sm1{grid-template-columns:1fr}}
+.sec{margin:26px 0 12px;display:flex;align-items:end;gap:10px}
+.sec h2{font-size:19px}
+.sec .sp{margin-left:auto}
+.btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line2);background:var(--card2);padding:11px 16px;border-radius:12px;font-weight:600;transition:transform .08s,background .2s,border-color .2s}
+.btn:active{transform:scale(.97)}
+.btn:hover{border-color:var(--cy)}
+.btn.pri{background:linear-gradient(135deg,#E9A46B,#C97B45);border:0;color:#2A140A;box-shadow:0 6px 22px rgba(233,164,107,.28)}
+.btn.amb{background:linear-gradient(135deg,#FBBF24,#F59E0B);border:0;color:#2A1A00}
+.btn.ghost{background:transparent}
+.btn.sm{padding:7px 11px;font-size:13px;border-radius:10px}
+.btn.lg{padding:15px 22px;font-size:16px;border-radius:14px}
+.btn.block{width:100%}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(240,215,190,.12);color:var(--tx2);border:1px solid var(--line)}
+.chip.cy{background:rgba(233,164,107,.12);color:#F5C79E;border-color:rgba(233,164,107,.3)}
+.chip.am{background:rgba(245,158,11,.12);color:#FCD34D;border-color:rgba(245,158,11,.3)}
+.chip.gr{background:rgba(34,197,94,.12);color:#86EFAC;border-color:rgba(34,197,94,.3)}
+.chip.rd{background:rgba(244,63,94,.12);color:#FDA4AF;border-color:rgba(244,63,94,.3)}
+.chip.vi{background:rgba(224,122,95,.12);color:#F4B6A3;border-color:rgba(224,122,95,.3)}
+.bar{height:8px;border-radius:99px;background:rgba(240,215,190,.14);overflow:hidden}
+.bar>i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--cy),#F6C453);transition:width .6s}
+.bar.am>i{background:linear-gradient(90deg,#FBBF24,#F97316)}
+input.f,select.f,textarea.f{width:100%;background:#26170F;border:1px solid var(--line2);border-radius:12px;padding:12px 14px;outline:none;transition:border-color .2s,box-shadow .2s}
+input.f:focus,select.f:focus,textarea.f:focus{border-color:var(--cy);box-shadow:0 0 0 3px rgba(233,164,107,.15)}
+label.l{display:block;font-size:13px;font-weight:600;color:var(--tx2);margin:12px 0 6px}
+.banner{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:rgba(245,158,11,.10);border:1px solid rgba(245,158,11,.3);color:#FDE68A;font-size:14px}
+.banner.cy{background:rgba(233,164,107,.08);border-color:rgba(233,164,107,.3);color:#F8D9BC}
+.empty{padding:30px;text-align:center;color:var(--tx3)}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:22px}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:260px;height:260px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23E9A46B' stroke-opacity='.25' stroke-width='1.5'%3E%3Cpath d='M100 20 170 60v80l-70 40-70-40V60z'/%3E%3Cpath d='M30 60l70 40 70-40M100 100v80'/%3E%3Ccircle cx='100' cy='100' r='88' stroke-dasharray='4 6'/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain;pointer-events:none}
+.hero h1{font-size:26px}
+.hero .big{font-family:var(--fm);font-size:40px;font-weight:700;line-height:1;color:#FCD34D}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--fm);font-size:22px}
+.stat span{font-size:12px;color:var(--tx3);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.ring{--p:0;width:118px;height:118px;border-radius:50%;background:conic-gradient(var(--cy) calc(var(--p)*1%),rgba(240,215,190,.14) 0);display:grid;place-items:center;flex:none}
+.ring>div{width:94px;height:94px;border-radius:50%;background:var(--card);display:grid;place-items:center;text-align:center}
+.ring b{font-family:var(--fm);font-size:22px;display:block;line-height:1}
+.ring small{font-size:11px;color:var(--tx3)}
+.mode{display:flex;flex-direction:column;gap:8px;text-align:left;cursor:pointer;transition:transform .12s,border-color .2s}
+.mode:hover{transform:translateY(-2px);border-color:rgba(233,164,107,.45)}
+.mode .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:21px;background:rgba(233,164,107,.12)}
+.mode h3{font-size:16px}
+.mode p{margin:0;font-size:13px;color:var(--tx2)}
+.setc{cursor:pointer;display:flex;flex-direction:column;gap:10px;transition:transform .12s,border-color .2s}
+.setc:hover{transform:translateY(-2px);border-color:rgba(233,164,107,.45)}
+.setc .yr{font-family:var(--fm);font-size:12px;color:var(--cy);font-weight:700}
+.setc h3{font-size:15px;line-height:1.3}
+.tabs{display:flex;gap:6px;background:var(--bg2);padding:5px;border-radius:14px;border:1px solid var(--line);overflow:auto}
+.tabs button{flex:1;border:0;background:transparent;padding:9px 12px;border-radius:10px;font-weight:600;color:var(--tx2);white-space:nowrap}
+.tabs button.on{background:var(--card2);color:var(--tx);box-shadow:inset 0 0 0 1px var(--line2)}
+/* auth */
+.auth{max-width:440px;margin:6vh auto 0}
+.logo-big{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:20px;text-align:center}
+.logo-big b{font-family:var(--fh);font-size:34px;letter-spacing:.06em}
+.logo-big b span{color:var(--cy)}
+.pinrow{display:flex;gap:8px}
+.pinrow input{text-align:center;font-family:var(--fm);font-size:22px;letter-spacing:.3em}
+/* quiz */
+.qhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.qprog{flex:1;min-width:120px}
+.timer{font-family:var(--fm);font-weight:700;padding:5px 10px;border-radius:10px;background:var(--card2);border:1px solid var(--line)}
+.qcard{padding:0;overflow:hidden}
+.qmeta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+.qimg{position:relative;background:#fff;cursor:zoom-in;line-height:0}
+.qimg img{width:100%;height:auto;display:block}
+.qimg .zoom{position:absolute;right:10px;top:10px;background:rgba(30,18,12,.8);color:#fff;border:0;border-radius:10px;padding:6px 10px;font-size:12px;line-height:1.2}
+.qimg canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.qimg.drawoff canvas{pointer-events:none;touch-action:auto}
+.qbody{padding:16px}
+.qtext{font-size:16px;font-weight:600;margin-bottom:14px}
+.part{padding:12px;border-radius:12px;background:rgba(11,20,39,.6);border:1px solid var(--line);margin-bottom:10px}
+.part .pl{font-size:13px;font-weight:600;color:var(--tx2);margin-bottom:8px}
+.part.ok{border-color:rgba(34,197,94,.55);background:rgba(34,197,94,.07)}
+.part.bad{border-color:rgba(244,63,94,.55);background:rgba(244,63,94,.06)}
+.fb{margin-top:8px;font-size:13px}
+.fb b{color:#86EFAC}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{flex:1;min-width:70px;border:1px solid var(--line2);background:#26170F;padding:10px 12px;border-radius:10px;font-weight:600}
+.seg button.on{border-color:var(--cy);background:rgba(233,164,107,.14);color:#F8D9BC}
+.seg button.right{border-color:var(--gr);background:rgba(34,197,94,.16)}
+.seg button.wrong{border-color:var(--rd);background:rgba(244,63,94,.14)}
+.steps{display:flex;flex-direction:column;gap:8px}
+.step{display:flex;gap:10px;align-items:center;padding:10px;border-radius:12px;background:#26170F;border:1px solid var(--line)}
+.step .t{flex:1;font-size:14px}
+.step select,.step .given{width:58px;height:44px;border-radius:10px;text-align:center;font-family:var(--fm);font-weight:700;font-size:18px;flex:none}
+.step select{background:#2E1C13;border:1.5px dashed rgba(233,164,107,.6);color:#F8D9BC;text-align-last:center;appearance:none;-webkit-appearance:none}
+.step .given{display:grid;place-items:center;background:rgba(240,215,190,.12);color:var(--tx2);border:1px solid var(--line)}
+.step.ok{border-color:rgba(34,197,94,.55)} .step.bad{border-color:rgba(244,63,94,.55)}
+.step .ans{font-family:var(--fm);font-size:12px;color:#86EFAC;flex:none}
+.tools{display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--bg2)}
+.tools .btn.on{border-color:var(--cy);color:#F8D9BC;background:rgba(233,164,107,.12)}
+.result{display:flex;align-items:center;gap:14px;padding:14px 16px;border-top:1px solid var(--line);background:var(--bg2)}
+.result .sc{font-family:var(--fm);font-size:28px;font-weight:700}
+.result.full .sc{color:#86EFAC} .result.half .sc{color:#FCD34D} .result.zero .sc{color:#FDA4AF}
+.skema{margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid var(--line2);background:#fff;line-height:0}
+.skema img{width:100%;display:block}
+.rub label{display:flex;gap:10px;align-items:center;padding:10px;border-radius:10px;background:#26170F;border:1px solid var(--line);margin-bottom:6px;cursor:pointer;font-size:14px}
+.rub input{width:20px;height:20px;accent-color:var(--cy)}
+.qfoot{display:flex;gap:10px;padding:14px 16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.qfoot .sp{flex:1}
+/* ranking */
+.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:10px;align-items:end;margin:6px 0 16px}
+.pod{text-align:center;padding:14px 8px;border-radius:16px;background:var(--card);border:1px solid var(--line);position:relative}
+.pod .av{width:52px;height:52px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font-family:var(--fh);font-weight:700;font-size:20px;color:#1E120C}
+.pod.p1{padding-top:22px;border-color:rgba(251,191,36,.5);background:linear-gradient(180deg,rgba(251,191,36,.14),var(--card))}
+.pod.p1 .av{width:64px;height:64px;font-size:24px;background:linear-gradient(135deg,#FDE68A,#F59E0B);box-shadow:0 0 30px rgba(245,158,11,.45)}
+.pod.p2 .av{background:linear-gradient(135deg,#F1F5F9,#94A3B8)} .pod.p3 .av{background:linear-gradient(135deg,#FED7AA,#C2410C)}
+.pod .nm{font-weight:700;font-size:13px;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.pod .sk{font-size:11px;color:var(--tx3);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pod .pt{font-family:var(--fm);font-weight:700;color:#FCD34D;margin-top:4px}
+.pod .md{position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-size:22px}
+.rk{display:flex;flex-direction:column;gap:6px}
+.rrow{display:grid;grid-template-columns:42px 1fr auto auto;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.rrow.me{border-color:var(--cy);background:linear-gradient(90deg,rgba(233,164,107,.14),var(--card))}
+.rrow .n{font-family:var(--fm);font-weight:700;color:var(--tx2);text-align:center}
+.rrow .who b{display:block;font-size:14px;line-height:1.25}
+.rrow .who span{font-size:12px;color:var(--tx3)}
+.rrow .v{text-align:right;font-family:var(--fm)}
+.rrow .v b{display:block;color:#FCD34D;font-size:16px}
+.rrow .v span{font-size:11px;color:var(--tx3)}
+/* badges */
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.badge{text-align:center;padding:14px 8px;border-radius:14px;background:var(--card);border:1px solid var(--line);opacity:.4;filter:grayscale(1)}
+.badge.on{opacity:1;filter:none;border-color:rgba(245,158,11,.4);background:linear-gradient(180deg,rgba(245,158,11,.1),var(--card))}
+.badge .e{font-size:30px}
+.badge b{display:block;font-size:13px;margin-top:4px}
+.badge span{font-size:11px;color:var(--tx3)}
+.topicrow{display:grid;grid-template-columns:1fr 110px 54px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);cursor:pointer}
+.topicrow:last-child{border-bottom:0}
+.topicrow .nm{font-size:14px;font-weight:600}
+.topicrow .pc{font-family:var(--fm);font-size:12px;color:var(--tx2);text-align:right}
+/* overlay */
+.ov{position:fixed;inset:0;z-index:60;background:rgba(20,10,5,.86);display:flex;align-items:center;justify-content:center;padding:16px}
+.ov .box{max-width:520px;width:100%;max-height:92vh;overflow:auto}
+.zoomov{position:fixed;inset:0;z-index:70;background:rgba(20,10,5,.94);overflow:auto;padding:56px 10px 20px;touch-action:pan-x pan-y pinch-zoom}
+.zoomov img{display:block;margin:0 auto;background:#fff;max-width:none;border-radius:8px}
+.zoomov .zbar{position:fixed;top:10px;left:0;right:0;display:flex;justify-content:center;gap:8px;z-index:71}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);opacity:0;z-index:90;padding:12px 18px;border-radius:12px;background:#26170F;border:1px solid var(--line2);box-shadow:var(--sh);font-weight:600;transition:.3s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.demo-tag{position:fixed;left:10px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:40;font-size:11px;font-weight:700;padding:4px 8px;border-radius:8px;background:rgba(224,122,95,.2);border:1px solid rgba(224,122,95,.5);color:#F9D3C7}
+@media(min-width:761px){.demo-tag{bottom:14px}}
+.pop{animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
+.float-pts{position:fixed;z-index:95;font-family:var(--fm);font-weight:700;font-size:26px;color:#FCD34D;pointer-events:none;animation:up 1.2s ease-out forwards;text-shadow:0 2px 12px rgba(245,158,11,.6)}
+@keyframes up{0%{opacity:0;transform:translateY(10px) scale(.8)}20%{opacity:1;transform:translateY(0) scale(1.1)}100%{opacity:0;transform:translateY(-70px)}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:96}
+table.t{width:100%;border-collapse:collapse;font-size:13px}
+table.t th,table.t td{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+table.t th{color:var(--tx3);font-weight:600;font-size:12px;text-transform:uppercase}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.claim{border:1px dashed rgba(245,158,11,.6);background:rgba(245,158,11,.07)}
+.code{font-family:var(--fm);font-size:24px;font-weight:700;letter-spacing:.08em;color:#FCD34D}
+.foot{margin-top:40px;text-align:center;font-size:12px;color:var(--tx3)}
+.logo-sm{width:40px;height:40px;border-radius:11px;box-shadow:0 0 0 1px rgba(240,215,190,.25),0 6px 16px rgba(0,0,0,.35)}
+.logo-lg{width:104px;height:104px;border-radius:24px;box-shadow:0 0 0 1px rgba(240,215,190,.3),0 14px 40px rgba(0,0,0,.5)}
+.credit{max-width:1060px;margin:0 auto;padding:22px 16px calc(96px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--line)}
+.credit .c1{font-size:13px;color:var(--tx2);white-space:pre-line}
+.credit .c1 b{color:var(--cy)}
+.credit .c2{font-size:11px;color:var(--tx3);margin-top:4px}
+@media(min-width:761px){.credit{padding-bottom:28px}}
+.wrap{padding-bottom:30px}
+.qb{border:1px dashed var(--line2);border-radius:14px;padding:14px;margin-bottom:10px;background:rgba(38,23,15,.6)}
+.qb .hd{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-weight:700}
+.qb .hd .x{margin-left:auto}
+.thumb{max-width:100%;max-height:180px;border-radius:10px;background:#fff;display:block;margin-top:8px}
+.f.up{text-transform:uppercase}
+.prz{flex:none;font-size:12px;font-weight:700;color:#1E120C;background:linear-gradient(135deg,#FCD34D,#F59E0B);border-radius:999px;padding:3px 9px;margin-right:4px;white-space:nowrap}
+.prizes{background:linear-gradient(135deg,rgba(245,158,11,.14),rgba(201,123,69,.08));border-color:rgba(245,158,11,.35)}
+.pzrow{display:flex;gap:8px;flex-wrap:wrap}
+.pz{flex:1 0 64px;text-align:center;padding:8px 6px;border-radius:12px;background:rgba(30,18,12,.55);border:1px solid var(--line)}
+.pz span{display:block;font-size:11px;color:var(--tx3)}.pz b{font-family:'Space Grotesk',sans-serif;font-size:16px;color:#FCD34D}
+.pz.t1{border-color:#F59E0B;background:rgba(245,158,11,.18)}.pz.t2{border-color:#CBD5E1}.pz.t3{border-color:#C97B45}
+.wrapban{text-decoration:none;color:inherit;background:linear-gradient(135deg,rgba(245,158,11,.22),rgba(224,122,95,.18));border-color:#F59E0B}
+.wrapv{max-width:520px;margin:6px auto 0}
+.wdots{display:flex;gap:5px;margin-bottom:10px}.wdots i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.12)}.wdots i.done{background:var(--cy2)}.wdots i.on{background:var(--am)}
+.wslide{min-height:440px;border-radius:24px;padding:34px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;
+  background:radial-gradient(120% 80% at 20% 0%,rgba(245,158,11,.28),transparent 60%),radial-gradient(100% 90% at 100% 100%,rgba(224,122,95,.25),transparent 60%),linear-gradient(160deg,#3A2419,#1E120C);border:1px solid var(--line2);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.wslide.in>*{animation:wIn .6s cubic-bezier(.2,.8,.2,1) both}.wslide.in>*:nth-child(2){animation-delay:.12s}.wslide.in>*:nth-child(3){animation-delay:.24s}.wslide.in>*:nth-child(4){animation-delay:.36s}.wslide.in>*:nth-child(5){animation-delay:.48s}
+@keyframes wIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.wk{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cy);font-weight:700;margin-bottom:12px}
+.wh{font-family:'Space Grotesk',sans-serif;font-size:46px;line-height:1.02;margin:0 0 18px}
+.wbig{font-family:'Space Grotesk',sans-serif;font-size:76px;font-weight:700;line-height:1;color:var(--tx)}.wbig.gold{color:#FCD34D;text-shadow:0 0 40px rgba(245,158,11,.45)}
+.wmid{font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700;line-height:1.15}
+.wu{font-size:15px;color:var(--tx2);margin-top:6px}.wp{color:var(--tx2);font-size:15px;line-height:1.6;margin:16px 0 0}.wp span{color:var(--tx3);font-size:13px}
+.wemo{font-size:52px;letter-spacing:6px;line-height:1.3}.wtap{margin-top:26px;font-size:12px;color:var(--tx3)}
+.wnav{display:flex;justify-content:space-between;margin-top:12px}
+.wform{width:100%;text-align:left;margin-top:16px;cursor:auto}
+.pdfv{position:relative;display:inline-block;max-width:100%;touch-action:none;cursor:crosshair;background:#fff;border-radius:8px;overflow:hidden}
+.pdfv canvas{display:block;max-width:100%;max-height:calc(100vh - 220px);width:auto;height:auto}
+.pdfsel{position:absolute;border:2px solid #F59E0B;background:rgba(245,158,11,.15);pointer-events:none}
+.qrow td{vertical-align:top}.qrow.hid{opacity:.5}
+.qprev{width:64px;height:44px;object-fit:cover;border-radius:6px;background:#fff;display:block;cursor:zoom-in}
+.pzin{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:12px}
+.pzi{display:flex;align-items:center;gap:6px}.pzi span{flex:none;width:30px;font-weight:700;color:#FCD34D;font-size:13px}.pzi input{padding:8px 10px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="#/">
+    <img src="logo.png" alt="Logo GKT" class="logo-sm">
+    <div><b>ARENA <span>GKT</span></b><small>Bank Soalan Bahagian A</small></div>
+  </a>
+  <nav class="nav" id="nav"></nav>
+  <div class="pts hide" id="topPts" title="Mata ranking anda">★ <span>0</span></div>
+</div></header>
+<main class="wrap" id="app"></main>
+<footer class="credit" id="credit"></footer>
+<nav class="botnav" id="botnav"></nav>
+<div class="toast" id="toast"></div>
+<canvas id="confetti"></canvas>
+<script src="soalan.js"></script>
+<script>
+/* ===================== KONFIGURASI ===================== */
+/* ✏️ TUKAR: tampal URL Web App Google Apps Script (berakhir /exec). Biarkan kosong untuk MOD DEMO. */
+const API_URL = '';
+const NAMA_APP = 'ARENA GKT';
+/* ✏️ Teks kaki halaman (boleh juga ditukar dalam Mod Pentadbir → Tetapan) */
+const KREDIT = 'Dibangunkan oleh Cikgu Muhammad Hazziq bin Yahaya\nGuru Grafik Komunikasi Teknikal, SMK Seri Pagi, Seremban, Negeri Sembilan';
+/* ======================================================= */
+
+const B = window.BANK || {questions:[],sets:[],topics:{}};
+const TOPICS = B.topics;
+let Q, QALL, QBY, SETS, SETBY, TOTAL_Q, TOTAL_M, HIDDEN = new Set(), EXTRA = {questions: [], sembunyi: []};
+const BASE_ID = new Set(B.questions.map(q => q.id));
+function reindex() {
+  /* soalan guru + suntingan soalan asal (ID sama = ganti) + soalan tersembunyi */
+  const extra = (EXTRA.questions || []).filter(q => q && q.id && q.parts && q.parts.length);
+  const ov = {}; extra.forEach(q => { if (BASE_ID.has(q.id)) ov[q.id] = q; });
+  HIDDEN = new Set(EXTRA.sembunyi || []);
+  QALL = B.questions.map(q => ov[q.id] ? Object.assign({}, q, ov[q.id], {id: q.id, set: q.set, no: q.no, edited: true}) : q)
+    .concat(extra.filter(q => !BASE_ID.has(q.id)).map(q => Object.assign({guru: true}, q)));
+  QBY = {}; QALL.forEach(q => QBY[q.id] = q);
+  Q = QALL.filter(q => !HIDDEN.has(q.id));
+  const bs = {}; B.sets.forEach(s => bs[s.code] = Object.assign({}, s, {n: 0, marks: 0}));
+  Q.forEach(q => { const s = bs[q.set] || (bs[q.set] = {code: q.set, title: q.setTitle || q.set, year: +q.year || new Date().getFullYear(), n: 0, marks: 0, guru: true}); s.n++; s.marks += q.marks; });
+  SETS = Object.values(bs).filter(s => s.n); SETBY = {}; Object.values(bs).forEach(s => SETBY[s.code] = s);
+  TOTAL_Q = Q.length; TOTAL_M = Q.reduce((a, q) => a + q.marks, 0);
+}
+const DEMO = !API_URL;
+try { EXTRA = JSON.parse(localStorage.getItem('arena_extra') || '{"questions":[],"sembunyi":[]}'); } catch (e) {}
+reindex();
+
+/* ---------- util ---------- */
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => (Math.round(n * 10) / 10).toLocaleString('ms-MY');
+const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  del(k) { try { localStorage.removeItem(k); } catch (e) {} }
+};
+function toast(msg, ms = 2400) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), ms); }
+function ask(msg, o = {}) {
+  return new Promise(res => {
+    const ov = document.createElement('div'); ov.className = 'ov';
+    ov.innerHTML = `<div class="card box pop" role="dialog" aria-modal="true"><p style="margin:0 0 14px;font-size:15px;white-space:pre-line">${esc(msg)}</p>${o.input ? `<input class="f mono" id="askin" ${o.numeric ? 'inputmode="numeric"' : ''} placeholder="${esc(o.ph || '')}" style="margin-bottom:12px">` : ''}<div class="row" style="justify-content:flex-end"><button class="btn ghost" data-v="0">${esc(o.no || 'Batal')}</button><button class="btn ${o.danger ? '' : 'pri'}" data-v="1" ${o.danger ? 'style="background:#BE123C;border:0;color:#fff"' : ''}>${esc(o.yes || 'Ya')}</button></div></div>`;
+    document.body.appendChild(ov); const inp = $('#askin', ov); (inp || $('[data-v="1"]', ov)).focus();
+    const done = v => { ov.remove(); res(v); };
+    ov.onclick = e => { const v = e.target.dataset.v; if (e.target === ov || v === '0') done(o.input ? null : false); if (v === '1') done(o.input ? inp.value.trim() : true); };
+    if (inp) inp.onkeydown = e => { if (e.key === 'Enter') done(inp.value.trim()); };
+  });
+}
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const initials = n => String(n || '?').trim().split(/\s+/).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+const upSchool = s => String(s || '').trim().replace(/\s+/g, ' ').toUpperCase();
+const cleanName = s => String(s || '').trim().replace(/\s+/g, ' ').toUpperCase();
+function today() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+
+/* ---------- penyemak jawapan ---------- */
+function norm(s) {
+  return (' ' + String(s || '').toLowerCase()
+    .normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .replace(/[−–—-]/g, ' minus ').replace(/\+/g, ' plus ')
+    .replace(/(\d)([a-z])/g, '$1 $2').replace(/([a-z])(\d)/g, '$1 $2')
+    .replace(/[^a-z0-9]+/g, ' ') + ' ').replace(/\s+/g, ' ');
+}
+function lev(a, b) {
+  if (a === b) return 0; const m = a.length, n = b.length; if (!m) return n; if (!n) return m;
+  let p = Array.from({length: n + 1}, (_, i) => i);
+  for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; }
+  return p[n];
+}
+const wordEq = (w, t) => w === t || (t.length >= 5 && Math.abs(w.length - t.length) <= 2 && lev(w, t) <= (t.length >= 9 ? 2 : 1));
+function matchTok(T, tok) {
+  let exact = false;
+  if (/^".*"$/.test(tok)) { exact = true; tok = tok.slice(1, -1); }
+  const nt = norm(tok).trim(); if (!nt) return false;
+  if (exact) return T.n.includes(' ' + nt + ' ');
+  const tw = nt.split(' ');
+  if (tw.length > 1) {
+    if (nt.replace(/ /g, '').length >= 5 && T.c.includes(nt.replace(/ /g, ''))) return true;
+    for (let i = 0; i + tw.length <= T.w.length; i++) if (tw.every((t, j) => wordEq(T.w[i + j], t))) return true;
+    return false;
+  }
+  if (nt.length < 4) return T.w.includes(nt);
+  return T.c.includes(nt) || T.w.some(w => wordEq(w, nt));
+}
+function matchSpec(input, spec) {
+  const n = norm(input); const T = {n, w: n.trim().split(' ').filter(Boolean), c: n.replace(/ /g, '')};
+  if (!T.w.length) return false;
+  const [pos, ...neg] = spec.split('!');
+  if (neg.some(x => T.w.includes(norm(x).trim()))) return false;
+  return pos.split('+').every(t => matchTok(T, t.trim()));
+}
+const matchAny = (input, specs) => specs.some(s => matchSpec(input, s));
+
+/* ---------- storan pelajar & rekod ---------- */
+let USER = store.get('arena_user', null);
+let REKOD = {}; // qid -> [skor, maks, masa]
+let SETTINGS = {musim: 'Musim ' + new Date().getFullYear(), pengumuman: '', topN: 10, kredit: '', hadiah: [], wrapTarikh: '', wrapped: false, wrapMusim: '', musimId: '', telegram: 'hazziqyahaya'};
+const tg = () => String(SETTINGS.telegram || 'hazziqyahaya').replace(/^@/, '');
+const tgLink = () => `<a href="https://t.me/${esc(tg())}" target="_blank" rel="noopener">@${esc(tg())}</a>`;
+let HADIAH_SAYA = null; // {rank, rm, status} selepas musim diwrap
+const prizeOf = n => (n >= 1 && n <= (SETTINGS.topN || 10) && SETTINGS.hadiah && SETTINGS.hadiah[n - 1]) ? +SETTINGS.hadiah[n - 1] : 0;
+const rm = v => 'RM' + (Math.round(v * 100) / 100).toLocaleString('ms-MY', {minimumFractionDigits: v % 1 ? 2 : 0});
+/* semakan kata laluan pentadbir (MOD DEMO sahaja; mod sebenar disemak oleh pelayan) */
+const ADMIN_DEMO = ['1d464c09e010b16219108e224466a9b9aa446952f8e95ce0c24905d6b8cd09f1', '99d21e78274498ef0e429da7c0156901845678e60822b115718a7c01df1cb08b'];
+async function pwHash(pw) {
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(String(pw)), 'PBKDF2', false, ['deriveBits']);
+  const b = await crypto.subtle.deriveBits({name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode('arena-gkt-demo'), iterations: 100000}, k, 256);
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+}
+let BOARD = null, BOARD_AT = 0;
+function loadRekod() { REKOD = USER ? store.get('arena_rekod_' + USER.id, {}) : {}; }
+function saveRekod() { if (USER) store.set('arena_rekod_' + USER.id, REKOD); }
+function queue() { return USER ? store.get('arena_q_' + USER.id, []) : []; }
+function setQueue(a) { if (USER) store.set('arena_q_' + USER.id, a); }
+function myStats() {
+  let mata = 0, maks = 0, n = 0; const days = new Set();
+  for (const k in REKOD) { const r = REKOD[k]; if (!QBY[k]) continue; mata += r[0]; maks += r[1]; n++; if (r[2]) days.add(String(r[2]).slice(0, 10)); }
+  return {mata: Math.round(mata * 10) / 10, maks, n, acc: pct(mata, maks), days: days.size};
+}
+
+/* Musim baharu: guru reset ranking → rekod tempatan pelajar dikosongkan supaya boleh kumpul mata semula.
+   Soalan tidak terjejas. */
+function syncSeason(mid) {
+  if (!USER || !mid) return false;
+  const k = 'arena_musim_' + USER.id; const old = store.get(k, null);
+  store.set(k, mid);
+  if (old && old !== mid) { REKOD = {}; saveRekod(); setQueue(queue().filter(j => j.mu === mid)); updateTopPts(); return true; }
+  return false;
+}
+function applyServerRekod(r) {
+  if (r.musimId) syncSeason(r.musimId);
+  REKOD = Object.assign({}, r.rekod || {});
+  queue().forEach(j => { if (!REKOD[j.q]) REKOD[j.q] = [j.s, j.m, j.t]; }); // jawapan belum dihantar kekal
+  if (r.hadiah !== undefined) HADIAH_SAYA = r.hadiah || null;
+  saveRekod(); updateTopPts();
+}
+
+/* ---------- API (jauh / demo) ---------- */
+const API = {
+  async call(payload) {
+    if (DEMO) return Demo.handle(payload);
+    const r = await fetch(API_URL, {method: 'POST', body: JSON.stringify(payload)});
+    const j = await r.json(); if (!j.ok) throw new Error(j.msg || 'Ralat pelayan'); return j;
+  }
+};
+/* Pelayan tiruan untuk MOD DEMO (tiada Google Sheet). Data disimpan dalam pelayar ini sahaja. */
+const Demo = {
+  db() {
+    let d = store.get('arena_demo_db', null);
+    if (!d) {
+      const sk = ['SMK SERI MUTIARA', 'SMK DATO BENTARA', 'SMK TAMAN MELATI', 'SMK BANDAR BARU', 'SM TEKNIK JASIN'];
+      const nm = ['NUR AISYAH BINTI ROSLAN', 'MUHAMMAD HAZIQ BIN AZMAN', 'TAN WEI JIE', 'SITI HAJAR BINTI KAMAL', 'ARVIN A/L RAJAN', 'AHMAD DANIAL BIN ZAKI', 'NURUL IMAN BINTI HASHIM', 'LIM KAI XUAN', 'MUHAMMAD AMIRUL BIN SALLEH', 'PUTERI BALQIS BINTI IDRIS', 'HARIZ IRFAN BIN MOHD NOOR', 'KAVITHA A/P MURUGAN', 'ADAM HAIKAL BIN YUSOF', 'NUR SYAFIQAH BINTI AZHAR', 'CHONG MEI LING', 'IRFAN HAKIMI BIN RAZAK'];
+      let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+      d = {pelajar: nm.map((n, i) => { const dj = Math.floor(20 + rnd() * 160); const mk = Math.round(dj * 2.03); const mt = Math.round(mk * (0.5 + rnd() * 0.45)); return {id: 'D' + i, nama: n, sekolah: sk[i % sk.length], kelas: '5 ' + ['AMANAH', 'BESTARI', 'CEKAL', 'DEDIKASI'][i % 4], pin: '0000', mata: mt, dijawab: dj, maks: mk, hari: 1 + Math.floor(rnd() * 20), rekod: {}, kod: ''}; }),
+        tetapan: {musim: 'Musim ' + new Date().getFullYear() + ' (DEMO)', pengumuman: 'Ini MOD DEMO. Data hanya disimpan dalam pelayar ini.', topN: 10, kredit: '', hadiah: [100, 70, 50, 30, 30, 20, 20, 20, 20, 20], wrapTarikh: '', wrapped: false, wrapMusim: '', adminHash: ''}, soalan: [], arkib: []};
+      store.set('arena_demo_db', d);
+    }
+    return d;
+  },
+  save(d) { store.set('arena_demo_db', d); },
+  pub(p) { return {id: p.id, nama: p.nama, sekolah: p.sekolah, kelas: p.kelas, mata: p.mata, dijawab: p.dijawab, maks: p.maks, hari: p.hari}; },
+  tset(T) { return {musim: T.musim, pengumuman: T.pengumuman, topN: T.topN, kredit: T.kredit || '', hadiah: (T.hadiah || []).some(v => v > 0) ? T.hadiah : [], wrapTarikh: T.wrapTarikh || '', wrapped: !!T.wrapped, wrapMusim: T.wrapMusim || '', musimId: String(T.musimId || '1'), telegram: T.telegram || 'hazziqyahaya'}; },
+  autoWrap(d) { const T = d.tetapan; if (!T.wrapped && T.wrapTarikh && today() >= T.wrapTarikh) this.wrap(d); },
+  wrap(d) {
+    const T = d.tetapan; if (T.wrapped) throw new Error('Musim ini sudah diwrap.');
+    const list = rankList(d.pelajar.map(p => this.pub(p))); const t = new Date().toISOString();
+    d.arkib = (d.arkib || []).filter(a => a.musim !== T.musim).concat(list.map((p, i) => { const v = i < T.topN ? +(T.hadiah[i] || 0) : 0; return {musim: T.musim, rank: i + 1, ...p, rm: v, status: v > 0 ? 'BELUM TUNTUT' : '-', akaun: '', telefon: '', qr: '', tuntutPada: '', bayarPada: '', beku: t}; }));
+    T.wrapped = true; T.wrapMusim = T.musim; this.save(d); return list.length;
+  },
+  ark(d) { return (d.arkib || []).filter(a => a.musim === d.tetapan.wrapMusim).sort((a, b) => a.rank - b.rank); },
+  async handle(x) {
+    await new Promise(r => setTimeout(r, 180));
+    const d = this.db(); const T = d.tetapan;
+    const nk = v => String(v || '').toUpperCase().replace(/[^A-Z0-9]+/g, '');
+    if (!T.musimId) T.musimId = '1';
+    const find = () => { const p = d.pelajar.find(p => p.id === x.id && p.token === x.token); if (!p) throw new Error('Sesi tamat. Sila log masuk semula.'); return p; };
+    if (x.a === 'daftar') {
+      if (d.pelajar.some(p => nk(p.nama) === nk(x.nama) && nk(p.sekolah) === nk(x.sekolah))) throw new Error('Nama ini sudah didaftarkan di sekolah tersebut. Sila log masuk.');
+      const p = {id: 'P' + Date.now().toString(36), token: Math.random().toString(36).slice(2), nama: x.nama, sekolah: x.sekolah, kelas: x.kelas || '', pin: x.pin, mata: 0, dijawab: 0, maks: 0, hari: 0, rekod: {}, kod: ''};
+      d.pelajar.push(p); this.save(d); return {ok: true, user: {id: p.id, token: p.token, nama: p.nama, sekolah: p.sekolah, kelas: p.kelas}, rekod: {}};
+    }
+    if (x.a === 'masuk') {
+      const p = d.pelajar.find(p => nk(p.nama) === nk(x.nama) && nk(p.sekolah) === nk(x.sekolah));
+      if (!p || p.pin !== x.pin) throw new Error('Nama, sekolah atau PIN tidak sepadan. Lupa PIN? Hubungi admin di Telegram @' + (T.telegram || 'hazziqyahaya') + '.');
+      if (!p.token) p.token = Math.random().toString(36).slice(2); this.save(d);
+      return {ok: true, user: {id: p.id, token: p.token, nama: p.nama, sekolah: p.sekolah, kelas: p.kelas}, rekod: p.rekod};
+    }
+    if (x.a === 'saya') { const p = find(); const o = {ok: true, rekod: p.rekod, musimId: String(T.musimId)}; if (T.wrapped) { const a = this.ark(d).find(a => a.id === p.id); if (a) o.hadiah = {rank: a.rank, rm: a.rm, status: a.status}; } return o; }
+    if (x.a === 'hantar') {
+      const p = find(); this.autoWrap(d); if (T.wrapped) return {ok: true, diterima: 0, beku: true};
+      const day = today(); let add = 0;
+      (x.jawapan || []).forEach(j => { if (!QBY[j.q] || p.rekod[j.q] || (j.mu !== undefined && String(j.mu) !== String(T.musimId))) return; const m = QBY[j.q].marks; const s = Math.max(0, Math.min(m, +j.s || 0)); p.rekod[j.q] = [s, m, j.t || day]; add++; });
+      const vals = Object.values(p.rekod); p.mata = Math.round(vals.reduce((a, r) => a + r[0], 0) * 10) / 10; p.maks = vals.reduce((a, r) => a + r[1], 0); p.dijawab = vals.length;
+      p.hari = new Set(vals.map(r => String(r[2]).slice(0, 10))).size; this.save(d); return {ok: true, diterima: add};
+    }
+    if (x.a === 'ranking') { this.autoWrap(d); return {ok: true, tetapan: this.tset(T), pelajar: T.wrapped ? this.ark(d).map(a => ({id: a.id, nama: a.nama, sekolah: a.sekolah, kelas: a.kelas, mata: a.mata, dijawab: a.dijawab, maks: a.maks, rm: a.rm, status: a.status})) : d.pelajar.map(p => this.pub(p))}; }
+    if (x.a === 'soalan') return {ok: true, soalan: (d.soalan || []).filter(q => q.aktif !== 'PADAM' && q.parts), sembunyi: (d.soalan || []).filter(q => q.aktif === 'TIDAK').map(q => q.id)};
+    if (x.a === 'tuntuthadiah') {
+      const p = find(); if (!T.wrapped) throw new Error('Musim belum diwrap.');
+      const a = this.ark(d).find(a => a.id === p.id); if (!a || !(a.rm > 0)) throw new Error('Anda tidak tersenarai untuk hadiah musim ini.');
+      if (a.status === 'DIBAYAR') throw new Error('Hadiah anda sudah dibayar.');
+      if (String(x.namaAkaun || '').trim().length < 3) throw new Error('Isi nama pemilik akaun / e-dompet.');
+      if (String(x.telefon || '').replace(/\D/g, '').length < 9) throw new Error('Isi nombor telefon yang sah.');
+      if (!/^data:image\//.test(x.qr || '')) throw new Error('Muat naik gambar kod QR DuitNow / e-dompet anda.');
+      Object.assign(a, {status: 'DITUNTUT', akaun: String(x.namaAkaun).trim(), telefon: String(x.telefon).trim(), qr: x.qr, tuntutPada: new Date().toISOString()});
+      try { this.save(d); } catch (e) { throw new Error('Storan pelayar penuh (MOD DEMO). Guna gambar lebih kecil.'); }
+      return {ok: true, status: 'DITUNTUT'};
+    }
+    if (x.a === 'admin') {
+      const h = await pwHash(x.pin || '');
+      if (T.adminHash ? h !== T.adminHash : !ADMIN_DEMO.includes(h)) throw new Error('Kata laluan pentadbir salah.');
+      if (x.op === 'masuk') { this.autoWrap(d); return {ok: true, tetapan: this.tset(T), pelajar: d.pelajar.map(p => this.pub(p)), arkib: T.wrapped ? this.ark(d).filter(a => a.rm > 0) : []}; }
+      if (x.op === 'simpan') {
+        const t = Object.assign({}, x.tetapan);
+        if (t.kataLaluan) { if (t.kataLaluan.length < 6) throw new Error('Kata laluan pentadbir mesti 6–40 aksara.'); T.adminHash = await pwHash(t.kataLaluan); }
+        delete t.kataLaluan; Object.assign(T, t); this.save(d); return {ok: true};
+      }
+      if (x.op === 'wrapmusim') return {ok: true, n: this.wrap(d)};
+      if (x.op === 'batalwrap') { if (!T.wrapped) throw new Error('Musim belum diwrap.'); if (this.ark(d).some(a => a.status === 'DIBAYAR')) throw new Error('Ada hadiah yang sudah dibayar — wrap tidak boleh dibatalkan.'); d.arkib = d.arkib.filter(a => a.musim !== T.wrapMusim); T.wrapped = false; T.wrapMusim = ''; T.wrapTarikh = ''; this.save(d); return {ok: true}; }
+      if (x.op === 'bayar') { const a = this.ark(d).find(a => a.id === x.target); if (!a) throw new Error('Pemenang tidak dijumpai.'); const paid = x.dibayar !== false; a.status = paid ? 'DIBAYAR' : (a.qr ? 'DITUNTUT' : 'BELUM TUNTUT'); a.bayarPada = paid ? new Date().toISOString() : ''; this.save(d); return {ok: true}; }
+      if (x.op === 'resetpin') { const p = d.pelajar.find(p => p.id === x.target); if (p) { p.pin = x.pinBaru; p.token = ''; } this.save(d); return {ok: true}; }
+      if (x.op === 'padam') { d.pelajar = d.pelajar.filter(p => p.id !== x.target); this.save(d); return {ok: true}; }
+      if (x.op === 'tambahsoalan' || x.op === 'simpansoalan') {
+        const q = x.soalan; d.soalan = d.soalan || [];
+        if (q.id) {
+          const i = d.soalan.findIndex(z => z.id === q.id);
+          if (i < 0 && !BASE_ID.has(q.id)) throw new Error('Soalan ' + q.id + ' tidak dijumpai.');
+          if (x.img) q.img = x.img; if (x.skema) q.skema = x.skema;
+          q.aktif = 'YA'; if (i >= 0) d.soalan[i] = q; else d.soalan.push(q);
+        } else {
+          const gs = d.soalan.filter(z => /^G\d{3}$/.test(z.set));
+          if (!q.set) { const used = gs.map(z => +String(z.set).slice(1) || 0); q.set = 'G' + String(Math.max(0, ...used) + 1).padStart(3, '0'); }
+          const inSet = gs.filter(z => z.set === q.set); q.no = Math.max(0, ...inSet.map(z => z.no)) + 1; q.id = q.set + '-' + String(q.no).padStart(2, '0');
+          q.img = x.img || ''; if (x.skema) q.skema = x.skema; q.aktif = 'YA';
+          d.soalan.push(q);
+        }
+        try { this.save(d); } catch (e) { throw new Error('Storan pelayar penuh (MOD DEMO). Guna gambar lebih kecil.'); }
+        return {ok: true, id: q.id};
+      }
+      if (x.op === 'aktifsoalan') {
+        d.soalan = d.soalan || []; const z = d.soalan.find(z => z.id === x.target);
+        if (z) z.aktif = x.aktif ? 'YA' : 'TIDAK'; else if (BASE_ID.has(x.target)) { if (!x.aktif) d.soalan.push({id: x.target, aktif: 'TIDAK'}); } else throw new Error('Soalan tidak dijumpai.');
+        this.save(d); return {ok: true};
+      }
+      if (x.op === 'padamsoalan') { const z = (d.soalan || []).find(z => z.id === x.target); if (!z) throw new Error('Soalan tidak dijumpai.'); z.aktif = 'PADAM'; this.save(d); return {ok: true}; }
+      if (x.op === 'resetmusim') { d.pelajar.forEach(p => { p.rekod = {}; p.mata = p.dijawab = p.maks = p.hari = 0; }); T.wrapped = false; T.wrapMusim = ''; T.wrapTarikh = ''; T.musimId = String(Date.now()); if (x.musimBaharu) T.musim = x.musimBaharu; this.save(d); return {ok: true}; }
+    }
+    throw new Error('Tindakan tidak dikenali');
+  }
+};
+
+function rankList(list) {
+  return list.filter(p => p.dijawab > 0).sort((a, b) => b.mata - a.mata || pct(b.mata, b.maks) - pct(a.mata, a.maks) || b.dijawab - a.dijawab || a.nama.localeCompare(b.nama));
+}
+async function getBoard(force) {
+  if (!force && BOARD && Date.now() - BOARD_AT < 30000) return BOARD;
+  const r = await API.call({a: 'ranking'});
+  SETTINGS = Object.assign(SETTINGS, r.tetapan || {}); renderCredit();
+  if (syncSeason(SETTINGS.musimId)) toast('🎉 Musim baharu bermula! Mata anda bermula semula dari 0.', 4000);
+  BOARD = rankList(r.pelajar || []); BOARD_AT = Date.now();
+  return BOARD;
+}
+function myRank() { if (!BOARD || !USER) return 0; return BOARD.findIndex(p => p.id === USER.id) + 1; }
+
+/* hantar jawapan (dengan baris gilir jika luar talian) */
+let flushing = false;
+async function flush() {
+  if (flushing || !USER) return; const q = queue(); if (!q.length) return;
+  flushing = true;
+  let again = false;
+  try { await API.call({a: 'hantar', id: USER.id, token: USER.token, jawapan: q}); const sent = new Set(q.map(j => j.q)); const rest = queue().filter(j => !sent.has(j.q)); setQueue(rest); again = rest.length > 0; BOARD_AT = 0; }
+  catch (e) { if (/Sesi tamat/.test(e.message)) { toast(e.message); } }
+  finally { flushing = false; }
+  if (again) flush();
+}
+function record(qid, score) {
+  const q = QBY[qid]; if (!q || REKOD[qid]) return false;
+  const t = today() + 'T' + new Date().toTimeString().slice(0, 8);
+  REKOD[qid] = [score, q.marks, t]; saveRekod();
+  const qq = queue(); const it = {q: qid, s: score, m: q.marks, t}; if (SETTINGS.musimId) it.mu = SETTINGS.musimId; qq.push(it); setQueue(qq); flush();
+  updateTopPts(); return true;
+}
+window.addEventListener('online', flush);
+setInterval(flush, 20000);
+
+/* ---------- lencana ---------- */
+function badges() {
+  const s = myStats(); const R = REKOD;
+  const topicDone = Object.keys(TOPICS).filter(t => { const qs = Q.filter(q => q.topic === t); const done = qs.filter(q => R[q.id]); const sc = done.reduce((a, q) => a + R[q.id][0], 0), mx = done.reduce((a, q) => a + R[q.id][1], 0); return done.length === qs.length && pct(sc, mx) >= 80; });
+  const perfectSet = SETS.some(st => { const qs = Q.filter(q => q.set === st.code); return qs.every(q => R[q.id] && R[q.id][0] >= R[q.id][1]); });
+  const drawQ = Q.filter(q => q.type === 'draw'), orderQ = Q.filter(q => q.type === 'order');
+  return [
+    {e: '🚀', n: 'Langkah Pertama', d: 'Jawab soalan pertama', on: s.n >= 1},
+    {e: '🔟', n: 'Pemanas Enjin', d: '10 soalan dijawab', on: s.n >= 10},
+    {e: '⚡', n: 'Separuh Jalan', d: Math.ceil(TOTAL_Q / 2) + ' soalan dijawab', on: s.n >= Math.ceil(TOTAL_Q / 2)},
+    {e: '🏆', n: 'Tamat Bank', d: 'Semua ' + TOTAL_Q + ' soalan dijawab', on: s.n >= TOTAL_Q},
+    {e: '🎯', n: 'Penembak Tepat', d: 'Ketepatan ≥ 80% (min. 30 soalan)', on: s.n >= 30 && s.acc >= 80},
+    {e: '💯', n: 'Set Sempurna', d: 'Markah penuh satu set', on: perfectSet},
+    {e: '🧠', n: 'Pakar Topik', d: 'Habiskan satu topik ≥ 80%', on: topicDone.length >= 1},
+    {e: '🧩', n: 'Raja Turutan', d: 'Semua soalan susun langkah', on: orderQ.every(q => R[q.id])},
+    {e: '✏️', n: 'Pelukis', d: 'Semua soalan lukis', on: drawQ.every(q => R[q.id])},
+    {e: '📅', n: 'Konsisten', d: 'Aktif 5 hari berbeza', on: s.days >= 5},
+  ];
+}
+
+/* ---------- navigasi ---------- */
+const NAV = [
+  ['#/', 'Utama', '<path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'],
+  ['#/latihan', 'Latihan', '<path d="M4 5h16M4 12h16M4 19h10"/><circle cx="19" cy="19" r="2"/>'],
+  ['#/ranking', 'Ranking', '<path d="M8 21V11M12 21V5M16 21v-7M4 21h16"/>'],
+  ['#/profil', 'Profil', '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'],
+];
+function drawNav(route) {
+  const on = h => (h === '#/' ? route === '' : route.startsWith(h.slice(2))) ? 'on' : '';
+  $('#nav').innerHTML = NAV.map(([h, t]) => `<a href="${h}" class="${on(h)}">${t}</a>`).join('');
+  $('#botnav').innerHTML = NAV.map(([h, t, p]) => `<a href="${h}" class="${on(h)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>${t}</a>`).join('');
+}
+function updateTopPts() { const el = $('#topPts'); if (!USER) { el.classList.add('hide'); return; } el.classList.remove('hide'); $('span', el).textContent = fmt(myStats().mata); }
+
+let SESSION = null;
+function route() {
+  const h = location.hash.replace(/^#\/?/, '');
+  const [r, ...args] = h.split('/');
+  if (SESSION && r !== 'main') stopTimer();
+  if (r === 'admin') { drawNav('admin'); return renderAdmin(); }
+  if (r === 'main' && SESSION && SESSION.opt.preview) return renderQ();
+  if (!USER) { $('#botnav').innerHTML = ''; $('#nav').innerHTML = ''; return renderAuth(); }
+  drawNav(r);
+  window.scrollTo(0, 0);
+  if (r === 'latihan') return renderLatihan(args[0]);
+  if (r === 'main') return SESSION ? renderQ() : (location.hash = '#/latihan');
+  if (r === 'ranking') return renderRanking(args[0]);
+  if (r === 'profil') return renderProfil();
+  if (r === 'wrap') return renderWrap();
+  return renderHome();
+}
+window.addEventListener('hashchange', route);
+
+/* ---------- AUTH ---------- */
+function renderAuth(tab = 'daftar') {
+  const schools = BOARD ? [...new Set(BOARD.map(p => p.sekolah))].sort() : [];
+  $('#app').innerHTML = `
+  <div class="auth">
+    <div class="logo-big">
+      <img src="logo.png" alt="Logo GKT" class="logo-lg">
+      <b>ARENA <span>GKT</span></b>
+      <div class="muted">Bank Soalan Bahagian A · Kertas 3771/1<br><span class="chip am" style="margin-top:8px">${TOTAL_Q} soalan · ${fmt(TOTAL_M)} markah · ${SETS.length} set percubaan</span></div>
+    </div>
+    <div class="card">
+      <div class="tabs" style="margin-bottom:6px"><button data-t="daftar" class="${tab === 'daftar' ? 'on' : ''}">Daftar Baharu</button><button data-t="masuk" class="${tab === 'masuk' ? 'on' : ''}">Log Masuk</button></div>
+      <form id="authf" autocomplete="on">
+        <label class="l">Nama penuh</label>
+        <input class="f up" name="nama" required maxlength="80" placeholder="cth: MUHAMMAD HAZIQ BIN AZMAN" autocomplete="name" autocapitalize="characters">
+        <label class="l">Nama sekolah</label>
+        <input class="f up" name="sekolah" required maxlength="80" list="sklist" placeholder="cth: SMK SERI PAGI" autocapitalize="characters">
+        <datalist id="sklist">${schools.map(s => `<option value="${esc(s)}">`).join('')}</datalist>
+        ${tab === 'daftar' ? `<label class="l">Tingkatan / kelas <span class="dim">(pilihan)</span></label><input class="f up" name="kelas" maxlength="30" placeholder="cth: 5 BESTARI" autocapitalize="characters">` : ''}
+        <label class="l">PIN 4 digit ${tab === 'daftar' ? '<span class="dim">— cipta sendiri, untuk log masuk di peranti lain</span>' : ''}</label>
+        <input class="f mono" name="pin" required inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="••••" style="letter-spacing:.4em;text-align:center;font-size:20px">
+        <button class="btn pri lg block" style="margin-top:18px">${tab === 'daftar' ? 'Daftar & Mula Menjawab →' : 'Log Masuk →'}</button>
+        <p class="dim" style="font-size:12px;margin:12px 0 0;text-align:center">Nama & sekolah ditulis dalam HURUF BESAR secara automatik dan dipaparkan dalam ranking.${tab === 'masuk' ? '' : ' Simpan PIN anda baik-baik.'}</p>
+        <div class="banner" style="margin-top:12px;font-size:13px">🔑 <div>Lupa PIN? Hubungi admin di Telegram ${tgLink()} untuk reset PIN 4 digit anda.</div></div>
+      </form>
+    </div>
+    <div class="foot">${DEMO ? '<span class="chip vi">MOD DEMO</span> ' : ''}<a href="#/admin" style="color:var(--tx3)">Pentadbir</a></div>
+  </div>`;
+  $$('.tabs button').forEach(b => b.onclick = () => renderAuth(b.dataset.t));
+  $$('#authf input.up').forEach(el => el.addEventListener('input', () => { const p = el.selectionStart; el.value = el.value.toUpperCase(); try { el.setSelectionRange(p, p); } catch (e) {} }));
+  $('#authf').onsubmit = async e => {
+    e.preventDefault(); const f = new FormData(e.target); const btn = $('button.pri', e.target);
+    const x = {a: tab, nama: cleanName(f.get('nama')), sekolah: upSchool(f.get('sekolah')), kelas: String(f.get('kelas') || '').trim().toUpperCase(), pin: String(f.get('pin') || '')};
+    if (x.nama.length < 5) return toast('Sila tulis nama penuh.');
+    if (!/^\d{4}$/.test(x.pin)) return toast('PIN mesti 4 digit nombor.');
+    btn.disabled = true; btn.textContent = 'Sebentar…';
+    try {
+      const r = await API.call(x);
+      USER = r.user; store.set('arena_user', USER); loadRekod();
+      applyServerRekod(r);
+      toast(tab === 'daftar' ? 'Selamat datang ke ARENA GKT! 🎉' : 'Selamat kembali, ' + USER.nama.split(' ')[0] + '!');
+      location.hash = '#/'; route();
+    } catch (err) { toast(err.message, 3500); btn.disabled = false; btn.textContent = tab === 'daftar' ? 'Daftar & Mula Menjawab →' : 'Log Masuk →'; }
+  };
+  if (!BOARD) getBoard().then(() => { const dl = $('#sklist'); if (dl) dl.innerHTML = [...new Set(BOARD.map(p => p.sekolah))].sort().map(s => `<option value="${esc(s)}">`).join(''); }).catch(() => {});
+}
+
+/* ---------- UTAMA ---------- */
+function nextUnanswered() { return Q.filter(q => !REKOD[q.id]); }
+async function renderHome() {
+  const s = myStats(); const left = TOTAL_Q - s.n;
+  const first = USER.nama.split(' ')[0];
+  $('#app').innerHTML = `
+  <div id="annc"></div>
+  <div class="card hero">
+    <div class="row" style="align-items:center;gap:18px">
+      <div class="ring" style="--p:${pct(s.n, TOTAL_Q)}"><div><div><b>${s.n}</b><small>/ ${TOTAL_Q} soalan</small></div></div></div>
+      <div style="flex:1;min-width:200px">
+        <div class="muted" style="font-size:13px">Hai, ${esc(first)} 👋 · ${esc(USER.sekolah)}</div>
+        <h1 style="margin:4px 0 10px">${s.n === 0 ? 'Jom mula kumpul mata!' : left === 0 ? 'Tahniah! Semua soalan dijawab 🏆' : 'Teruskan, ' + left + ' soalan lagi!'}</h1>
+        <div class="row" style="gap:22px">
+          <div class="stat"><b style="color:#FCD34D">${fmt(s.mata)}</b><span>Mata</span></div>
+          <div class="stat"><b id="hRank">–</b><span>Kedudukan</span></div>
+          <div class="stat"><b>${s.acc}%</b><span>Ketepatan</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="row" style="margin-top:18px">
+      ${left ? `<button class="btn pri lg" id="goNext">▶ Teruskan Menjawab</button>` : `<a class="btn amb lg" href="#/profil">🎓 Lihat Sijil & Lencana</a>`}
+      <a class="btn" href="#/ranking">Lihat Ranking</a>
+    </div>
+  </div>
+
+  <div class="sec"><h2>Mod Latihan</h2></div>
+  <div class="grid g4">
+    <div class="card mode" data-m="kilat"><div class="ic">⚡</div><h3>Cabaran Kilat</h3><p>10 soalan rawak yang belum dijawab.</p></div>
+    <div class="card mode" data-m="set"><div class="ic" style="background:rgba(245,158,11,.14)">📄</div><h3>Kertas Penuh</h3><p>Jawab satu set percubaan dengan pemasa 45 minit.</p></div>
+    <div class="card mode" data-m="topik"><div class="ic" style="background:rgba(224,122,95,.14)">🧭</div><h3>Ikut Topik</h3><p>Fokus topik lemah: isometri, LTK, perpaipan…</p></div>
+    <div class="card mode" data-m="ulang"><div class="ic" style="background:rgba(244,63,94,.14)">🔁</div><h3>Ulang Kaji Salah</h3><p>Cuba semula soalan yang belum penuh (tiada mata).</p></div>
+  </div>
+
+  <div class="grid g2 sm1" style="margin-top:14px">
+    <div class="card">
+      <div class="row" style="margin-bottom:10px"><h3 style="font-size:16px">🏅 5 Teratas</h3><a href="#/ranking" class="btn sm ghost" style="margin-left:auto">Semua →</a></div>
+      <div class="rk" id="mini"><div class="empty">Memuatkan…</div></div>
+    </div>
+    <div class="card">
+      <h3 style="font-size:16px;margin-bottom:6px">📊 Penguasaan Topik</h3>
+      <div id="topics">${topicRows(6)}</div>
+      <a href="#/profil" class="btn sm ghost" style="margin-top:6px">Lihat semua topik →</a>
+    </div>
+  </div>
+  <div class="foot">ARENA GKT · Soalan daripada kertas Percubaan SPM ${Math.min(...SETS.map(s => s.year))}–${Math.max(...SETS.map(s => s.year))} pelbagai negeri. ${DEMO ? '<br><span class="chip vi">MOD DEMO — ranking hanya dalam peranti ini</span>' : ''}</div>`;
+  $('#goNext') && ($('#goNext').onclick = () => startSession('Teruskan Menjawab', nextUnanswered().map(q => q.id), {}));
+  $$('.mode').forEach(c => c.onclick = () => {
+    const m = c.dataset.m;
+    if (m === 'kilat') { const pool = shuffle(nextUnanswered()).slice(0, 10); if (!pool.length) return toast('Semua soalan telah dijawab! 🏆'); startSession('Cabaran Kilat', pool.map(q => q.id), {}); }
+    if (m === 'set') location.hash = '#/latihan/set';
+    if (m === 'topik') location.hash = '#/latihan/topik';
+    if (m === 'ulang') { const pool = Q.filter(q => REKOD[q.id] && REKOD[q.id][0] < REKOD[q.id][1]); if (!pool.length) return toast(Object.keys(REKOD).length ? 'Tiada soalan salah. Hebat! 💪' : 'Jawab beberapa soalan dahulu.'); startSession('Ulang Kaji Salah', shuffle(pool).map(q => q.id), {review: true}); }
+  });
+  $$('.topicrow', $('#topics')).forEach(r => r.onclick = () => startTopic(r.dataset.t));
+  try {
+    await getBoard();
+    $('#hRank') && ($('#hRank').textContent = myRank() ? '#' + myRank() : '–');
+    $('#mini') && ($('#mini').innerHTML = BOARD.length ? BOARD.slice(0, 5).map((p, i) => rrow(p, i + 1)).join('') : '<div class="empty">Belum ada peserta. Jadilah yang pertama!</div>');
+    if (SETTINGS.pengumuman && $('#annc')) $('#annc').innerHTML = `<div class="banner cy" style="margin-bottom:14px">📢 <div>${esc(SETTINGS.pengumuman)}</div></div>`;
+    const an = $('#annc');
+    if (an && SETTINGS.wrapped) an.insertAdjacentHTML('beforeend', `<a href="#/wrap" class="banner wrapban" style="margin-bottom:14px">🎬 <div><b>${esc(SETTINGS.wrapMusim)} telah tamat & markah dibekukan!</b><br>Lihat Rumusan Musim anda${myRank() && prizeOf(myRank()) ? ` — <b>anda memenangi ${rm(prizeOf(myRank()))}!</b> Tuntut hadiah anda` : ''} →</div></a>`);
+    else if (an && myRank() && prizeOf(myRank())) an.insertAdjacentHTML('beforeend', `<div class="banner" style="margin-bottom:14px">🎁 <div>Anda kini di kedudukan <b>#${myRank()}</b> — layak hadiah <b>${rm(prizeOf(myRank()))}</b> jika kekal sehingga markah dibekukan. Teruskan!</div></div>`);
+  } catch (e) { $('#mini') && ($('#mini').innerHTML = '<div class="empty">Ranking tidak dapat dimuatkan.</div>'); }
+}
+function topicStats(t) {
+  const qs = Q.filter(q => q.topic === t); const done = qs.filter(q => REKOD[q.id]);
+  const sc = done.reduce((a, q) => a + REKOD[q.id][0], 0), mx = done.reduce((a, q) => a + REKOD[q.id][1], 0);
+  return {n: qs.length, done: done.length, acc: pct(sc, mx)};
+}
+function topicRows(limit) {
+  let ts = Object.keys(TOPICS).map(t => ({t, ...topicStats(t)}));
+  if (limit) ts = ts.sort((a, b) => (b.done / b.n) - (a.done / a.n) || b.n - a.n).slice(0, limit);
+  return ts.map(x => `<div class="topicrow" data-t="${x.t}"><div><div class="nm">${esc(TOPICS[x.t])}</div><div class="dim" style="font-size:12px">${x.done}/${x.n} dijawab${x.done ? ' · ketepatan ' + x.acc + '%' : ''}</div></div><div class="bar"><i style="width:${pct(x.done, x.n)}%"></i></div><div class="pc">${pct(x.done, x.n)}%</div></div>`).join('');
+}
+function startTopic(t) {
+  const qs = Q.filter(q => q.topic === t); const un = qs.filter(q => !REKOD[q.id]);
+  startSession(TOPICS[t], (un.length ? shuffle(un) : shuffle(qs)).map(q => q.id), {review: !un.length});
+}
+
+/* ---------- LATIHAN ---------- */
+function renderLatihan(tab = 'set') {
+  const yrs = [...new Set(SETS.map(s => s.year))].sort((a, b) => b - a);
+  $('#app').innerHTML = `
+  <div class="sec" style="margin-top:6px"><h2>Pilih Latihan</h2></div>
+  <div class="tabs"><button data-t="set" class="${tab === 'set' ? 'on' : ''}">📄 Kertas Percubaan</button><button data-t="topik" class="${tab === 'topik' ? 'on' : ''}">🧭 Topik</button><button data-t="jenis" class="${tab === 'jenis' ? 'on' : ''}">🧩 Jenis Soalan</button></div>
+  <div id="lat" style="margin-top:14px"></div>`;
+  $$('.tabs button').forEach(b => b.onclick = () => location.hash = '#/latihan/' + b.dataset.t);
+  const el = $('#lat');
+  if (tab === 'set') {
+    el.innerHTML = yrs.map(y => `<div class="sec"><h2 class="mono" style="color:var(--cy)">${y}</h2></div><div class="grid g3">${SETS.filter(s => s.year === y).map(s => {
+      const qs = Q.filter(q => q.set === s.code); const d = qs.filter(q => REKOD[q.id]); const sc = d.reduce((a, q) => a + REKOD[q.id][0], 0);
+      return `<div class="card setc" data-s="${s.code}"><div class="row"><span class="yr">${s.code}</span>${d.length === qs.length ? '<span class="chip gr" style="margin-left:auto">✓ Selesai</span>' : ''}</div><h3>${esc(s.title.replace(/^Percubaan SPM \d+ · /, ''))}</h3><div class="row dim" style="font-size:12px;gap:12px"><span>${qs.length} soalan</span><span>${fmt(s.marks)} markah</span>${d.length ? `<span style="color:#FCD34D">★ ${fmt(sc)}</span>` : ''}</div><div class="bar"><i style="width:${pct(d.length, qs.length)}%"></i></div></div>`;
+    }).join('')}</div>`).join('');
+    $$('.setc', el).forEach(c => c.onclick = () => openSet(c.dataset.s));
+  } else if (tab === 'topik') {
+    el.innerHTML = `<div class="card">${topicRows()}</div>`;
+    $$('.topicrow', el).forEach(r => r.onclick = () => startTopic(r.dataset.t));
+  } else {
+    const types = [['short', '✍️', 'Jawapan Ringkas / Subjektif', 'Tulis nama, kaedah, fungsi atau nilai.'], ['order', '🧩', 'Susun Turutan Langkah', 'Susun langkah pembinaan dan perintah LTK.'], ['tf', '✅', 'Betul / Salah', 'Tentukan sama ada pernyataan betul.'], ['choice', '🔘', 'Pilihan & Padanan', 'Pilih jawapan atau padankan label.'], ['draw', '✏️', 'Lukis Simbol / Binaan', 'Lukis terus pada rajah, banding dengan skema.']];
+    el.innerHTML = `<div class="grid g3">${types.map(([k, e, n, d]) => { const qs = Q.filter(q => q.type === k); const dn = qs.filter(q => REKOD[q.id]).length; return `<div class="card mode" data-k="${k}"><div class="ic">${e}</div><h3>${n}</h3><p>${d}</p><div class="dim" style="font-size:12px">${dn}/${qs.length} dijawab</div><div class="bar"><i style="width:${pct(dn, qs.length)}%"></i></div></div>`; }).join('')}</div>`;
+    $$('.mode', el).forEach(c => c.onclick = () => { const qs = Q.filter(q => q.type === c.dataset.k); const un = qs.filter(q => !REKOD[q.id]); startSession(c.querySelector('h3').textContent, (un.length ? shuffle(un) : shuffle(qs)).map(q => q.id), {review: !un.length}); });
+  }
+}
+function openSet(code) {
+  const s = SETBY[code]; const qs = Q.filter(q => q.set === code); const un = qs.filter(q => !REKOD[q.id]);
+  const ov = document.createElement('div'); ov.className = 'ov';
+  ov.innerHTML = `<div class="card box pop"><span class="yr mono" style="color:var(--cy);font-size:12px;font-weight:700">${s.code}</span><h2 style="font-size:20px;margin:4px 0 6px">${esc(s.title)}</h2>
+  <div class="muted" style="font-size:14px">${qs.length} soalan · ${fmt(s.marks)} markah · ${un.length} belum dijawab</div>
+  <div class="grid" style="margin-top:16px">
+    <button class="btn pri lg" data-x="exam" ${un.length ? '' : 'disabled'}>⏱ Mod Peperiksaan (45 minit)</button>
+    <button class="btn lg" data-x="biasa" ${un.length ? '' : 'disabled'}>▶ Jawab tanpa pemasa</button>
+    <button class="btn" data-x="ulang">🔁 Ulang kaji set ini (tiada mata)</button>
+    <button class="btn ghost" data-x="tutup">Tutup</button>
+  </div></div>`;
+  document.body.appendChild(ov);
+  ov.onclick = e => {
+    const x = e.target.dataset.x; if (e.target === ov || x === 'tutup') return ov.remove(); if (!x) return; ov.remove();
+    if (x === 'exam') startSession(s.title, un.map(q => q.id), {timer: 45 * 60, set: code});
+    if (x === 'biasa') startSession(s.title, un.map(q => q.id), {set: code});
+    if (x === 'ulang') startSession(s.title + ' (Ulang kaji)', qs.map(q => q.id), {review: true, set: code});
+  };
+}
+
+/* ---------- SESI SOALAN ---------- */
+let TIMER = null;
+function stopTimer() { clearInterval(TIMER); TIMER = null; }
+function startSession(title, ids, opt) {
+  if (!ids.length) return toast('Tiada soalan dalam pilihan ini.');
+  SESSION = {title, ids, i: 0, opt, got: 0, max: 0, done: 0, start: Date.now(), results: [], deadline: opt.timer ? Date.now() + opt.timer * 1000 : 0};
+  location.hash = '#/main'; route();
+}
+function renderQ() {
+  const S = SESSION; const q = QBY[S.ids[S.i]];
+  if (!q) return renderSummary();
+  const set = SETBY[q.set]; const prev = REKOD[q.id];
+  const review = S.opt.review || !!prev;
+  S.ans = {}; S.checked = false; S.strokes = []; S.rubricShown = false; S.confirmDup = false;
+  $('#app').innerHTML = `
+  <div class="qhead">
+    <button class="btn sm" id="qx">✕</button>
+    <div class="qprog"><div class="row dim" style="font-size:12px;justify-content:space-between"><span>${esc(S.title)}</span><span class="mono">${S.i + 1}/${S.ids.length}</span></div><div class="bar" style="margin-top:4px"><i style="width:${pct(S.i, S.ids.length)}%"></i></div></div>
+    ${S.deadline ? '<span class="timer" id="tm">--:--</span>' : ''}
+    <span class="pts">★ <span class="mono">${fmt(S.got)}</span></span>
+  </div>
+  <div class="card qcard">
+    <div class="qmeta">
+      <span class="chip cy">${esc(set ? set.title.replace('Percubaan SPM ', 'SPM ') : q.set)}</span>
+      <span class="chip">Soalan ${q.no}</span>
+      <span class="chip vi">${esc(TOPICS[q.topic] || q.topic)}</span>
+      <span class="chip am">${fmt(q.marks)} markah</span>
+      ${review ? `<span class="chip rd" title="Soalan ini sudah dijawab — tiada mata tambahan">${prev ? 'Dijawab: ' + fmt(prev[0]) + '/' + fmt(prev[1]) : 'Ulang kaji'}</span>` : ''}
+    </div>
+    ${q.type === 'draw' ? `<div class="tools" id="tools"><button class="btn sm on" data-tool="pen">✏️ Pen</button><button class="btn sm" data-tool="red">🖍 Merah</button><button class="btn sm" data-tool="undo">↶ Undur</button><button class="btn sm" data-tool="clear">🗑 Padam semua</button><button class="btn sm" data-tool="scroll" style="margin-left:auto">✋ Skrol</button></div>` : ''}
+    ${q.img || q.type === 'draw' ? `<div class="qimg ${q.type === 'draw' ? '' : 'drawoff'}" id="qimg">${q.img ? `<img src="${q.img}" alt="Rajah soalan ${q.no}" id="qpic">` : ''}${q.type === 'draw' ? '<canvas id="cv"></canvas>' : `<button class="zoom">🔍 Besarkan</button>`}</div>` : ''}
+    <div class="qbody">
+      <div class="qtext">${esc(q.q)}</div>
+      <div id="parts">${q.parts.map((p, i) => partHTML(q, p, i)).join('')}</div>
+    </div>
+    <div id="res"></div>
+    <div class="qfoot">
+      <button class="btn ghost" id="skip">Langkau</button><div class="sp"></div>
+      <button class="btn pri" id="chk">${q.type === 'draw' ? 'Siap Lukis → Lihat Skema' : 'Semak Jawapan'}</button>
+    </div>
+  </div>`;
+  $('#qx').onclick = async () => { if (await ask('Tamatkan sesi ini?', {yes: 'Tamatkan'})) renderSummary(); };
+  $('#skip').onclick = () => nextQ();
+  $('#chk').onclick = () => check(q, review);
+  $$('[data-c]').forEach(b => b.onclick = () => { if (S.checked) return; const i = b.dataset.c; $$(`[data-c="${i}"]`).forEach(x => x.classList.remove('on')); b.classList.add('on'); S.ans[i] = b.dataset.v; });
+  if (q.type !== 'draw') { $('#qimg') && ($('#qimg').onclick = () => zoomImg(q.img)); }
+  else setupCanvas();
+  if (S.deadline) { stopTimer(); const tick = () => { const left = Math.max(0, S.deadline - Date.now()); const el = $('#tm'); if (el) { el.textContent = String(Math.floor(left / 60000)).padStart(2, '0') + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); el.style.color = left < 300000 ? '#FDA4AF' : ''; } if (!left) { stopTimer(); toast('⏰ Masa tamat!'); renderSummary(); } }; tick(); TIMER = setInterval(tick, 1000); }
+  const inp = $('#parts input'); if (inp && matchMedia('(min-width:761px)').matches) inp.focus();
+  $$('#parts input').forEach(el => el.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const all = $$('#parts input'); const k = all.indexOf(el); if (k < all.length - 1) all[k + 1].focus(); else $('#chk').click(); } }));
+}
+function partHTML(q, p, i) {
+  if (p.k === 's') return `<div class="part" id="p${i}"><div class="pl">${esc(p.l)}${p.m > 1 ? ` <span class="dim">(${p.m} markah)</span>` : ''}</div><input class="f" data-s="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tulis jawapan…"><div class="fb"></div></div>`;
+  if (p.k === 'c') { const long = p.o.some(o => o.length > 18) || p.o.length > 4; return `<div class="part" id="p${i}"><div class="pl">${esc(p.l)}</div><div class="seg" ${long ? 'style="flex-direction:column"' : ''}>${p.o.map(o => `<button type="button" data-c="${i}" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div><div class="fb"></div></div>`; }
+  if (p.k === 'g') return `<div class="part" id="p${i}"><div class="pl">Nyatakan ${p.ls.length} jawapan (mana-mana susunan)</div>${p.ls.map((l, j) => `<div class="row" style="margin-bottom:6px;flex-wrap:nowrap"><span class="chip" style="flex:none">${esc(l)}</span><input class="f" data-g="${i}" data-j="${j}" autocomplete="off" spellcheck="false" placeholder="Jawapan ${j + 1}"></div>`).join('')}<div class="fb"></div></div>`;
+  if (p.k === 'o') { const free = p.steps.filter(s => !s.g).map(s => s.n).sort((a, b) => a - b); return `<div class="part" id="p${i}"><div class="pl">Isi nombor turutan dalam petak (langkah bertanda kelabu telah diberi)</div><div class="steps">${p.steps.map((s, j) => `<div class="step" id="st${i}_${j}"><div class="t">${esc(s.t)}</div>${s.g ? `<div class="given">${s.n}</div>` : `<select data-o="${i}" data-j="${j}"><option value="">?</option>${free.map(n => `<option>${n}</option>`).join('')}</select>`}</div>`).join('')}</div><div class="fb"></div></div>`; }
+  if (p.k === 'd') return `<div class="part" id="p${i}"><div class="pl">✏️ Lukis jawapan anda terus pada rajah di atas (jari / stylus / tetikus). Kemudian tekan <b>Siap Lukis</b> untuk membandingkan dengan skema dan menilai sendiri.</div><div class="fb"></div></div>`;
+  return '';
+}
+function gradePart(p, i) {
+  const S = SESSION;
+  if (p.k === 's') { const v = $(`[data-s="${i}"]`).value; const ok = matchAny(v, p.a); return {sc: ok ? p.m : 0, ok, v}; }
+  if (p.k === 'c') { const v = S.ans[i]; const ok = v === p.d; return {sc: ok ? 1 : 0, ok, v}; }
+  if (p.k === 'g') {
+    const used = new Set(); let sc = 0; const per = [];
+    $$(`[data-g="${i}"]`).forEach(el => { const v = el.value; let hit = -1; p.pool.forEach((it, k) => { if (hit < 0 && !used.has(k) && v.trim() && matchAny(v, it.a)) hit = k; }); if (hit >= 0) { used.add(hit); sc++; } per.push(hit >= 0); });
+    return {sc, ok: sc === p.ls.length, per};
+  }
+  if (p.k === 'o') {
+    const val = j => +($(`[data-o="${i}"][data-j="${j}"]`).value || 0);
+    /* turutan alternatif yang diterima skema (s.x) — markah penuh jika semua petak sepadan */
+    if (p.steps.some(s => s.x) && p.steps.every((s, j) => s.g || val(j) === (s.x || s.n))) return {sc: p.m, ok: true, per: p.steps.map((s, j) => [j, true]).filter((_, j) => !p.steps[j].g)};
+    let sc = 0; const per = []; p.steps.forEach((s, j) => { if (s.g) return; const ok = val(j) === s.n; if (ok) sc++; per.push([j, ok]); }); return {sc, ok: sc === p.m, per};
+  }
+  return {sc: 0, ok: false};
+}
+function check(q, review) {
+  const S = SESSION; if (S.checked) return nextQ();
+  if (q.type === 'draw') return checkDraw(q, review);
+  // pastikan ada jawapan
+  const empty = q.parts.every((p, i) => p.k === 's' ? !$(`[data-s="${i}"]`).value.trim() : p.k === 'c' ? !S.ans[i] : p.k === 'g' ? $$(`[data-g="${i}"]`).every(e => !e.value.trim()) : p.k === 'o' ? $$(`[data-o="${i}"]`).every(e => !e.value) : true);
+  if (empty) return toast('Isi jawapan dahulu, atau tekan Langkau.');
+  const dup = q.parts.some((p, i) => { if (p.k !== 'o') return false; const v = $$(`[data-o="${i}"]`).map(e => e.value).filter(Boolean); return new Set(v).size !== v.length; });
+  if (dup && !S.confirmDup) { S.confirmDup = true; return toast('Ada nombor turutan berulang. Tekan Semak sekali lagi untuk teruskan.', 3000); }
+  S.confirmDup = false;
+  let total = 0;
+  q.parts.forEach((p, i) => {
+    const r = gradePart(p, i); total += r.sc; const box = $('#p' + i); const fb = $('.fb', box);
+    $$('input,select', box).forEach(e => e.disabled = true);
+    if (p.k === 's') { box.classList.add(r.ok ? 'ok' : 'bad'); fb.innerHTML = r.ok ? `✅ Betul! <span class="dim">Skema: ${esc(p.d)}</span>` : `❌ Jawapan skema: <b>${esc(p.d)}</b>`; }
+    if (p.k === 'c') { box.classList.add(r.ok ? 'ok' : 'bad'); $$(`[data-c="${i}"]`, box).forEach(b => { if (b.dataset.v === p.d) b.classList.add('right'); else if (b.classList.contains('on')) b.classList.add('wrong'); }); fb.innerHTML = r.ok ? '✅ Betul!' : `❌ Jawapan: <b>${esc(p.d)}</b>`; }
+    if (p.k === 'g') { box.classList.add(r.ok ? 'ok' : r.sc ? '' : 'bad'); $$(`[data-g="${i}"]`, box).forEach((e, j) => e.style.borderColor = r.per[j] ? 'var(--gr)' : 'var(--rd)'); fb.innerHTML = `${r.sc}/${p.ls.length} betul. Jawapan yang diterima: <b>${p.pool.map(x => esc(x.d)).join(' · ')}</b>`; }
+    if (p.k === 'o') { r.per.forEach(([j, ok]) => { const st = $(`#st${i}_${j}`); st.classList.add(ok ? 'ok' : 'bad'); if (!ok) st.insertAdjacentHTML('beforeend', `<span class="ans">→ ${p.steps[j].n}</span>`); }); box.classList.add(r.ok ? 'ok' : 'bad'); fb.innerHTML = r.ok ? '✅ Turutan tepat!' : `${r.sc}/${p.m} petak betul. Turutan betul ditunjukkan di sebelah kanan.`; }
+  });
+  finishQ(q, total, review);
+}
+function finishQ(q, total, review) {
+  const S = SESSION; S.checked = true;
+  total = Math.round(total * 10) / 10;
+  const counted = !review && record(q.id, total);
+  if (counted) { S.got += total; S.max += q.marks; }
+  S.done++; S.results.push({id: q.id, sc: total, m: q.marks, counted});
+  const cls = total >= q.marks ? 'full' : total > 0 ? 'half' : 'zero';
+  const msg = total >= q.marks ? ['Hebat!', 'Mantap!', 'Tepat sekali!', 'Power!'][Math.floor(Math.random() * 4)] : total > 0 ? 'Hampir! Semak skema.' : 'Tak apa, belajar dari skema.';
+  $('#res').innerHTML = `<div class="result ${cls}"><div class="sc pop">${fmt(total)}<span class="dim" style="font-size:16px">/${fmt(q.marks)}</span></div><div><b>${msg}</b><div class="dim" style="font-size:12px">${counted ? '+' + fmt(total) + ' mata ranking' : 'Ulang kaji — tiada mata ranking'}</div></div>${q.skema ? `<button class="btn sm" id="sk" style="margin-left:auto">📄 Skema asal</button>` : ''}</div>${q.note ? `<div class="banner cy" style="margin:0 16px 12px">💡 <div>${esc(q.note)}</div></div>` : ''}<div id="skbox" style="padding:0 16px"></div>`;
+  if (q.skema) $('#sk').onclick = () => { const b = $('#skbox'); b.innerHTML = b.innerHTML ? '' : `<div class="skema"><img src="${q.skema}" alt="Skema jawapan asal"></div><p class="dim" style="font-size:12px">Skema jawapan asal (tulisan berwarna). Ketik gambar untuk besarkan.</p>`; const im = $('img', b); if (im) im.onclick = () => zoomImg(q.skema); };
+  $('#chk').textContent = S.i + 1 < S.ids.length ? 'Soalan Seterusnya →' : 'Lihat Keputusan →';
+  $('#skip').classList.add('hide');
+  if (counted && total > 0) floatPts('+' + fmt(total));
+  if (total >= q.marks) confetti(total >= 3 ? 120 : 60);
+  $('#res').scrollIntoView({behavior: 'smooth', block: 'nearest'});
+}
+function nextQ() { const S = SESSION; S.i++; if (S.i >= S.ids.length) return renderSummary(); renderQ(); window.scrollTo({top: 0, behavior: 'smooth'}); }
+
+/* lukisan */
+function setupCanvas() {
+  const S = SESSION; const cv = $('#cv'), img = $('#qpic'), box = $('#qimg'); if (!cv) return;
+  let color = '#1D4ED8', cur = null;
+  const fit = () => { const r = box.getBoundingClientRect(); const dpr = window.devicePixelRatio || 1; cv.width = r.width * dpr; cv.height = r.height * dpr; redraw(); };
+  const ctx = cv.getContext('2d');
+  const redraw = () => { ctx.clearRect(0, 0, cv.width, cv.height); const w = cv.width, h = cv.height; ctx.lineCap = ctx.lineJoin = 'round'; S.strokes.forEach(s => { ctx.strokeStyle = s.c; ctx.lineWidth = 2.4 * (window.devicePixelRatio || 1) * Math.max(.7, w / (900 * (window.devicePixelRatio || 1))); ctx.beginPath(); s.p.forEach((pt, k) => k ? ctx.lineTo(pt[0] * w, pt[1] * h) : ctx.moveTo(pt[0] * w, pt[1] * h)); if (s.p.length === 1) ctx.lineTo(s.p[0][0] * w + .5, s.p[0][1] * h); ctx.stroke(); }); };
+  const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+  cv.addEventListener('pointerdown', e => { if (S.checked) return; cv.setPointerCapture(e.pointerId); cur = {c: color, p: [pos(e)]}; S.strokes.push(cur); redraw(); });
+  cv.addEventListener('pointermove', e => { if (!cur) return; cur.p.push(pos(e)); redraw(); });
+  const end = () => cur = null; cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+  if (img.complete) fit(); else img.onload = fit;
+  window.addEventListener('resize', fit, {once: true});
+  $('#tools').onclick = e => {
+    const t = e.target.closest('[data-tool]'); if (!t) return; const k = t.dataset.tool;
+    if (k === 'pen' || k === 'red') { color = k === 'pen' ? '#1D4ED8' : '#DC2626'; box.classList.remove('drawoff'); $$('#tools [data-tool]').forEach(b => b.classList.toggle('on', b === t)); }
+    if (k === 'scroll') { box.classList.add('drawoff'); $$('#tools [data-tool]').forEach(b => b.classList.toggle('on', b === t)); }
+    if (k === 'undo') { S.strokes.pop(); redraw(); }
+    if (k === 'clear' && S.strokes.length) ask('Padam semua lukisan?', {yes: 'Padam', danger: true}).then(v => { if (v) { S.strokes = []; redraw(); } });
+  };
+}
+async function checkDraw(q, review) {
+  const S = SESSION; const p = q.parts.find(p => p.k === 'd'); const i = q.parts.indexOf(p);
+  if (!S.strokes.length && !S.rubricShown) { if (!await ask('Anda belum melukis apa-apa. Teruskan ke skema?', {yes: 'Teruskan'})) return; }
+  if (!S.rubricShown) {
+    S.rubricShown = true; $('#qimg').classList.add('drawoff');
+    $('#p' + i + ' .fb').innerHTML = `${q.skema ? `<div class="skema"><img src="${q.skema}" alt="Skema"></div><p class="dim" style="font-size:12px">Skema jawapan asal ↑ Bandingkan dengan lukisan anda.</p>` : ''}
+      <div class="pl" style="margin-top:12px">Tandakan kriteria yang dipenuhi oleh lukisan anda (jujur ya — ini latihan untuk diri sendiri 😉):</div>
+      <div class="rub">${p.rubric.map((r, k) => `<label><input type="checkbox" data-r="${k}"> <span style="flex:1">${esc(r.t)}</span> <span class="chip am">${fmt(r.m)}</span></label>`).join('')}</div>`;
+    const im = $('#p' + i + ' .skema img'); if (im) im.onclick = () => zoomImg(q.skema);
+    $('#chk').textContent = 'Sahkan Markah'; $('#p' + i).scrollIntoView({behavior: 'smooth', block: 'start'}); return;
+  }
+  let total = 0; $$('[data-r]').forEach(c => { if (c.checked) total += p.rubric[+c.dataset.r].m; c.disabled = true; });
+  S.rubricShown = false; finishQ(q, total, review);
+}
+
+/* ringkasan sesi */
+function renderSummary() {
+  stopTimer(); const S = SESSION; if (!S) return (location.hash = '#/');
+  if (S.opt.preview) { SESSION = null; location.hash = '#/admin'; return; }
+  const secs = Math.round((Date.now() - S.start) / 1000);
+  const answered = S.results.length, counted = S.results.filter(r => r.counted);
+  const full = S.results.filter(r => r.sc >= r.m).length;
+  const setInfo = S.opt.set && SETBY[S.opt.set];
+  const setScore = setInfo ? Q.filter(q => q.set === S.opt.set).reduce((a, q) => a + (REKOD[q.id] ? REKOD[q.id][0] : 0), 0) : 0;
+  SESSION = null;
+  $('#app').innerHTML = `
+  <div class="card hero pop" style="text-align:center">
+    <div style="font-size:46px">${counted.length && pct(S.got, S.max) >= 80 ? '🏆' : answered ? '🎯' : '👋'}</div>
+    <h1 style="margin:6px 0">${answered ? 'Sesi Tamat!' : 'Tiada soalan dijawab'}</h1>
+    <div class="muted">${esc(S.title)}</div>
+    <div class="grid g3" style="margin-top:20px">
+      <div class="stat"><b style="color:#FCD34D">+${fmt(S.got)}</b><span>Mata diperoleh</span></div>
+      <div class="stat"><b>${answered}</b><span>Soalan dijawab</span></div>
+      <div class="stat"><b>${full}</b><span>Markah penuh</span></div>
+    </div>
+    ${counted.length ? `<div style="margin-top:14px" class="muted">Ketepatan sesi: <b class="mono">${pct(S.got, S.max)}%</b> · Masa: <b class="mono">${Math.floor(secs / 60)}m ${secs % 60}s</b></div>` : ''}
+    ${setInfo ? `<div class="banner cy" style="margin-top:14px;justify-content:center">📄 Markah keseluruhan set ${esc(setInfo.code)}: <b class="mono">${fmt(setScore)} / ${fmt(setInfo.marks)}</b></div>` : ''}
+    <div class="row" style="justify-content:center;margin-top:20px">
+      ${nextUnanswered().length ? '<button class="btn pri lg" id="again">▶ Sambung Menjawab</button>' : ''}
+      <a class="btn lg" href="#/ranking">🏅 Lihat Ranking</a>
+      <a class="btn ghost" href="#/">Utama</a>
+    </div>
+  </div>`;
+  $('#again') && ($('#again').onclick = () => startSession('Teruskan Menjawab', nextUnanswered().map(q => q.id), {}));
+  if (counted.length && pct(S.got, S.max) >= 70) confetti(160);
+  BOARD_AT = 0;
+}
+
+/* ---------- RANKING ---------- */
+function rrow(p, n) {
+  const me = USER && p.id === USER.id;
+  const g = BOARD ? BOARD.indexOf(p) + 1 : 0; const pz = p.rm != null ? +p.rm : prizeOf(g);
+  return `<div class="rrow ${me ? 'me' : ''}"><div class="n">${n <= 3 ? ['🥇', '🥈', '🥉'][n - 1] : n}</div><div class="who"><b>${esc(p.nama)}${me ? ' <span class="chip cy">Anda</span>' : ''}</b><span>${esc(p.sekolah)}${p.kelas ? ' · ' + esc(p.kelas) : ''}</span></div>${pz > 0 ? `<span class="prz" title="Hadiah kedudukan #${g}">🎁 ${rm(pz)}</span>` : '<span></span>'}<div class="v"><b>${fmt(p.mata)}</b><span>${p.dijawab} soalan · ${pct(p.mata, p.maks)}%</span></div></div>`;
+}
+function prizeStrip() {
+  const hz = (SETTINGS.hadiah || []).slice(0, SETTINGS.topN || 10); const tot = hz.reduce((a, v) => a + (+v || 0), 0);
+  if (!tot) return '';
+  const w = SETTINGS.wrapped;
+  return `<div class="card prizes" style="margin-bottom:14px"><div class="row" style="margin-bottom:8px"><b>🎁 Hadiah Wang Tunai ${w ? '— Pemenang Musim' : (SETTINGS.topN || 10) + ' Teratas'}</b><span class="chip am" style="margin-left:auto">Jumlah ${rm(tot)}</span></div>
+  <div class="pzrow">${hz.map((v, i) => +v > 0 ? `<div class="pz ${i < 3 ? 't' + (i + 1) : ''}"><span>#${i + 1}</span><b>${rm(+v)}</b></div>` : '').join('')}</div>
+  <div class="dim" style="font-size:12px;margin-top:8px">${w ? 'Markah telah dibekukan. Pemenang boleh menuntut hadiah di halaman Profil → Rumusan Musim.' : `Markah akan dibekukan (wrap) ${SETTINGS.wrapTarikh ? 'pada <b>' + esc(new Date(SETTINGS.wrapTarikh + 'T00:00').toLocaleDateString('ms-MY', {day: 'numeric', month: 'long', year: 'numeric'})) + '</b>' : 'selepas kertas GKT SPM terakhir'}. Kedudukan ketika itu menentukan pemenang.`}</div></div>`;
+}
+async function renderRanking(tab = 'individu') {
+  $('#app').innerHTML = `<div class="sec" style="margin-top:6px"><h2>🏅 Ranking</h2><span class="chip am sp" id="musim">${esc(SETTINGS.musim)}</span></div>
+  <div class="tabs"><button data-t="individu" class="${tab === 'individu' ? 'on' : ''}">Semua Pelajar</button><button data-t="sekolah" class="${tab === 'sekolah' ? 'on' : ''}">Sekolah Saya</button><button data-t="antara" class="${tab === 'antara' ? 'on' : ''}">Antara Sekolah</button></div>
+  <div id="rkb" style="margin-top:14px"><div class="empty">Memuatkan ranking…</div></div>`;
+  $$('.tabs button').forEach(b => b.onclick = () => location.hash = '#/ranking/' + b.dataset.t);
+  try { await getBoard(true); } catch (e) { $('#rkb').innerHTML = `<div class="empty">Ranking tidak dapat dimuatkan.<br>${esc(e.message)}</div>`; return; }
+  $('#musim').textContent = SETTINGS.wrapped ? '🏁 ' + SETTINGS.wrapMusim + ' · KEPUTUSAN AKHIR' : SETTINGS.musim;
+  const el = $('#rkb');
+  const strip = prizeStrip();
+  if (tab === 'antara') {
+    const m = {}; BOARD.forEach(p => { const s = m[p.sekolah] || (m[p.sekolah] = {sekolah: p.sekolah, mata: 0, n: 0, dj: 0, maks: 0}); s.mata += p.mata; s.n++; s.dj += p.dijawab; s.maks += p.maks; });
+    const list = Object.values(m).sort((a, b) => b.mata - a.mata);
+    el.innerHTML = list.length ? `<p class="dim" style="font-size:13px;margin:0 0 10px">Jumlah mata semua pelajar setiap sekolah.</p><div class="rk">${list.map((s, i) => `<div class="rrow ${USER && s.sekolah === USER.sekolah ? 'me' : ''}"><div class="n">${i < 3 ? ['🥇', '🥈', '🥉'][i] : i + 1}</div><div class="who"><b>${esc(s.sekolah)}</b><span>${s.n} pelajar · ${s.dj} jawapan</span></div><div class="v"><b>${fmt(s.mata)}</b><span>${pct(s.mata, s.maks)}% tepat</span></div></div>`).join('')}</div>` : '<div class="empty">Belum ada data.</div>';
+    return;
+  }
+  const list = tab === 'sekolah' ? BOARD.filter(p => p.sekolah === USER.sekolah) : BOARD;
+  if (!list.length) { el.innerHTML = '<div class="empty">Belum ada peserta. Jawab satu soalan untuk masuk ranking!</div>'; return; }
+  const top = list.slice(0, 3);
+  const pod = (p, k) => p ? `<div class="pod p${k}"><div class="md">${['🥇', '🥈', '🥉'][k - 1]}</div><div class="av">${esc(initials(p.nama))}</div><div class="nm">${esc(p.nama)}</div><div class="sk">${esc(p.sekolah)}</div><div class="pt">${fmt(p.mata)}</div></div>` : '<div></div>';
+  const meIdx = list.findIndex(p => p.id === USER.id);
+  el.innerHTML = `${tab === 'individu' ? strip : ''}<div class="podium">${pod(top[1], 2)}${pod(top[0], 1)}${pod(top[2], 3)}</div>
+  ${meIdx >= 0 ? `<div class="banner cy" style="margin-bottom:12px">📍 <div>Kedudukan anda: <b class="mono">#${meIdx + 1}</b> daripada ${list.length} ${meIdx > 0 ? `· ketinggalan ${fmt(list[meIdx - 1].mata - list[meIdx].mata)} mata daripada #${meIdx}` : '· Anda di tempat pertama! 👑'}</div></div>` : `<div class="banner" style="margin-bottom:12px">Jawab sekurang-kurangnya satu soalan untuk masuk ranking.</div>`}
+  <div class="rk">${list.slice(0, 100).map((p, i) => rrow(p, i + 1)).join('')}${meIdx >= 100 ? '<div class="dim" style="text-align:center">⋯</div>' + rrow(list[meIdx], meIdx + 1) : ''}</div>`;
+}
+
+/* ---------- PROFIL ---------- */
+async function renderProfil() {
+  const s = myStats(); const bd = badges();
+  try { await getBoard(); } catch (e) {}
+  const rk = myRank();
+  $('#app').innerHTML = `
+  <div class="card hero">
+    <div class="row" style="gap:16px">
+      <div class="pod p1" style="padding:0;border:0;background:none"><div class="av" style="margin:0">${esc(initials(USER.nama))}</div></div>
+      <div style="flex:1;min-width:180px"><h1 style="font-size:20px">${esc(USER.nama)}</h1><div class="muted">${esc(USER.sekolah)}${USER.kelas ? ' · ' + esc(USER.kelas) : ''}</div></div>
+    </div>
+    <div class="grid g4" style="margin-top:18px">
+      <div class="stat"><b style="color:#FCD34D">${fmt(s.mata)}</b><span>Mata</span></div>
+      <div class="stat"><b>${rk ? '#' + rk : '–'}</b><span>Kedudukan</span></div>
+      <div class="stat"><b>${s.n}/${TOTAL_Q}</b><span>Dijawab</span></div>
+      <div class="stat"><b>${s.acc}%</b><span>Ketepatan</span></div>
+    </div>
+  </div>
+  <div id="claimBox"></div>
+  <div class="sec"><h2>🏵 Lencana</h2><span class="sp dim">${bd.filter(b => b.on).length}/${bd.length}</span></div>
+  <div class="badges">${bd.map(b => `<div class="badge ${b.on ? 'on' : ''}"><div class="e">${b.e}</div><b>${esc(b.n)}</b><span>${esc(b.d)}</span></div>`).join('')}</div>
+  <div class="sec"><h2>📊 Penguasaan Topik</h2></div>
+  <div class="card" id="topics">${topicRows()}</div>
+  <div class="sec"><h2>🎓 Sijil</h2></div>
+  <div class="card row"><div style="flex:1;min-width:200px"><b>Sijil Pencapaian ARENA GKT</b><div class="muted" style="font-size:13px">Cetak atau simpan sebagai PDF. Mata, kedudukan dan lencana anda dipaparkan.</div></div><button class="btn amb" id="cert" ${s.n ? '' : 'disabled'}>🖨 Jana Sijil</button></div>
+  <div class="sec"><h2>⚙️ Akaun</h2></div>
+  <div class="card">
+    <div class="kv"><span class="muted">ID</span><span class="mono">${esc(USER.id)}</span></div>
+    <div class="kv"><span class="muted">Jawapan belum dihantar</span><span class="mono">${queue().length}</span></div>
+    <div class="row" style="margin-top:12px"><button class="btn" id="sync">⟳ Segerak</button><button class="btn ghost" id="out" style="color:#FDA4AF">Log Keluar</button></div>
+    <p class="dim" style="font-size:12px;margin-bottom:0">Untuk sambung di peranti lain: Log Masuk dengan nama, sekolah dan PIN yang sama.</p>
+    <p class="dim" style="font-size:12px;margin-bottom:0">🔒 Di mana data anda disimpan? ${DEMO ? 'MOD DEMO: dalam pelayar ini sahaja.' : 'Dalam pangkalan data guru GKT anda (Google Sheet), dengan salinan dalam peranti ini supaya boleh terus menjawab walaupun internet terputus.'} PIN anda disimpan dalam bentuk tersulit.</p>
+  </div>`;
+  $$('.topicrow', $('#topics')).forEach(r => r.onclick = () => startTopic(r.dataset.t));
+  $('#cert').onclick = () => cert(s, rk, bd.filter(b => b.on));
+  $('#sync').onclick = async () => { await flush(); try { const r = await API.call({a: 'saya', id: USER.id, token: USER.token}); applyServerRekod(r); toast('Disegerakkan ✓'); renderProfil(); } catch (e) { toast(e.message); } };
+  $('#out').onclick = async () => { if (!await ask(queue().length ? 'Ada jawapan belum dihantar ke pelayan. Log keluar juga?' : 'Log keluar dari peranti ini?', {yes: 'Log Keluar', danger: true})) return; store.del('arena_user'); USER = null; REKOD = {}; updateTopPts(); location.hash = '#/'; route(); };
+  const cb = $('#claimBox');
+  if (SETTINGS.wrapped) cb.innerHTML = `<a href="#/wrap" class="card claim row" style="margin-top:14px;text-decoration:none;color:inherit"><div style="font-size:34px">🎬</div><div style="flex:1;min-width:200px"><b>Rumusan ${esc(SETTINGS.wrapMusim)}</b><div class="muted" style="font-size:13px">Markah telah dibekukan. Lihat perjalanan anda sepanjang musim${HADIAH_SAYA && HADIAH_SAYA.rm > 0 ? ` dan <b>tuntut hadiah ${rm(HADIAH_SAYA.rm)}</b>` : ''}.</div></div><span class="btn amb">Buka →</span></a>`;
+  else if (prizeStrip()) cb.innerHTML = `<div style="margin-top:14px">${prizeStrip()}</div>`;
+}
+/* ---------- RUMUSAN MUSIM (WRAP) ---------- */
+async function renderWrap() {
+  $('#app').innerHTML = '<div class="empty">Memuatkan rumusan…</div>';
+  try { await getBoard(true); } catch (e) {}
+  if (!SETTINGS.wrapped) { $('#app').innerHTML = `<div class="card" style="text-align:center;padding:30px"><div style="font-size:44px">⏳</div><h2>Musim belum tamat</h2><p class="muted">Rumusan Musim akan dibuka apabila guru membekukan markah${SETTINGS.wrapTarikh ? ' pada ' + esc(SETTINGS.wrapTarikh) : ' selepas kertas GKT SPM terakhir'}.</p><a class="btn pri" href="#/">Kembali</a></div>`; return; }
+  try { const r = await API.call({a: 'saya', id: USER.id, token: USER.token}); HADIAH_SAYA = r.hadiah || null; } catch (e) {}
+  const me = BOARD.find(p => p.id === USER.id); const rk = me ? BOARD.indexOf(me) + 1 : 0; const s = myStats();
+  const mata = me ? me.mata : s.mata, dj = me ? me.dijawab : s.n, acc = me ? pct(me.mata, me.maks) : s.acc;
+  const ts = Object.keys(TOPICS).map(t => ({t, ...topicStats(t)})).filter(x => x.done >= 2);
+  const kuat = ts.slice().sort((a, b) => b.acc - a.acc || b.done - a.done)[0], banyak = ts.slice().sort((a, b) => b.done - a.done)[0];
+  const sm = {}; BOARD.forEach(p => sm[p.sekolah] = (sm[p.sekolah] || 0) + p.mata);
+  const sr = Object.entries(sm).sort((a, b) => b[1] - a[1]).findIndex(([k]) => k === USER.sekolah) + 1;
+  const bd = badges().filter(b => b.on); const top = rk ? Math.max(1, Math.round(rk / BOARD.length * 100)) : 0;
+  const H = HADIAH_SAYA;
+  const slides = [
+    `<div class="wk">🎬 ${esc(SETTINGS.wrapMusim)}</div><h1 class="wh">Rumusan<br>Musim Anda</h1><p class="wp">${esc(USER.nama)}<br><span>${esc(USER.sekolah)}</span></p><div class="wtap">Ketik untuk teruskan →</div>`,
+    `<div class="wk">Sepanjang musim ini anda menjawab</div><div class="wbig" data-n="${dj}">0</div><div class="wu">soalan GKT Bahagian A</div><p class="wp">daripada ${TOTAL_Q} soalan dalam bank · aktif <b>${s.days}</b> hari</p>`,
+    `<div class="wk">Mata terkumpul</div><div class="wbig gold" data-n="${mata}">0</div><div class="wu">mata ★</div><p class="wp">Ketepatan jawapan anda: <b>${acc}%</b></p>`,
+    kuat ? `<div class="wk">Topik paling mantap</div><div class="wmid">${esc(TOPICS[kuat.t])}</div><p class="wp">${kuat.acc}% tepat dalam ${kuat.done} soalan${banyak && banyak.t !== kuat.t ? `<br><br>Paling kerap dijawab: <b>${esc(TOPICS[banyak.t])}</b> (${banyak.done} soalan)` : ''}</p>` : '',
+    bd.length ? `<div class="wk">Lencana dikumpul</div><div class="wemo">${bd.map(b => b.e).join(' ')}</div><p class="wp"><b>${bd.length}</b> lencana · ${esc(bd.map(b => b.n).slice(0, 4).join(', '))}${bd.length > 4 ? '…' : ''}</p>` : '',
+    `<div class="wk">Kedudukan akhir</div><div class="wbig" data-n="${rk}" data-p="#">${rk ? '#0' : '–'}</div><div class="wu">daripada ${BOARD.length} pelajar</div><p class="wp">${rk ? `Anda dalam <b>${top}% teratas</b>!` : 'Anda tidak menjawab soalan musim ini.'}${sr ? `<br>Sekolah anda di kedudukan <b>#${sr}</b> antara ${Object.keys(sm).length} sekolah.` : ''}</p>`,
+    H && H.rm > 0 ? `<div class="wk">🎉 Tahniah, pemenang #${H.rank}!</div><div class="wbig gold">${rm(H.rm)}</div><div class="wu">hadiah wang tunai daripada guru GKT</div><div id="wclaim" style="width:100%"></div>`
+      : `<div class="wk">Terima kasih kerana bertanding!</div><div class="wemo">🙌</div><p class="wp">Setiap soalan yang dijawab ialah latihan untuk SPM. Semoga cemerlang dalam GKT!</p><a class="btn pri" href="#/profil" style="margin-top:18px">Ke Profil</a>`
+  ].filter(Boolean);
+  let i = 0;
+  $('#app').innerHTML = `<div class="wrapv"><div class="wdots">${slides.map((_, k) => `<i data-k="${k}"></i>`).join('')}</div><div class="wslide" id="ws"></div><div class="wnav"><button class="btn sm ghost" id="wprev">←</button><a class="btn sm ghost" href="#/">Tutup</a><button class="btn sm" id="wnext">→</button></div></div>`;
+  const show = () => {
+    const el = $('#ws'); el.innerHTML = slides[i]; el.classList.remove('in'); void el.offsetWidth; el.classList.add('in');
+    $$('.wdots i').forEach((d, k) => d.className = k < i ? 'done' : k === i ? 'on' : '');
+    $$('.wbig[data-n]', el).forEach(b => { const n = +b.dataset.n, pre = b.dataset.p || '', t0 = performance.now(); (function step(t) { const k = Math.min(1, (t - t0) / 1100); b.textContent = pre + fmt(Math.round(n * (1 - Math.pow(1 - k, 3)) * 10) / 10); if (k < 1) requestAnimationFrame(step); })(t0); });
+    if (i === slides.length - 1 && H && H.rm > 0) { confetti(160); claimForm(); }
+  };
+  const go = d => { const n = i + d; if (n < 0 || n >= slides.length) return; i = n; show(); };
+  $('#wnext').onclick = () => go(1); $('#wprev').onclick = () => go(-1);
+  $('#ws').onclick = e => { if (e.target.closest('#wclaim,a,button,input')) return; go(1); };
+  show();
+}
+function claimForm() {
+  const el = $('#wclaim'); if (!el) return; const H = HADIAH_SAYA;
+  if (H.status === 'DIBAYAR') { el.innerHTML = `<div class="banner" style="justify-content:center;margin-top:14px">✅ <div><b>Hadiah telah dibayar.</b> Semak akaun / e-dompet anda.</div></div>`; return; }
+  const done = H.status === 'DITUNTUT';
+  el.innerHTML = `<div class="wform"><div class="banner ${done ? '' : 'cy'}" style="margin-bottom:10px">${done ? '⏳ <div><b>Tuntutan diterima.</b> Guru akan membuat bayaran ke QR anda. Anda boleh hantar semula jika mahu menukar maklumat.</div>' : '📲 <div>Muat naik <b>kod QR DuitNow / e-dompet</b> (TNG, Boost, MAE dll.) supaya guru boleh terus bayar.</div>'}</div>
+    <label class="l">Nama pemilik akaun / e-dompet</label><input class="f" id="cAk" maxlength="80" placeholder="cth: NUR AISYAH BINTI ROSLAN">
+    <label class="l">No. telefon</label><input class="f mono" id="cTel" inputmode="tel" maxlength="20" placeholder="01X-XXXXXXX">
+    <label class="l">Gambar kod QR</label><input class="f" type="file" accept="image/*" id="cQr"><img id="cQrP" class="thumb hide" alt="">
+    <button class="btn amb lg block" id="cGo" style="margin-top:12px">${done ? 'Hantar Semula' : '🎁 Tuntut Hadiah'}</button>
+    <p class="dim" style="font-size:11px;margin:8px 0 0">Gambar QR hanya boleh dilihat oleh guru (disimpan secara peribadi).</p></div>`;
+  let qr = '';
+  $('#cQr').onchange = async e => { try { qr = await fileToJpeg(e.target.files[0], 800); $('#cQrP').src = qr; $('#cQrP').classList.remove('hide'); } catch (err) { toast(err.message); } };
+  $('#cGo').onclick = async () => {
+    const b = $('#cGo'); b.disabled = true; b.textContent = 'Menghantar…';
+    try { const r = await API.call({a: 'tuntuthadiah', id: USER.id, token: USER.token, namaAkaun: $('#cAk').value.trim().toUpperCase(), telefon: $('#cTel').value.trim(), qr}); HADIAH_SAYA.status = r.status; toast('Tuntutan dihantar ✓'); confetti(120); claimForm(); }
+    catch (err) { toast(err.message, 3500); b.disabled = false; b.textContent = done ? 'Hantar Semula' : '🎁 Tuntut Hadiah'; }
+  };
+}
+function cert(s, rk, bd) {
+  const w = window.open('', '_blank'); if (!w) return toast('Benarkan pop-up untuk mencetak sijil.');
+  const d = new Date().toLocaleDateString('ms-MY', {day: 'numeric', month: 'long', year: 'numeric'});
+  w.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>Sijil ARENA GKT - ${esc(USER.nama)}</title><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet"><style>@page{size:A4 landscape;margin:0}body{margin:0;font-family:Inter,sans-serif;color:#1E120C;-webkit-print-color-adjust:exact;print-color-adjust:exact}.p{width:297mm;height:210mm;box-sizing:border-box;padding:16mm;background:#fff;position:relative;overflow:hidden}.b{position:absolute;inset:8mm;border:2px solid #C97B45;border-radius:6mm}.b2{position:absolute;inset:11mm;border:1px dashed #94A3B8;border-radius:4mm}.g{position:absolute;inset:0;background:linear-gradient(rgba(14,165,198,.06) 1px,transparent 1px) 0 0/8mm 8mm,linear-gradient(90deg,rgba(14,165,198,.06) 1px,transparent 1px) 0 0/8mm 8mm}.c{position:relative;text-align:center;padding-top:14mm}h1{font-family:'Space Grotesk';font-size:40px;letter-spacing:.12em;margin:6mm 0 0;color:#1E120C}h1 span{color:#C97B45}.s{letter-spacing:.3em;font-size:12px;color:#64748B;text-transform:uppercase}.n{font-family:'Space Grotesk';font-size:34px;margin:8mm 0 2mm;border-bottom:2px solid #F59E0B;display:inline-block;padding:0 10mm 2mm}.st{display:flex;justify-content:center;gap:16mm;margin-top:8mm}.st div{text-align:center}.st b{display:block;font-family:'Space Grotesk';font-size:28px;color:#C97B45}.st span{font-size:11px;color:#64748B;letter-spacing:.1em;text-transform:uppercase}.bd{margin-top:6mm;font-size:22px;letter-spacing:4px}.f{position:absolute;bottom:20mm;left:0;right:0;display:flex;justify-content:space-around;font-size:12px;color:#475569}.f div{border-top:1px solid #94A3B8;padding-top:2mm;width:60mm;text-align:center}</style></head><body><div class="p"><div class="g"></div><div class="b"></div><div class="b2"></div><div class="c">
+  <img src="${new URL('logo.png', location.href).href}" width="84" height="84" style="border-radius:16px">
+  <h1>ARENA <span>GKT</span></h1><div class="s">Sijil Pencapaian · Bank Soalan Bahagian A · ${esc(SETTINGS.musim)}</div>
+  <div style="margin-top:8mm;font-size:14px;color:#475569">Dengan bangganya diberikan kepada</div>
+  <div class="n">${esc(USER.nama)}</div><div style="font-size:15px;color:#334155">${esc(USER.sekolah)}${USER.kelas ? ' · ' + esc(USER.kelas) : ''}</div>
+  <div class="st"><div><b>${fmt(s.mata)}</b><span>Mata</span></div><div><b>${rk ? '#' + rk : '–'}</b><span>Kedudukan</span></div><div><b>${s.n}/${TOTAL_Q}</b><span>Soalan dijawab</span></div><div><b>${s.acc}%</b><span>Ketepatan</span></div></div>
+  <div class="bd">${bd.map(b => b.e).join(' ')}</div></div>
+  <div class="f"><div>Tarikh: ${d}</div><div>Guru Grafik Komunikasi Teknikal</div></div></div><script>setTimeout(()=>print(),600)<\/script></body></html>`);
+  w.document.close();
+}
+
+/* ---------- PENTADBIR ---------- */
+let ADMIN_PIN = '', ADM = null;
+async function renderAdmin() {
+  if (!ADMIN_PIN) {
+    $('#app').innerHTML = `<div class="auth"><div class="card"><h2>🔐 Mod Pentadbir</h2><p class="muted" style="font-size:14px">Masukkan kata laluan pentadbir.</p><form id="af"><input class="f" name="pin" type="password" required autocomplete="current-password" placeholder="Kata laluan" style="text-align:center;font-size:18px"><button class="btn pri block" style="margin-top:12px">Masuk</button></form><a href="#/" class="btn ghost block" style="margin-top:8px">← Kembali</a></div></div>`;
+    $('#af').onsubmit = async e => { e.preventDefault(); const b = $('button', e.target); b.disabled = true; b.textContent = 'Menyemak…'; ADMIN_PIN = String(new FormData(e.target).get('pin')); try { await adminLoad(); } catch (err) { ADMIN_PIN = ''; toast(err.message); b.disabled = false; b.textContent = 'Masuk'; } };
+    return;
+  }
+  adminLoad();
+}
+const adm = (op, x = {}) => API.call(Object.assign({a: 'admin', op, pin: ADMIN_PIN}, x));
+async function adminLoad() {
+  const r = await adm('masuk'); ADM = r; await loadExtra(true);
+  const T = r.tetapan; Object.assign(SETTINGS, T); renderCredit();
+  const P = rankList(r.pelajar).concat(r.pelajar.filter(p => !p.dijawab));
+  const sch = new Set(r.pelajar.map(p => p.sekolah));
+  const hz = T.hadiah && T.hadiah.length ? T.hadiah : [];
+  const dt = d => d ? esc(String(d).slice(0, 16).replace('T', ' ')) : '';
+  const st = {'BELUM TUNTUT': '<span class="chip">Belum tuntut</span>', 'DITUNTUT': '<span class="chip am">QR diterima</span>', 'DIBAYAR': '<span class="chip gr">✓ Dibayar</span>'};
+  const W = r.arkib || [];
+  const sum = k => W.filter(w => !k || w.status === k).reduce((a, w) => a + w.rm, 0);
+  $('#app').innerHTML = `
+  <div class="sec" style="margin-top:6px"><h2>🛠 Panel Pentadbir</h2><button class="btn sm sp" id="aout">Keluar</button></div>
+  <div class="grid g4"><div class="card stat"><b>${r.pelajar.length}</b><span>Pelajar</span></div><div class="card stat"><b>${sch.size}</b><span>Sekolah</span></div><div class="card stat"><b>${r.pelajar.reduce((a, p) => a + p.dijawab, 0)}</b><span>Jawapan</span></div><div class="card stat"><b>${TOTAL_Q}</b><span>Soalan aktif</span></div></div>
+  <div class="tabs" id="atabs" style="margin-top:16px"><button data-t="musim">🏁 Musim & Hadiah</button><button data-t="soalan">📚 Urus Soalan</button><button data-t="pelajar">👥 Pelajar</button><button data-t="tetapan">⚙️ Tetapan</button></div>
+
+  <div data-p="musim">
+    <div class="card" style="margin-top:14px">
+      <div class="row"><div style="font-size:30px">${T.wrapped ? '🏁' : '⏳'}</div><div style="flex:1;min-width:200px"><b>${esc(T.wrapped ? T.wrapMusim : T.musim)}</b><div class="muted" style="font-size:13px">${T.wrapped ? 'Markah telah DIBEKUKAN (wrap). Pelajar boleh lihat Rumusan Musim & menuntut hadiah. Jawapan baharu tidak menambah mata.' : T.wrapTarikh ? 'Markah akan dibekukan automatik pada <b>' + esc(T.wrapTarikh) + '</b>.' : 'Musim sedang berjalan. Tetapkan tarikh wrap (cth. sehari selepas kertas GKT SPM) atau tekan Wrap Sekarang.'}</div></div>
+      ${T.wrapped ? '<button class="btn sm" id="unwrap">↩ Batal Wrap</button>' : '<button class="btn amb" id="wrapNow">🎬 Wrap Sekarang</button>'}</div>
+    </div>
+    <form class="card" id="hf" style="margin-top:12px">
+      <h3 style="font-size:16px;margin:0 0 4px">🎁 Hadiah wang tunai (RM)</h3><p class="dim" style="font-size:13px;margin:0 0 10px">Nilai ini dipaparkan kepada pelajar di halaman Ranking sebagai motivasi. ${T.wrapped ? '<b>Musim sudah diwrap — perubahan hanya untuk musim akan datang.</b>' : ''}</p>
+      <div class="grid g2 sm1"><div><label class="l">Bilangan pemenang</label><input class="f" name="topN" type="number" min="1" max="20" value="${T.topN || 10}"></div>
+      <div><label class="l">Tarikh wrap automatik <span class="dim">(kosong = manual)</span></label><input class="f" name="wrapTarikh" type="date" value="${esc(T.wrapTarikh || '')}" ${T.wrapped ? 'disabled' : ''}></div></div>
+      <div class="pzin" id="pzin"></div>
+      <div class="row" style="margin-top:12px"><span class="dim" id="pzt" style="font-size:13px"></span><button class="btn pri" style="margin-left:auto">Simpan Hadiah</button></div>
+    </form>
+    ${T.wrapped ? `<div class="sec"><h2>Pemenang & Tuntutan</h2><span class="sp dim" style="font-size:13px">Dibayar ${rm(sum('DIBAYAR'))} / ${rm(sum())}</span></div>
+    <div class="card" style="overflow:auto">${W.length ? `<table class="t" id="wtbl"><tr><th>#</th><th>Pelajar</th><th>Hadiah</th><th>Status</th><th>Akaun & Telefon</th><th>QR</th><th></th></tr>${W.map(w => `<tr><td class="mono">${w.rank}</td><td><b>${esc(w.nama)}</b><div class="dim" style="font-size:12px">${esc(w.sekolah)} · ${fmt(w.mata)} mata</div></td><td class="mono" style="color:#FCD34D">${rm(w.rm)}</td><td>${st[w.status] || esc(w.status)}<div class="dim" style="font-size:11px">${w.bayarPada ? 'Dibayar ' + dt(w.bayarPada) : w.tuntutPada ? 'Dituntut ' + dt(w.tuntutPada) : ''}</div></td><td>${w.akaun ? esc(w.akaun) + '<div class="mono dim" style="font-size:12px">' + esc(w.telefon) + '</div>' : '<span class="dim">–</span>'}</td><td>${w.qr ? (w.qr.startsWith('data:') ? `<img src="${w.qr}" class="qprev" data-zoom="1" alt="QR">` : `<a class="btn sm" href="${esc(w.qr)}" target="_blank" rel="noopener">Buka QR</a>`) : '<span class="dim">–</span>'}</td><td>${w.status === 'DIBAYAR' ? `<button class="btn sm ghost" data-unpay="${esc(w.id)}">Batal</button>` : `<button class="btn sm pri" data-pay="${esc(w.id)}">✓ Tanda Dibayar</button>`}</td></tr>`).join('')}</table>` : '<div class="empty">Tiada pemenang berhadiah (hadiah belum ditetapkan semasa wrap).</div>'}</div>
+    <p class="dim" style="font-size:12px">Imbas QR pelajar dengan aplikasi bank anda untuk membayar, kemudian tekan <b>Tanda Dibayar</b>. Rekod penuh dalam sheet <b>Arkib</b>.</p>` : ''}
+    <div class="card row" style="margin-top:14px"><div style="flex:1;min-width:200px"><b>Mulakan musim baharu</b><div class="dim" style="font-size:13px">Hanya <b>ranking</b> direset: mata & rekod jawapan semua pelajar jadi 0. <b>Semua soalan kekal</b> (termasuk soalan tambahan & suntingan), akaun pelajar kekal, keputusan musim lalu kekal dalam Arkib.</div></div><button type="button" class="btn ghost" id="reset" style="color:#FDA4AF">Mulakan Musim Baharu…</button></div>
+  </div>
+
+  <div data-p="soalan">
+    <div class="row" style="margin:14px 0 10px"><button class="btn pri" id="addQ">+ Tambah Soalan</button><span class="dim" style="font-size:13px">Tambah soalan baharu (tangkap layar / tampal / terus dari PDF), sunting atau sembunyikan mana-mana soalan.</span></div>
+    <div class="grid g3 sm1"><input class="f" id="qs" placeholder="Cari ID / soalan / jawapan…"><select class="f" id="qset"><option value="">Semua set</option>${Object.values(SETBY).sort((a, b) => b.year - a.year || a.code.localeCompare(b.code)).map(s => `<option value="${esc(s.code)}">${esc(s.code)} · ${esc(s.title.replace('Percubaan SPM ', ''))}</option>`).join('')}</select>
+    <select class="f" id="qst"><option value="">Semua status</option><option value="aktif">Aktif</option><option value="hid">Tersembunyi</option><option value="edit">Disunting</option><option value="guru">Soalan guru</option></select></div>
+    <div class="card" style="overflow:auto;margin-top:10px" id="qlist"></div>
+  </div>
+
+  <div data-p="pelajar">
+    <div class="row" style="margin:14px 0 10px"><input class="f" id="q" placeholder="Cari nama / sekolah…" style="flex:1"><button class="btn sm" id="csv">⬇ CSV</button></div>
+    <div class="card" style="overflow:auto"><table class="t" id="tbl"><tr><th>#</th><th>Nama</th><th>Sekolah</th><th>Kelas</th><th>Mata</th><th>Dijawab</th><th>%</th><th></th></tr>${P.map((p, i) => `<tr data-k="${esc((p.nama + ' ' + p.sekolah).toLowerCase())}"><td class="mono">${p.dijawab ? i + 1 : '–'}</td><td>${esc(p.nama)}</td><td>${esc(p.sekolah)}</td><td>${esc(p.kelas || '')}</td><td class="mono">${fmt(p.mata)}</td><td class="mono">${p.dijawab}</td><td class="mono">${pct(p.mata, p.maks)}</td><td style="white-space:nowrap"><button class="btn sm" data-pin="${esc(p.id)}">PIN</button> <button class="btn sm" data-del="${esc(p.id)}" style="color:#FDA4AF">Padam</button></td></tr>`).join('')}</table></div>
+  </div>
+
+  <div data-p="tetapan">
+    <form class="card" id="tf" style="margin-top:14px">
+      <label class="l">Nama musim / pertandingan</label><input class="f" name="musim" value="${esc(T.musim)}" ${T.wrapped ? 'disabled' : ''}>
+      <label class="l">Pengumuman (dipaparkan di halaman utama)</label><textarea class="f" name="pengumuman" rows="2">${esc(T.pengumuman || '')}</textarea>
+      <label class="l">Teks kaki halaman / kredit <span class="dim">(Enter untuk baris baharu)</span></label><textarea class="f" name="kredit" rows="2" placeholder="${esc(KREDIT)}">${esc(T.kredit || '')}</textarea>
+      <label class="l">Telegram admin untuk pelajar lupa PIN <span class="dim">(tanpa @)</span></label><input class="f" name="telegram" value="${esc(T.telegram || 'hazziqyahaya')}" placeholder="hazziqyahaya">
+      <label class="l">Tukar kata laluan pentadbir <span class="dim">(biarkan kosong jika tidak ditukar · 6–40 aksara)</span></label><input class="f" name="kataLaluan" type="password" autocomplete="new-password" placeholder="Kata laluan baharu">
+      <div class="row" style="margin-top:14px"><button class="btn pri">Simpan Tetapan</button></div>
+    </form>
+  </div>`;
+  const tab = t => { $$('#atabs button').forEach(b => b.classList.toggle('on', b.dataset.t === t)); $$('[data-p]').forEach(p => p.classList.toggle('hide', p.dataset.p !== t)); store.set('arena_admtab', t); };
+  $$('#atabs button').forEach(b => b.onclick = () => tab(b.dataset.t)); tab(store.get('arena_admtab', 'musim'));
+  $('#aout').onclick = () => { ADMIN_PIN = ''; ADM = null; location.hash = '#/'; };
+  // hadiah
+  const drawPz = () => { const n = Math.max(1, Math.min(20, +$('[name=topN]').value || 10)); const cur = $$('#pzin input').map(i => i.value); $('#pzin').innerHTML = Array.from({length: n}, (_, i) => `<label class="pzi"><span>#${i + 1}</span><input class="f mono" type="number" min="0" step="1" inputmode="decimal" value="${esc(cur[i] ?? (hz[i] ?? ''))}" placeholder="0"></label>`).join(''); totPz(); };
+  const totPz = () => { const v = $$('#pzin input').reduce((a, i) => a + (+i.value || 0), 0); $('#pzt').textContent = 'Jumlah hadiah: ' + rm(v); };
+  $('[name=topN]').oninput = drawPz; $('#pzin').oninput = totPz; drawPz();
+  $('#hf').onsubmit = async e => { e.preventDefault(); const f = new FormData(e.target); const t = {topN: +f.get('topN') || 10, hadiah: $$('#pzin input').map(i => +i.value || 0)}; if (!T.wrapped) t.wrapTarikh = String(f.get('wrapTarikh') || ''); try { await adm('simpan', {tetapan: t}); BOARD_AT = 0; toast('Hadiah disimpan ✓'); adminLoad(); } catch (err) { toast(err.message); } };
+  $('#wrapNow') && ($('#wrapNow').onclick = async () => { if (!await ask(`Wrap "${T.musim}" sekarang?\n\nRanking semasa akan DIBEKUKAN dan disimpan dalam Arkib. ${hz.filter(v => v > 0).length} pemenang teratas boleh menuntut hadiah melalui QR. Jawapan selepas ini tidak menambah mata.`, {yes: '🎬 Wrap Sekarang'})) return; try { const x = await adm('wrapmusim'); BOARD_AT = 0; toast('Musim diwrap ✓ (' + x.n + ' pelajar dalam arkib)'); confetti(160); adminLoad(); } catch (err) { toast(err.message, 4000); } });
+  $('#unwrap') && ($('#unwrap').onclick = async () => { if (!await ask('Batalkan wrap? Arkib musim ini dipadam dan pelajar boleh mengumpul mata semula. (Tidak boleh jika ada hadiah sudah dibayar.)', {yes: 'Batal Wrap', danger: true})) return; try { await adm('batalwrap'); BOARD_AT = 0; toast('Wrap dibatalkan'); adminLoad(); } catch (err) { toast(err.message, 4000); } });
+  $('#wtbl') && ($('#wtbl').onclick = async e => { const z = e.target.dataset.zoom ? e.target.src : ''; if (z) return zoomImg(z); const id = e.target.dataset.pay || e.target.dataset.unpay; if (!id) return; try { await adm('bayar', {target: id, dibayar: !!e.target.dataset.pay}); toast(e.target.dataset.pay ? 'Ditanda sudah dibayar ✓' : 'Status dikembalikan'); adminLoad(); } catch (err) { toast(err.message); } });
+  $('#reset').onclick = async () => { const v = await ask('Ranking akan direset: mata & rekod jawapan semua pelajar jadi 0.\nSoalan, akaun pelajar dan Arkib KEKAL (sandaran dibuat).\n\nTaip nama musim baharu untuk sahkan:', {input: true, ph: 'Musim ' + (new Date().getFullYear() + 1), yes: 'Mulakan', danger: true}); if (!v) return; try { await adm('resetmusim', {musimBaharu: v}); toast('Musim baharu dimulakan: ' + v); BOARD_AT = 0; adminLoad(); } catch (err) { toast(err.message); } };
+  // soalan
+  $('#addQ').onclick = () => qBuilder();
+  ['#qs', '#qset', '#qst'].forEach(s => $(s).oninput = () => drawQList());
+  drawQList();
+  // pelajar
+  $('#q').oninput = e => { const v = e.target.value.toLowerCase(); $$('#tbl tr[data-k]').forEach(tr => tr.style.display = tr.dataset.k.includes(v) ? '' : 'none'); };
+  $('#tbl').onclick = async e => {
+    const pinId = e.target.dataset.pin, delId = e.target.dataset.del;
+    if (pinId) { const np = await ask('PIN baharu (4 digit) untuk pelajar ini:', {input: true, numeric: true, ph: '••••', yes: 'Tukar PIN'}); if (!np) return; if (!/^\d{4}$/.test(np)) return toast('PIN mesti 4 digit'); try { await adm('resetpin', {target: pinId, pinBaru: np}); toast('PIN ditukar. Beritahu pelajar PIN baharu.'); } catch (err) { toast(err.message); } }
+    if (delId) { if (!await ask('Padam pelajar ini beserta semua rekodnya?', {yes: 'Padam', danger: true})) return; try { await adm('padam', {target: delId}); BOARD_AT = 0; adminLoad(); } catch (err) { toast(err.message); } }
+  };
+  $('#csv').onclick = () => { const rows = [['Kedudukan', 'Nama', 'Sekolah', 'Kelas', 'Mata', 'Dijawab', 'Markah Maks', 'Ketepatan %', 'Hari Aktif', 'Hadiah (RM)']].concat(P.map((p, i) => [p.dijawab ? i + 1 : '', p.nama, p.sekolah, p.kelas, p.mata, p.dijawab, p.maks, pct(p.mata, p.maks), p.hari, p.dijawab ? prizeOf(i + 1) || '' : ''])); const csv = '﻿' + rows.map(r => r.map(v => '"' + String(v ?? '').replace(/"/g, '""') + '"').join(',')).join('\n'); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv'})); a.download = 'ranking-arena-gkt.csv'; a.click(); };
+  // tetapan
+  $('#tf').onsubmit = async e => { e.preventDefault(); const f = new FormData(e.target); const t = {pengumuman: f.get('pengumuman'), kredit: String(f.get('kredit') || ''), telegram: String(f.get('telegram') || '').replace(/^@/, '').trim()}; if (!T.wrapped) t.musim = f.get('musim'); const kl = String(f.get('kataLaluan') || ''); if (kl) { if (kl.length < 6) return toast('Kata laluan mesti sekurang-kurangnya 6 aksara.'); t.kataLaluan = kl; } try { await adm('simpan', {tetapan: t}); if (kl) ADMIN_PIN = kl; SETTINGS.kredit = t.kredit; renderCredit(); BOARD_AT = 0; toast(kl ? 'Tetapan & kata laluan baharu disimpan ✓' : 'Tetapan disimpan ✓'); adminLoad(); } catch (err) { toast(err.message); } };
+}
+
+/* ---------- kredit kaki halaman ---------- */
+function renderCredit() {
+  const el = $('#credit'); if (!el) return;
+  const t = String(SETTINGS.kredit || KREDIT).trim();
+  el.innerHTML = `<div class="c1">${esc(t).replace(/(Cikgu [A-Za-z' .]+?)(?= Guru| guru|,|·|\n|$)/, '<b>$1</b>')}</div><div class="c2">© ${new Date().getFullYear()} ARENA GKT · Bank Soalan Bahagian A (3771/1)</div>`;
+}
+
+/* ---------- soalan guru, suntingan & penyembunyian ---------- */
+async function loadExtra(quiet) {
+  try {
+    const r = await API.call({a: 'soalan'});
+    const before = JSON.stringify(EXTRA);
+    EXTRA = {questions: r.soalan || [], sembunyi: r.sembunyi || []}; store.set('arena_extra', EXTRA);
+    if (JSON.stringify(EXTRA) !== before) { reindex(); if (!SESSION && !quiet && !location.hash.startsWith('#/admin')) route(); }
+  } catch (e) {}
+}
+function finalizeQ(q) {
+  let tot = 0;
+  q.parts.forEach(p => {
+    if (p.k === 'o') p.m = p.steps.filter(s => !s.g).length;
+    if (p.k === 'd') p.m = p.rubric.reduce((a, r) => a + r.m, 0);
+    if (p.k === 'g') p.m = p.ls.length;
+    if (!p.m && p.k !== 'o') p.m = 1;
+    tot += p.m;
+  });
+  q.marks = tot;
+  const k = new Set(q.parts.map(p => p.k));
+  q.type = k.has('d') ? 'draw' : k.has('o') ? 'order' : (k.size === 1 && k.has('c')) ? (q.parts.every(p => p.o.join() === 'Betul,Salah') ? 'tf' : 'choice') : 'short';
+  return q;
+}
+function fileToJpeg(file, max = 1100) {
+  return new Promise((res, rej) => {
+    if (!file || !/^image\//.test(file.type)) return rej(new Error('Fail mestilah gambar (JPG/PNG).'));
+    const fr = new FileReader();
+    fr.onload = () => { const im = new Image(); im.onload = () => res(canvasJpeg(im, im.width, im.height, max)); im.onerror = () => rej(new Error('Gambar tidak dapat dibaca.')); im.src = fr.result; };
+    fr.onerror = () => rej(new Error('Fail tidak dapat dibaca.')); fr.readAsDataURL(file);
+  });
+}
+function canvasJpeg(src, w, h, max = 1100, sx = 0, sy = 0) {
+  const sc = Math.min(1, max / w); const c = document.createElement('canvas'); c.width = Math.round(w * sc); c.height = Math.round(h * sc);
+  const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(src, sx, sy, w, h, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', 0.85);
+}
+const QTYPE = {short: 'Ringkas', order: 'Susun', tf: 'Betul/Salah', choice: 'Pilihan', draw: 'Lukis'};
+let QLIST_N = 40;
+function drawQList(more) {
+  const el = $('#qlist'); if (!el) return;
+  if (!more) QLIST_N = 40;
+  const v = ($('#qs').value || '').toLowerCase().trim(), set = $('#qset').value, stt = $('#qst').value;
+  const list = QALL.filter(q => (!set || q.set === set)
+    && (!stt || (stt === 'aktif' && !HIDDEN.has(q.id)) || (stt === 'hid' && HIDDEN.has(q.id)) || (stt === 'edit' && q.edited) || (stt === 'guru' && q.guru))
+    && (!v || (q.id + ' ' + q.q + ' ' + JSON.stringify(q.parts)).toLowerCase().includes(v)))
+    .sort((a, b) => (SETBY[b.set] ? SETBY[b.set].year : 0) - (SETBY[a.set] ? SETBY[a.set].year : 0) || a.id.localeCompare(b.id));
+  el.innerHTML = list.length ? `<div class="dim" style="font-size:12px;margin-bottom:8px">${list.length} soalan</div><table class="t"><tr><th></th><th>ID</th><th>Soalan</th><th>Jenis</th><th></th></tr>${list.slice(0, QLIST_N).map(q => `<tr class="qrow ${HIDDEN.has(q.id) ? 'hid' : ''}"><td>${q.img ? `<img class="qprev" loading="lazy" src="${esc(q.img)}" alt="">` : ''}</td><td class="mono" style="white-space:nowrap">${esc(q.id)}${q.guru ? '<div><span class="chip cy">guru</span></div>' : ''}${q.edited ? '<div><span class="chip am">disunting</span></div>' : ''}${HIDDEN.has(q.id) ? '<div><span class="chip rd">tersembunyi</span></div>' : ''}</td><td style="min-width:200px">${esc(String(q.q).slice(0, 110))}<div class="dim" style="font-size:12px">${esc(TOPICS[q.topic] || q.topic)} · ${fmt(q.marks)} markah · Jawapan: ${esc(q.parts.map(p => p.d || (p.k === 'o' ? 'turutan' : p.k === 'g' ? p.pool.map(x => x.d).join('/') : p.k === 'd' ? 'lukis' : '')).join(' · ').slice(0, 90))}</div></td><td class="dim" style="font-size:12px">${QTYPE[q.type] || q.type}</td><td style="white-space:nowrap"><button class="btn sm" data-try="${esc(q.id)}" title="Cuba">▶</button> <button class="btn sm" data-ed="${esc(q.id)}">✏️ Sunting</button> <button class="btn sm" data-hd="${esc(q.id)}">${HIDDEN.has(q.id) ? '👁 Papar' : '🙈 Sembunyi'}</button>${q.guru ? ` <button class="btn sm" data-dq="${esc(q.id)}" style="color:#FDA4AF">🗑</button>` : ''}</td></tr>`).join('')}</table>${list.length > QLIST_N ? `<button class="btn block" id="qmore" style="margin-top:10px">Tunjuk lagi (${list.length - QLIST_N})</button>` : ''}` : '<div class="empty">Tiada soalan sepadan.</div>';
+  $('#qmore') && ($('#qmore').onclick = () => { QLIST_N += 60; drawQList(true); });
+  el.onclick = async e => {
+    const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+    if (d.try) { SESSION = {title: 'Pratonton soalan', ids: [d.try], i: 0, opt: {preview: true, review: true}, got: 0, max: 0, done: 0, start: Date.now(), results: [], deadline: 0}; location.hash = '#/main'; route(); }
+    if (d.ed) qBuilder(QBY[d.ed]);
+    if (d.hd) { const hide = !HIDDEN.has(d.hd); b.disabled = true; try { await adm('aktifsoalan', {target: d.hd, aktif: !hide}); await loadExtra(true); toast(hide ? 'Soalan disembunyikan daripada pelajar' : 'Soalan dipaparkan semula'); drawQList(true); } catch (err) { toast(err.message); b.disabled = false; } }
+    if (d.dq) { if (!await ask('Padam soalan ' + d.dq + '? Mata pelajar yang sudah menjawab soalan ini kekal.', {yes: 'Padam', danger: true})) return; try { await adm('padamsoalan', {target: d.dq}); await loadExtra(true); toast('Soalan dipadam'); drawQList(true); } catch (err) { toast(err.message); } }
+  };
+}
+
+/* ---------- import PDF (PDF.js) ---------- */
+let PDFDOC = null; // {doc, name, page, rot}
+async function loadPdfJs() {
+  if (window.pdfjsLib) return window.pdfjsLib;
+  await new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js'; s.onload = res; s.onerror = () => rej(new Error('PDF.js gagal dimuatkan — semak sambungan internet.')); document.head.appendChild(s); });
+  for (let i = 0; i < 50 && !window.pdfjsLib; i++) await new Promise(r => setTimeout(r, 100));
+  if (!window.pdfjsLib) throw new Error('PDF.js gagal dimuatkan.');
+  window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  return window.pdfjsLib;
+}
+function pdfPicker(onPick) {
+  const ov = document.createElement('div'); ov.className = 'ov'; ov.style.alignItems = 'flex-start'; ov.style.overflow = 'auto'; ov.style.zIndex = 80;
+  ov.innerHTML = `<div class="card box pop" style="max-width:1100px;width:100%;max-height:none;margin:10px auto 40px">
+    <div class="row"><h2 style="font-size:19px">📄 Ambil dari PDF</h2><span class="dim" id="pnm" style="font-size:13px"></span><button class="btn sm ghost" data-x="close" style="margin-left:auto">✕ Tutup</button></div>
+    <div class="row" style="margin:10px 0;gap:6px"><label class="btn sm">📂 Pilih PDF<input type="file" accept="application/pdf" id="pf" hidden></label>
+      <button class="btn sm" data-x="prev">◀</button><span class="mono" id="ppg">–</span><button class="btn sm" data-x="next">▶</button><button class="btn sm" data-x="rot" title="Putar 90°">⟳ Putar</button>
+      <span class="dim" style="font-size:12px">Seret pada halaman untuk memilih kawasan soalan.</span></div>
+    <div id="pwrap" style="text-align:center"><div class="empty">Pilih fail PDF soalan atau skema (cth. kertas percubaan).<br><span style="font-size:13px">Fail dibuka dalam pelayar sahaja — tidak dimuat naik.</span></div></div>
+    <div class="row" style="margin-top:12px;gap:6px;position:sticky;bottom:0;background:var(--card);padding:10px 0"><span class="dim" id="psel" style="font-size:13px">Tiada kawasan dipilih</span><span class="sp"></span>
+      <button class="btn sm" data-x="txt" disabled>📋 Salin teks → Arahan</button><button class="btn sm" data-x="a" disabled>➜ Gambar Skema</button><button class="btn sm pri" data-x="q" disabled>➜ Rajah Soalan</button></div></div>`;
+  document.body.appendChild(ov);
+  let cv = null, vp = null, page = null, sel = null;
+  const close = () => ov.remove();
+  const setBtns = () => $$('[data-x="txt"],[data-x="a"],[data-x="q"]', ov).forEach(b => b.disabled = !sel);
+  const render = async () => {
+    if (!PDFDOC) return; const P = PDFDOC; $('#pnm', ov).textContent = P.name; $('#ppg', ov).textContent = P.page + ' / ' + P.doc.numPages;
+    page = await P.doc.getPage(P.page); const base = page.getViewport({scale: 1, rotation: (page.rotate + P.rot) % 360});
+    vp = page.getViewport({scale: Math.min(3, 1800 / base.width), rotation: (page.rotate + P.rot) % 360});
+    cv = document.createElement('canvas'); cv.width = vp.width; cv.height = vp.height;
+    const w = $('#pwrap', ov); w.innerHTML = '<div class="pdfv" id="pv"></div>'; $('#pv', ov).appendChild(cv);
+    await page.render({canvasContext: cv.getContext('2d'), viewport: vp}).promise;
+    sel = null; setBtns(); $('#psel', ov).textContent = 'Tiada kawasan dipilih'; bindSel();
+  };
+  const bindSel = () => {
+    const pv = $('#pv', ov); let st = null, box = null;
+    const pt = e => { const r = cv.getBoundingClientRect(); return {x: Math.max(0, Math.min(r.width, e.clientX - r.left)), y: Math.max(0, Math.min(r.height, e.clientY - r.top)), k: cv.width / r.width}; };
+    pv.onpointerdown = e => { e.preventDefault(); pv.setPointerCapture(e.pointerId); st = pt(e); if (box) box.remove(); box = document.createElement('div'); box.className = 'pdfsel'; pv.appendChild(box); };
+    pv.onpointermove = e => { if (!st) return; const p = pt(e); const x = Math.min(st.x, p.x), y = Math.min(st.y, p.y), w = Math.abs(p.x - st.x), h = Math.abs(p.y - st.y); Object.assign(box.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px'}); sel = {x: x * p.k, y: y * p.k, w: w * p.k, h: h * p.k}; };
+    pv.onpointerup = () => { st = null; if (!sel || sel.w < 20 || sel.h < 20) { sel = null; if (box) box.remove(); } setBtns(); $('#psel', ov).textContent = sel ? `Kawasan ${Math.round(sel.w)}×${Math.round(sel.h)} px dipilih` : 'Tiada kawasan dipilih'; };
+  };
+  const textIn = async () => {
+    const tc = await page.getTextContent(); const items = [];
+    tc.items.forEach(it => { if (!it.str || !it.str.trim()) return; const [x, y] = vp.convertToViewportPoint(it.transform[4], it.transform[5]); if (x >= sel.x - 2 && x <= sel.x + sel.w && y >= sel.y && y <= sel.y + sel.h + 4) items.push({x, y, s: it.str}); });
+    items.sort((a, b) => Math.abs(a.y - b.y) > 6 ? a.y - b.y : a.x - b.x);
+    let out = '', ly = null; items.forEach(it => { out += (ly == null ? '' : Math.abs(it.y - ly) > 6 ? '\n' : ' ') + it.s; ly = it.y; });
+    return out.replace(/[.…_]{4,}/g, ' ').replace(/[\[(]\s*\d+(\.\d+)?\s*markah\s*[\])]/gi, '').replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{2,}/g, '\n').trim();
+  };
+  ov.onclick = async e => {
+    const x = e.target.closest('[data-x]'); if (!x) return; const k = x.dataset.x;
+    if (k === 'close') return close();
+    if (!PDFDOC) return;
+    if (k === 'prev' && PDFDOC.page > 1) { PDFDOC.page--; render(); }
+    if (k === 'next' && PDFDOC.page < PDFDOC.doc.numPages) { PDFDOC.page++; render(); }
+    if (k === 'rot') { PDFDOC.rot = (PDFDOC.rot + 90) % 360; render(); }
+    if (!sel) return;
+    if (k === 'txt') { const t = await textIn(); if (!t) return toast('Tiada teks dikesan (PDF imbasan?) — taip sendiri.'); onPick('txt', t); toast('Teks disalin ke Arahan ✓'); }
+    if (k === 'q' || k === 'a') { onPick(k, canvasJpeg(cv, sel.w, sel.h, 1100, sel.x, sel.y)); toast(k === 'q' ? 'Rajah soalan dimasukkan ✓' : 'Gambar skema dimasukkan ✓'); if (k === 'q') { const t = await textIn(); if (t) onPick('txt?', t); } }
+  };
+  $('#pf', ov).onchange = async e => {
+    const f = e.target.files[0]; if (!f) return; $('#pwrap', ov).innerHTML = '<div class="empty">Membuka PDF…</div>';
+    try { const lib = await loadPdfJs(); const doc = await lib.getDocument({data: new Uint8Array(await f.arrayBuffer())}).promise; PDFDOC = {doc, name: f.name, page: Math.min(2, doc.numPages), rot: 0}; render(); }
+    catch (err) { $('#pwrap', ov).innerHTML = `<div class="empty">${esc(err.message || 'PDF tidak dapat dibuka.')}</div>`; }
+  };
+  if (PDFDOC) render();
+}
+
+/* ---------- pembina / penyunting soalan ---------- */
+function qBuilder(E) {
+  const edit = !!E; const sets = {}; QALL.filter(q => q.guru).forEach(q => sets[q.set] = q.setTitle || (SETBY[q.set] || {}).title || q.set);
+  const yr = new Date().getFullYear(); const setInfo = E ? (SETBY[E.set] || {title: E.setTitle || E.set}) : null;
+  const ov = document.createElement('div'); ov.className = 'ov'; ov.style.alignItems = 'flex-start'; ov.style.overflow = 'auto';
+  ov.innerHTML = `<div class="card box pop" style="max-width:780px;max-height:none;margin:10px auto 40px">
+  <div class="row"><h2 style="font-size:20px">${edit ? '✏️ Sunting Soalan ' + esc(E.id) : '📝 Tambah Soalan Baharu'}</h2><button class="btn sm ghost" data-x="close" style="margin-left:auto">✕</button></div>
+  ${edit ? `<p class="dim" style="font-size:13px;margin:6px 0 0">${esc(E.set)} · ${esc(setInfo.title)} · Soalan ${E.no}${E.guru ? '' : ' · <b>soalan bank asal</b> — suntingan disimpan dalam Google Sheet dan menggantikan versi asal untuk semua pelajar.'}</p>`
+  : `<p class="dim" style="font-size:13px;margin:6px 0 0">Tip: <b>📄 Ambil dari PDF</b> untuk pilih kawasan soalan terus daripada fail PDF, atau tangkap layar dan tekan <b>Ctrl+V</b> untuk tampal.</p>
+  <div class="grid g2 sm1"><div><label class="l">Set soalan</label><select class="f" id="bSet">${Object.entries(sets).map(([c, t]) => `<option value="${esc(c)}">${esc(c)} · ${esc(t)}</option>`).join('')}<option value="">+ Set baharu…</option></select></div>
+  <div><label class="l">Topik</label><select class="f" id="bTopic"></select></div></div>
+  <div class="grid g2 sm1" id="bNew"><div><label class="l">Nama set baharu</label><input class="f" id="bSetT" placeholder="cth: Percubaan SPM 2027 · Kedah"></div><div><label class="l">Tahun</label><input class="f" id="bYear" type="number" value="${yr}"></div></div>`}
+  ${edit ? `<label class="l">Topik</label><select class="f" id="bTopic"></select>` : ''}
+  <label class="l">Arahan / soalan</label><textarea class="f" id="bQ" rows="3" placeholder="cth: Namakan simbol berlabel P dan Q dalam Rajah 7."></textarea>
+  <div class="row" style="margin-top:10px"><button class="btn sm amb" type="button" data-x="pdf">📄 Ambil dari PDF</button><span class="dim" style="font-size:12px">atau pilih fail gambar / tampal (Ctrl+V)</span></div>
+  <div class="grid g2 sm1"><div><label class="l">Gambar rajah soalan</label><input type="file" accept="image/*" id="bImg" class="f"><img id="bImgP" class="thumb hide" alt="">${''}<button class="btn sm ghost hide" type="button" data-x="rmq" style="margin-top:4px">Buang gambar</button></div>
+  <div><label class="l">Gambar skema <span class="dim">(pilihan)</span></label><input type="file" accept="image/*" id="bSk" class="f"><img id="bSkP" class="thumb hide" alt=""><button class="btn sm ghost hide" type="button" data-x="rma" style="margin-top:4px">Buang gambar</button></div></div>
+  <label class="l">Bahagian jawapan</label>
+  <div id="bParts"></div>
+  <div class="row" style="gap:6px"><button class="btn sm" data-add="s">+ Jawapan ringkas</button><button class="btn sm" data-add="g">+ Senarai (mana-mana)</button><button class="btn sm" data-add="c">+ Pilihan</button><button class="btn sm" data-add="t">+ Betul/Salah</button><button class="btn sm" data-add="o">+ Susun langkah</button><button class="btn sm" data-add="d">+ Lukis</button></div>
+  <label class="l">Nota / penerangan selepas menjawab <span class="dim">(pilihan)</span></label><input class="f" id="bNote">
+  <div class="row" style="margin-top:16px"><span class="dim" id="bMk" style="font-size:13px"></span><button class="btn pri lg" id="bSave" style="margin-left:auto">💾 ${edit ? 'Simpan Suntingan' : 'Simpan Soalan'}</button></div></div>`;
+  document.body.appendChild(ov);
+  $('#bTopic', ov).innerHTML = Object.entries(TOPICS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('');
+  const img = {q: '', a: ''}; const keep = {q: E ? E.img || '' : '', a: E ? E.skema || '' : ''};
+  const showImg = k => { const src = img[k] || keep[k]; const p = $(k === 'q' ? '#bImgP' : '#bSkP', ov); p.src = src || ''; p.classList.toggle('hide', !src); $(`[data-x="rm${k}"]`, ov).classList.toggle('hide', !src); };
+  if (!edit) { const showNew = () => $('#bNew', ov).classList.toggle('hide', !!$('#bSet', ov).value); $('#bSet', ov).onchange = showNew; showNew(); }
+  const setImg = async (k, file) => { try { img[k] = await fileToJpeg(file); showImg(k); } catch (e) { toast(e.message); } };
+  $('#bImg', ov).onchange = e => setImg('q', e.target.files[0]);
+  $('#bSk', ov).onchange = e => setImg('a', e.target.files[0]);
+  const onPaste = e => { if (e.target.closest && e.target.closest('input,textarea')) return; const it = [...(e.clipboardData || {}).items || []].find(i => i.type.startsWith('image/')); if (!it) return; e.preventDefault(); const k = (img.q || keep.q) && !(img.a || keep.a) ? 'a' : (img.q || keep.q) ? 'a' : 'q'; setImg(k, it.getAsFile()); toast(k === 'a' ? 'Ditampal sebagai gambar skema' : 'Ditampal sebagai rajah soalan'); };
+  document.addEventListener('paste', onPaste);
+  const close = () => { document.removeEventListener('paste', onPaste); ov.remove(); };
+  const tpl = {
+    s: () => `<label class="l">Label <span class="dim">(cth: P, (i), Fungsi)</span></label><input class="f" data-f="l"><div class="grid g2 sm1"><div><label class="l">Jawapan skema</label><input class="f" data-f="d" placeholder="cth: Tingkap ram kaca tetap"></div><div><label class="l">Markah</label><input class="f" data-f="m" type="number" min="1" max="5" value="1"></div></div><label class="l">Kata kunci diterima <span class="dim">(pisah dengan ; · a+b = kedua-dua perlu ada · a!b = ada a tapi bukan b · kosong = guna jawapan skema)</span></label><input class="f" data-f="a" placeholder="cth: ram+tetap; kaca tetap">`,
+    g: () => `<label class="l">Label petak jawapan <span class="dim">(dipisah koma — bilangan = markah, cth: i,ii)</span></label><input class="f" data-f="ls" placeholder="i,ii"><label class="l">Jawapan yang diterima <span class="dim">(satu baris satu jawapan: Jawapan | kata kunci; kata kunci)</span></label><textarea class="f" data-f="pool" rows="4" placeholder="Ruang sosial | sosial\nRuang kerja | kerja\nRuang persendirian | persendirian; peribadi"></textarea>`,
+    c: () => `<label class="l">Soalan / label</label><input class="f" data-f="l"><label class="l">Pilihan jawapan <span class="dim">(satu baris satu pilihan · letak * di hadapan jawapan betul)</span></label><textarea class="f" data-f="o" rows="3" placeholder="A\n*B\nC"></textarea>`,
+    t: () => `<label class="l">Pernyataan</label><input class="f" data-f="l"><label class="l">Jawapan</label><select class="f" data-f="d"><option>Betul</option><option>Salah</option></select>`,
+    o: () => `<label class="l">Langkah-langkah <span class="dim">(tulis mengikut turutan BETUL, satu baris satu langkah · aplikasi akan mengacak susunan)</span></label><textarea class="f" data-f="steps" rows="5" placeholder="Langkah pertama…\nLangkah kedua…"></textarea><label class="l">Nombor langkah yang diberi <span class="dim">(cth: 1,5 · kosong = tiada)</span></label><input class="f" data-f="given" placeholder="1,5">`,
+    d: () => `<label class="l">Kriteria pemarkahan <span class="dim">(satu baris: kriteria | markah)</span></label><textarea class="f" data-f="rub" rows="3" placeholder="Simbol injap bebola betul | 1\nSimbol sambungan T betul | 1"></textarea>`,
+  };
+  const names = {s: 'Jawapan ringkas', g: 'Senarai jawapan (mana-mana susunan)', c: 'Pilihan', t: 'Betul / Salah', o: 'Susun langkah', d: 'Lukis'};
+  const addPart = (k, val) => { const b = document.createElement('div'); b.className = 'qb'; b.dataset.k = k; b.innerHTML = `<div class="hd">${names[k]}<button class="btn sm ghost x" type="button">✕</button></div>${tpl[k]()}`; $('.x', b).onclick = () => b.remove(); $('#bParts', ov).appendChild(b); if (val) Object.entries(val).forEach(([f, v]) => { const el = $(`[data-f="${f}"]`, b); if (el) el.value = v; }); };
+  if (E) {
+    $('#bQ', ov).value = E.q || ''; $('#bTopic', ov).value = E.topic; $('#bNote', ov).value = E.note || '';
+    E.parts.forEach(p => {
+      if (p.k === 's') addPart('s', {l: p.l, d: p.d, m: p.m || 1, a: (p.a || []).join('; ')});
+      if (p.k === 'g') addPart('g', {ls: p.ls.join(','), pool: p.pool.map(x => x.d + ' | ' + (x.a || []).join('; ')).join('\n')});
+      if (p.k === 'c') { if (p.o.join() === 'Betul,Salah') addPart('t', {l: p.l, d: p.d}); else addPart('c', {l: p.l, o: p.o.map(o => (o === p.d ? '*' : '') + o).join('\n')}); }
+      if (p.k === 'o') { const st = p.steps.slice().sort((a, b) => a.n - b.n); addPart('o', {steps: st.map(s => s.t).join('\n'), given: st.filter(s => s.g).map(s => s.n).join(',')}); }
+      if (p.k === 'd') addPart('d', {rub: p.rubric.map(r => r.t + ' | ' + r.m).join('\n')});
+    });
+    showImg('q'); showImg('a');
+  } else addPart('s');
+  ov.onclick = e => {
+    const x = e.target.dataset.x;
+    if (x === 'close') close();
+    if (x === 'rmq' || x === 'rma') { const k = x.slice(2); img[k] = ''; keep[k] = ''; showImg(k); }
+    if (x === 'pdf') pdfPicker((k, v) => { if (k === 'q' || k === 'a') { img[k] = v; showImg(k); } if (k === 'txt' || (k === 'txt?' && !$('#bQ', ov).value.trim())) { $('#bQ', ov).value = v.replace(/^\d{1,2}\s*[.)]\s*/, ''); ov.dispatchEvent(new Event('input')); } });
+    const k = e.target.dataset.add; if (k) addPart(k);
+  };
+  const build = () => {
+    const parts = []; const err = [];
+    $$('#bParts .qb', ov).forEach((b, i) => {
+      const v = f => { const el = $(`[data-f="${f}"]`, b); return el ? el.value.trim() : ''; }; const k = b.dataset.k; const n = 'Bahagian ' + (i + 1) + ': ';
+      if (k === 's') { if (!v('d')) err.push(n + 'isi jawapan skema'); parts.push({k: 's', l: v('l') || 'Jawapan', d: v('d'), a: (v('a') || v('d')).split(';').map(x => x.trim()).filter(Boolean), m: Math.max(1, Math.min(5, +v('m') || 1))}); }
+      if (k === 'g') { const ls = v('ls').split(',').map(x => x.trim()).filter(Boolean); const pool = v('pool').split('\n').map(x => x.trim()).filter(Boolean).map(x => { const [d, a] = x.split('|'); return {d: d.trim(), a: (a || d).split(';').map(y => y.trim()).filter(Boolean)}; }); if (!ls.length) err.push(n + 'isi label petak'); if (pool.length < ls.length) err.push(n + 'jawapan diterima mesti ≥ bilangan petak'); parts.push({k: 'g', ls, pool, m: ls.length}); }
+      if (k === 'c') { const opts = v('o').split('\n').map(x => x.trim()).filter(Boolean); const ok = opts.find(o => o.startsWith('*')); if (opts.length < 2 || !ok) err.push(n + 'perlu ≥2 pilihan dan satu bertanda *'); parts.push({k: 'c', l: v('l') || 'Pilih jawapan', d: (ok || '').slice(1).trim(), o: opts.map(o => o.replace(/^\*/, '').trim()), m: 1}); }
+      if (k === 't') { if (!v('l')) err.push(n + 'isi pernyataan'); parts.push({k: 'c', l: v('l'), d: v('d'), o: ['Betul', 'Salah'], m: 1}); }
+      if (k === 'o') { const st = v('steps').split('\n').map(x => x.trim()).filter(Boolean); const g = new Set(v('given').split(/[ ,;]+/).map(Number).filter(Boolean)); if (st.length < 2) err.push(n + 'perlu ≥2 langkah'); if (g.size >= st.length) err.push(n + 'terlalu banyak langkah diberi'); let steps = st.map((t, j) => ({t, n: j + 1, g: g.has(j + 1)})); let tries = 0; do { steps = shuffle(steps); } while (steps.length > 2 && steps.every((x, j) => x.n === j + 1) && ++tries < 9); parts.push({k: 'o', steps}); }
+      if (k === 'd') { const rub = v('rub').split('\n').map(x => x.trim()).filter(Boolean).map(x => { const [t, m] = x.split('|'); return {t: t.trim(), m: Math.max(0.5, +String(m || '1').trim() || 1)}; }); if (!rub.length) err.push(n + 'isi kriteria'); parts.push({k: 'd', rubric: rub}); }
+    });
+    if (!parts.length) err.push('Tambah sekurang-kurangnya satu bahagian jawapan');
+    if (!$('#bQ', ov).value.trim()) err.push('Isi arahan soalan');
+    if (parts.some(p => p.k === 'd') && !(img.q || keep.q)) err.push('Soalan lukis memerlukan gambar rajah');
+    let q;
+    if (edit) q = {id: E.id, set: E.set, no: E.no, setTitle: E.setTitle || setInfo.title, year: E.year || setInfo.year, q: $('#bQ', ov).value.trim(), topic: $('#bTopic', ov).value, parts, img: keep.q, skema: keep.a};
+    else {
+      const set = $('#bSet', ov).value; if (!set && !$('#bSetT', ov).value.trim()) err.push('Isi nama set baharu');
+      q = {q: $('#bQ', ov).value.trim(), topic: $('#bTopic', ov).value, parts, set: set || '', setTitle: set ? sets[set] : $('#bSetT', ov).value.trim(), year: set ? (QALL.find(z => z.set === set) || {}).year : +$('#bYear', ov).value || yr};
+    }
+    if (!q.skema) delete q.skema;
+    if ($('#bNote', ov).value.trim()) q.note = $('#bNote', ov).value.trim();
+    return {q: parts.length ? finalizeQ(q) : q, err};
+  };
+  const mk = () => { const {q} = build(); $('#bMk', ov).textContent = q.marks ? `Jumlah: ${fmt(q.marks)} markah · jenis: ${QTYPE[q.type] || q.type}` : ''; };
+  ov.addEventListener('input', mk); mk();
+  $('#bSave', ov).onclick = async () => {
+    const {q, err} = build(); if (err.length) return toast(err[0], 3500);
+    if (edit && E.marks !== q.marks && !await ask(`Markah berubah ${fmt(E.marks)} → ${fmt(q.marks)}. Pelajar yang sudah menjawab mengekalkan markah lama. Teruskan?`, {yes: 'Simpan'})) return;
+    const btn = $('#bSave', ov); btn.disabled = true; btn.textContent = 'Menyimpan…';
+    try { const r = await adm(edit ? 'simpansoalan' : 'tambahsoalan', {soalan: q, img: img.q, skema: img.a}); await loadExtra(true); toast((edit ? 'Suntingan ' : 'Soalan ') + r.id + ' disimpan ✓'); close(); drawQList(true); }
+    catch (e) { toast(e.message, 4000); btn.disabled = false; btn.textContent = edit ? '💾 Simpan Suntingan' : '💾 Simpan Soalan'; }
+  };
+}
+
+/* ---------- kesan visual ---------- */
+function zoomImg(src) {
+  if (!src) return; const ov = document.createElement('div'); ov.className = 'zoomov';
+  let w = Math.min(window.innerWidth - 20, 900);
+  ov.innerHTML = `<div class="zbar"><button class="btn sm" data-z="-">−</button><button class="btn sm" data-z="+">+</button><button class="btn sm pri" data-z="x">Tutup ✕</button></div><img src="${src}" style="width:${w}px">`;
+  document.body.appendChild(ov); const im = $('img', ov);
+  ov.onclick = e => { const z = e.target.dataset.z; if (z === 'x' || e.target === ov) return ov.remove(); if (z === '+') w *= 1.3; if (z === '-') w /= 1.3; if (z) im.style.width = w + 'px'; };
+}
+function floatPts(t) { const el = document.createElement('div'); el.className = 'float-pts'; el.textContent = t; const b = $('.top .pts:not(.hide)') || $('#chk'); const r = b ? b.getBoundingClientRect() : {left: innerWidth / 2, top: 80}; el.style.left = (r.left) + 'px'; el.style.top = (r.top + 30) + 'px'; document.body.appendChild(el); setTimeout(() => el.remove(), 1300); }
+function confetti(n = 100) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = $('#confetti'), x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#E9A46B', '#F59E0B', '#E07A5F', '#22C55E', '#F43F5E', '#FDE68A'];
+  const ps = Array.from({length: n}, () => ({x: innerWidth / 2 + (Math.random() - .5) * 200, y: innerHeight * .35, vx: (Math.random() - .5) * 14, vy: -Math.random() * 14 - 4, r: Math.random() * 6 + 3, c: cols[Math.floor(Math.random() * cols.length)], a: Math.random() * 6, va: (Math.random() - .5) * .3}));
+  let f = 0; (function step() { x.clearRect(0, 0, c.width, c.height); ps.forEach(p => { p.vy += .35; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.a += p.va; x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillStyle = p.c; x.fillRect(-p.r / 2, -p.r / 2, p.r, p.r * .6); x.restore(); }); if (++f < 140) requestAnimationFrame(step); else x.clearRect(0, 0, c.width, c.height); })();
+}
+
+/* ---------- mula ---------- */
+(async function init() {
+  if (DEMO) document.body.insertAdjacentHTML('beforeend', '<div class="demo-tag" title="Tetapkan API_URL dalam index.html untuk ranking sebenar">MOD DEMO</div>');
+  renderCredit(); loadRekod(); updateTopPts(); route(); loadExtra();
+  if (USER) {
+    flush();
+    try { const r = await API.call({a: 'saya', id: USER.id, token: USER.token}); applyServerRekod(r); }
+    catch (e) { if (/Sesi tamat/.test(e.message)) { toast('Sesi tamat. Sila log masuk semula.'); store.del('arena_user'); USER = null; route(); } }
+  }
+})();
+</script>
+</body>
+</html>
