@@ -113,6 +113,16 @@ label.l{display:block;font-size:13px;font-weight:600;color:var(--tx2);margin:12p
 .tabs button.on{background:var(--card2);color:var(--tx);box-shadow:inset 0 0 0 1px var(--line2)}
 /* auth */
 .auth{max-width:440px;margin:6vh auto 0}
+.card.mode.on{border-color:rgba(134,239,172,.35)}.card.mode.off{border-color:rgba(252,211,77,.5);background:linear-gradient(135deg,rgba(252,211,77,.09),transparent 60%)}
+.rehat{max-width:520px;margin:7vh auto 0;text-align:center;padding:0 4px}
+.rehat .rh-moon{position:relative;width:118px;height:118px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,rgba(252,211,77,.22),rgba(233,164,107,.06) 60%,transparent 70%);animation:rhGlow 4s ease-in-out infinite}
+.rehat .rh-moon img{width:84px;height:84px;border-radius:20px;opacity:.92}
+.rehat .rh-moon span{position:absolute;right:-2px;top:-4px;font-size:34px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+.rehat .rh-brand{font-weight:800;letter-spacing:.06em;font-size:15px;opacity:.85}.rehat .rh-brand span{color:var(--cy)}
+.rehat h1{font-size:clamp(26px,7vw,36px);margin:6px 0 10px;line-height:1.15}.rehat h1 em{font-style:normal;color:#FCD34D}
+.rehat .rh-msg{font-size:16px;line-height:1.6;margin:0 auto 14px;max-width:460px;opacity:.92}
+.rehat .rh-go{margin-top:22px;text-align:center;padding:20px}
+@keyframes rhGlow{0%,100%{box-shadow:0 0 0 0 rgba(252,211,77,.0)}50%{box-shadow:0 0 46px 6px rgba(252,211,77,.16)}}
 .logo-big{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:20px;text-align:center}
 .logo-big b{font-family:var(--fh);font-size:34px;letter-spacing:.06em}
 .logo-big b span{color:var(--cy)}
@@ -277,7 +287,7 @@ table.t th{color:var(--tx3);font-weight:600;font-size:12px;text-transform:upperc
 <script>
 /* ===================== KONFIGURASI ===================== */
 /* ✏️ TUKAR: tampal URL Web App Google Apps Script (berakhir /exec). Biarkan kosong untuk MOD DEMO. */
-const API_URL = 'https://script.google.com/macros/s/AKfycbwIW3cwg1su0vQ0U2YbXe0UHMWqWfsvUdqd3drbEMqnOoFI_Dxh20Lix9mRx9r6VSUrNg/exec';
+const API_URL = '';
 const NAMA_APP = 'ARENA GKT';
 /* ✏️ Teks kaki halaman (boleh juga ditukar dalam Mod Pentadbir → Tetapan) */
 const KREDIT = 'Dibangunkan oleh Cikgu Muhammad Hazziq bin Yahaya\nGuru Grafik Komunikasi Teknikal, SMK Seri Pagi, Seremban, Negeri Sembilan';
@@ -374,7 +384,23 @@ const matchAny = (input, specs) => specs.some(s => matchSpec(input, s));
 /* ---------- storan pelajar & rekod ---------- */
 let USER = store.get('arena_user', null);
 let REKOD = {}; // qid -> [skor, maks, masa]
-let SETTINGS = {musim: 'Musim ' + new Date().getFullYear(), pengumuman: '', topN: 10, kredit: '', hadiah: [], wrapTarikh: '', wrapped: false, wrapMusim: '', musimId: '', telegram: 'hazziqyahaya'};
+let SETTINGS = {musim: 'Musim ' + new Date().getFullYear(), pengumuman: '', topN: 10, kredit: '', hadiah: [], wrapTarikh: '', wrapped: false, wrapMusim: '', musimId: '', telegram: 'hazziqyahaya',
+  rehatOn: false, rehat: false, rehatMesej: '', rehatPautan: 'https://worldgkt.hazziqyahaya.online', rehatBuka: ''};
+const REHAT_MESEJ = 'Sistem ini tidak dibuka buat masa ini. ARENA GKT akan dibuka semula seminggu sebelum Peperiksaan SPM Grafik Komunikasi Teknikal.';
+/* tetapan terakhir disimpan dalam telefon supaya notis Mod Berehat keluar serta-merta */
+Object.assign(SETTINGS, (() => { try { return JSON.parse(localStorage.getItem('arena_set') || '{}') || {}; } catch (e) { return {}; } })());
+function setSettings(t) { Object.assign(SETTINGS, t || {}); try { localStorage.setItem('arena_set', JSON.stringify(SETTINGS)); } catch (e) {} }
+function isRehat() { return !!SETTINGS.rehatOn && !(SETTINGS.rehatBuka && today() >= SETTINGS.rehatBuka); }
+let STATUS_AT = 0;
+async function cekStatus(force) {
+  if (!force && Date.now() - STATUS_AT < 60000) return;
+  STATUS_AT = Date.now();
+  try {
+    const before = isRehat(); const r = await API.call({a: 'status'}); setSettings(r.tetapan); renderCredit();
+    if (isRehat() !== before && !location.hash.startsWith('#/admin')) { if (isRehat()) { SESSION = null; } route(); }
+  } catch (e) {}
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') cekStatus(); });
 const tg = () => String(SETTINGS.telegram || 'hazziqyahaya').replace(/^@/, '');
 const tgLink = () => `<a href="https://t.me/${esc(tg())}" target="_blank" rel="noopener">@${esc(tg())}</a>`;
 let HADIAH_SAYA = null; // {rank, rm, status} selepas musim diwrap
@@ -439,7 +465,8 @@ const Demo = {
   },
   save(d) { store.set('arena_demo_db', d); },
   pub(p) { return {id: p.id, nama: p.nama, sekolah: p.sekolah, kelas: p.kelas, mata: p.mata, dijawab: p.dijawab, maks: p.maks, hari: p.hari}; },
-  tset(T) { return {musim: T.musim, pengumuman: T.pengumuman, topN: T.topN, kredit: T.kredit || '', hadiah: (T.hadiah || []).some(v => v > 0) ? T.hadiah : [], wrapTarikh: T.wrapTarikh || '', wrapped: !!T.wrapped, wrapMusim: T.wrapMusim || '', musimId: String(T.musimId || '1'), telegram: T.telegram || 'hazziqyahaya'}; },
+  tset(T) { return {musim: T.musim, pengumuman: T.pengumuman, topN: T.topN, kredit: T.kredit || '', hadiah: (T.hadiah || []).some(v => v > 0) ? T.hadiah : [], wrapTarikh: T.wrapTarikh || '', wrapped: !!T.wrapped, wrapMusim: T.wrapMusim || '', musimId: String(T.musimId || '1'), telegram: T.telegram || 'hazziqyahaya',
+    rehatOn: !!T.rehat, rehat: !!T.rehat && !(T.rehatBuka && today() >= T.rehatBuka), rehatMesej: T.rehatMesej || '', rehatPautan: T.rehatPautan === undefined ? 'https://worldgkt.hazziqyahaya.online' : T.rehatPautan, rehatBuka: T.rehatBuka || ''}; },
   autoWrap(d) { const T = d.tetapan; if (!T.wrapped && T.wrapTarikh && today() >= T.wrapTarikh) this.wrap(d); },
   wrap(d) {
     const T = d.tetapan; if (T.wrapped) throw new Error('Musim ini sudah diwrap.');
@@ -454,6 +481,8 @@ const Demo = {
     const nk = v => String(v || '').toUpperCase().replace(/[^A-Z0-9]+/g, '');
     if (!T.musimId) T.musimId = '1';
     const find = () => { const p = d.pelajar.find(p => p.id === x.id && p.token === x.token); if (!p) throw new Error('Sesi tamat. Sila log masuk semula.'); return p; };
+    if (x.a === 'status') return {ok: true, tetapan: this.tset(T)};
+    if ((x.a === 'daftar' || x.a === 'masuk') && this.tset(T).rehat) throw new Error('ARENA GKT sedang berehat dan belum dibuka. Sistem akan dibuka seminggu sebelum Peperiksaan SPM GKT.');
     if (x.a === 'daftar') {
       if (d.pelajar.some(p => nk(p.nama) === nk(x.nama) && nk(p.sekolah) === nk(x.sekolah))) throw new Error('Nama ini sudah didaftarkan di sekolah tersebut. Sila log masuk.');
       const p = {id: 'P' + Date.now().toString(36), token: Math.random().toString(36).slice(2), nama: x.nama, sekolah: x.sekolah, kelas: x.kelas || '', pin: x.pin, mata: 0, dijawab: 0, maks: 0, hari: 0, rekod: {}, kod: ''};
@@ -493,7 +522,9 @@ const Demo = {
       if (x.op === 'simpan') {
         const t = Object.assign({}, x.tetapan);
         if (t.kataLaluan) { if (t.kataLaluan.length < 6) throw new Error('Kata laluan pentadbir mesti 6–40 aksara.'); T.adminHash = await pwHash(t.kataLaluan); }
-        delete t.kataLaluan; Object.assign(T, t); this.save(d); return {ok: true};
+        delete t.kataLaluan;
+        if (t.rehatPautan !== undefined) { let u = String(t.rehatPautan || '').trim(); if (u && !/^https?:\/\//i.test(u)) u = 'https://' + u; t.rehatPautan = u; }
+        Object.assign(T, t); this.save(d); return {ok: true};
       }
       if (x.op === 'wrapmusim') return {ok: true, n: this.wrap(d)};
       if (x.op === 'batalwrap') { if (!T.wrapped) throw new Error('Musim belum diwrap.'); if (this.ark(d).some(a => a.status === 'DIBAYAR')) throw new Error('Ada hadiah yang sudah dibayar — wrap tidak boleh dibatalkan.'); d.arkib = d.arkib.filter(a => a.musim !== T.wrapMusim); T.wrapped = false; T.wrapMusim = ''; T.wrapTarikh = ''; this.save(d); return {ok: true}; }
@@ -536,7 +567,8 @@ function rankList(list) {
 async function getBoard(force) {
   if (!force && BOARD && Date.now() - BOARD_AT < 30000) return BOARD;
   const r = await API.call({a: 'ranking'});
-  SETTINGS = Object.assign(SETTINGS, r.tetapan || {}); renderCredit();
+  setSettings(r.tetapan); renderCredit();
+  if (isRehat() && !location.hash.startsWith('#/admin')) { SESSION = null; setTimeout(route, 0); }
   if (syncSeason(SETTINGS.musimId)) toast('🎉 Musim baharu bermula! Mata anda bermula semula dari 0.', 4000);
   const list = r.pelajar || [];
   // ranking pelayan disegarkan setiap ~45s; mata sendiri dikemas kini serta-merta dari rekod telefon
@@ -612,6 +644,8 @@ function route() {
   const [r, ...args] = h.split('/');
   if (SESSION && r !== 'main') stopTimer();
   if (r === 'admin') { drawNav('admin'); return renderAdmin(); }
+  if (r === 'notis') return renderRehat(true);
+  if (isRehat()) { if (SESSION) { stopTimer(); SESSION = null; } return renderRehat(); }
   if (r === 'main' && SESSION && SESSION.opt.preview) return renderQ();
   if (!USER) { $('#botnav').innerHTML = ''; $('#nav').innerHTML = ''; return renderAuth(); }
   drawNav(r);
@@ -626,6 +660,29 @@ function route() {
 window.addEventListener('hashchange', route);
 
 /* ---------- AUTH ---------- */
+function renderRehat(preview) {
+  $('#botnav').innerHTML = ''; $('#nav').innerHTML = '';
+  window.scrollTo(0, 0);
+  const url = String(SETTINGS.rehatPautan || '').trim();
+  const host = url.replace(/^https?:\/\//i, '').replace(/\/$/, '');
+  const safeUrl = /^https?:\/\/[^\s"'<>]+$/i.test(url) ? url : '';
+  const buka = SETTINGS.rehatBuka ? new Date(SETTINGS.rehatBuka + 'T00:00:00').toLocaleDateString('ms-MY', {day: 'numeric', month: 'long', year: 'numeric'}) : '';
+  $('#app').innerHTML = `
+  ${preview ? `<div class="card row" style="margin:10px auto 0;max-width:520px;border-color:rgba(252,211,77,.4)"><span style="flex:1;font-size:13px">👁 <b>Pratonton</b> — beginilah paparan pelajar bila Mod Berehat dihidupkan.</span><a class="btn sm" href="#/admin">← Kembali ke Panel</a></div>` : ''}
+  <div class="rehat">
+    <div class="rh-moon"><img src="logo.png" alt="Logo GKT"><span>🌙</span></div>
+    <div class="rh-brand">ARENA <span>GKT</span></div>
+    <h1>Sistem sedang <em>berehat</em></h1>
+    <p class="rh-msg">${esc(String(SETTINGS.rehatMesej || REHAT_MESEJ)).replace(/\n/g, '<br>')}</p>
+    ${buka ? `<div class="chip am" style="margin:2px auto 0">📅 Dijangka dibuka: ${esc(buka)}</div>` : ''}
+    ${safeUrl ? `<div class="card rh-go">
+      <div class="dim" style="font-size:13px;letter-spacing:.04em;text-transform:uppercase">Sementara itu</div>
+      <p style="margin:6px 0 14px">Layari <b>${esc(host)}</b> untuk menjawab rintis soalan-soalan GKT.</p>
+      <a class="btn pri block" href="${esc(safeUrl)}" rel="noopener">🌍 Pergi ke ${esc(host)} →</a>
+    </div>` : ''}
+    <p class="dim" style="font-size:12.5px;margin-top:18px">Pelajar yang sudah berdaftar: akaun dan mata anda selamat dan kekal bila sistem dibuka semula.</p>
+  </div>`;
+}
 function renderAuth(tab = 'daftar') {
   const schools = BOARD ? [...new Set(BOARD.map(p => p.sekolah))].sort() : [];
   $('#app').innerHTML = `
@@ -1153,7 +1210,7 @@ async function renderAdmin() {
 const adm = (op, x = {}) => API.call(Object.assign({a: 'admin', op, pin: ADMIN_PIN}, x));
 async function adminLoad() {
   const r = await adm('masuk'); ADM = r; await loadExtra(true);
-  const T = r.tetapan; Object.assign(SETTINGS, T); renderCredit();
+  const T = r.tetapan; setSettings(T); renderCredit();
   const P = rankList(r.pelajar).concat(r.pelajar.filter(p => !p.dijawab));
   const sch = new Set(r.pelajar.map(p => skey(p.sekolah)));
   /* kumpulan ikut sekolah (nama ditulis berbeza sedikit tetap dikira sama) */
@@ -1172,6 +1229,20 @@ async function adminLoad() {
   $('#app').innerHTML = `
   <div class="sec" style="margin-top:6px"><h2>🛠 Panel Pentadbir</h2><button class="btn sm sp" id="aout">Keluar</button></div>
   <div class="grid g4"><div class="card stat"><b>${r.pelajar.length}</b><span>Pelajar</span></div><div class="card stat"><b>${sch.size}</b><span>Sekolah</span></div><div class="card stat"><b>${r.pelajar.reduce((a, p) => a + p.dijawab, 0)}</b><span>Jawapan</span></div><div class="card stat"><b>${TOTAL_Q}</b><span>Soalan aktif</span></div></div>
+  <div class="card mode ${T.rehat ? 'off' : 'on'}" style="margin-top:14px">
+    <div class="row"><div style="font-size:30px">${T.rehat ? '🌙' : '🟢'}</div>
+      <div style="flex:1;min-width:210px"><div class="dim" style="font-size:12px;letter-spacing:.05em;text-transform:uppercase">Mod sistem</div>
+        <b style="font-size:17px">${T.rehat ? 'MOD BEREHAT — sistem ditutup' : 'DIBUKA — pelajar boleh menjawab'}</b>
+        <div class="dim" style="font-size:13px">${T.rehat ? 'Pelajar hanya nampak notis dan pautan World GKT. Daftar & log masuk ditutup. Akaun dan mata kekal.' + (T.rehatBuka ? ` Dibuka automatik pada <b>${esc(T.rehatBuka)}</b>.` : '') : T.rehatOn && T.rehatBuka ? `Dibuka automatik pada ${esc(T.rehatBuka)} (tarikh buka sudah tiba).` : 'Tekan Mod Berehat bila tempoh menjawab tamat (cth. selepas percubaan).'}</div></div>
+      <div class="row" style="gap:8px"><a class="btn sm" href="#/notis">👁 Pratonton notis</a>${T.rehat ? '<button class="btn pri" id="rhOff">🟢 Buka Sistem</button>' : '<button class="btn amb" id="rhOn">🌙 Mod Berehat</button>'}</div></div>
+    <details style="margin-top:10px"${T.rehat ? ' open' : ''}><summary class="dim" style="cursor:pointer;font-size:13px">✏️ Ubah notis Mod Berehat</summary>
+      <form id="rhf" style="margin-top:8px">
+        <label class="l">Mesej kepada pelajar</label><textarea class="f" name="rehatMesej" rows="3" placeholder="${esc(REHAT_MESEJ)}">${esc(T.rehatMesej || '')}</textarea>
+        <div class="grid g2 sm1"><div><label class="l">Pautan “Sementara itu” <span class="dim">(kosong = tiada butang)</span></label><input class="f" name="rehatPautan" value="${esc(T.rehatPautan || '')}" placeholder="https://worldgkt.hazziqyahaya.online"></div>
+        <div><label class="l">Tarikh buka automatik <span class="dim">(pilihan)</span></label><input class="f" name="rehatBuka" type="date" value="${esc(T.rehatBuka || '')}"></div></div>
+        <div class="row" style="margin-top:10px"><span class="dim" style="font-size:12px;flex:1">Kosongkan mesej untuk guna teks lalai. Tarikh buka: pada tarikh itu sistem dibuka sendiri (cth. seminggu sebelum SPM GKT).</span><button class="btn sm pri">Simpan Notis</button></div>
+      </form></details>
+  </div>
   <div class="tabs" id="atabs" style="margin-top:16px"><button data-t="musim">🏁 Musim & Hadiah</button><button data-t="soalan">📚 Urus Soalan</button><button data-t="pelajar">👥 Pelajar</button><button data-t="sekolah">🏫 Sekolah</button><button data-t="tetapan">⚙️ Tetapan</button></div>
 
   <div data-p="musim">
@@ -1224,6 +1295,20 @@ async function adminLoad() {
   const tab = t => { $$('#atabs button').forEach(b => b.classList.toggle('on', b.dataset.t === t)); $$('[data-p]').forEach(p => p.classList.toggle('hide', p.dataset.p !== t)); store.set('arena_admtab', t); };
   $$('#atabs button').forEach(b => b.onclick = () => tab(b.dataset.t)); tab(store.get('arena_admtab', 'musim'));
   $('#aout').onclick = () => { ADMIN_PIN = ''; ADM = null; location.hash = '#/'; };
+  // mod berehat
+  const rhSave = async (t, msg) => { try { await adm('simpan', {tetapan: t}); setSettings(t.rehat === undefined ? {} : {rehatOn: !!t.rehat}); STATUS_AT = 0; toast(msg); adminLoad(); } catch (err) { toast(err.message); } };
+  if ($('#rhOn')) $('#rhOn').onclick = async () => {
+    if (!await ask('Tukar ke MOD BEREHAT?\n\nPelajar tidak boleh daftar, log masuk atau menjawab — mereka hanya nampak notis dan pautan World GKT. Akaun, mata & ranking kekal. Anda boleh buka semula bila-bila masa.', {yes: '🌙 Ya, Mod Berehat'})) return;
+    const t = {rehat: true}; if (T.rehatBuka && T.rehatBuka <= today()) t.rehatBuka = '';
+    rhSave(t, '🌙 Mod Berehat dihidupkan. Pelajar kini nampak notis.');
+  };
+  if ($('#rhOff')) $('#rhOff').onclick = async () => {
+    if (!await ask('Buka sistem sekarang? Pelajar boleh daftar, log masuk dan menjawab semula.', {yes: '🟢 Buka Sistem'})) return;
+    rhSave({rehat: false}, '🟢 Sistem dibuka. Pelajar boleh menjawab.');
+  };
+  $('#rhf').onsubmit = e => { e.preventDefault(); const f = new FormData(e.target); const d = String(f.get('rehatBuka') || '');
+    if (d && d <= today() && T.rehatOn) return toast('Tarikh buka mesti selepas hari ini (atau kosongkan).');
+    rhSave({rehatMesej: String(f.get('rehatMesej') || '').trim(), rehatPautan: String(f.get('rehatPautan') || '').trim(), rehatBuka: d}, 'Notis disimpan ✓'); };
   // hadiah
   const drawPz = () => { const n = Math.max(1, Math.min(20, +$('[name=topN]').value || 10)); const cur = $$('#pzin input').map(i => i.value); $('#pzin').innerHTML = Array.from({length: n}, (_, i) => `<label class="pzi"><span>#${i + 1}</span><input class="f mono" type="number" min="0" step="1" inputmode="decimal" value="${esc(cur[i] ?? (hz[i] ?? ''))}" placeholder="0"></label>`).join(''); totPz(); };
   const totPz = () => { const v = $$('#pzin input').reduce((a, i) => a + (+i.value || 0), 0); $('#pzt').textContent = 'Jumlah hadiah: ' + rm(v); };
@@ -1524,7 +1609,7 @@ function confetti(n = 100) {
 /* ---------- mula ---------- */
 (async function init() {
   if (DEMO) document.body.insertAdjacentHTML('beforeend', '<div class="demo-tag" title="Tetapkan API_URL dalam index.html untuk ranking sebenar">MOD DEMO</div>');
-  renderCredit(); loadRekod(); updateTopPts(); route(); loadExtra();
+  renderCredit(); loadRekod(); updateTopPts(); route(); loadExtra(); cekStatus(true);
   if (USER) {
     flush();
     try { const r = await API.call({a: 'saya', id: USER.id, token: USER.token}); applyServerRekod(r); }
